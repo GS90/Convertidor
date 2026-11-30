@@ -47,7 +47,10 @@ from .data import data
 # units: (title, decimal, pattern, ![minor]derived, ![minor]constant)
 
 
-PI = Decimal('3.1415926535897932384626433832795028841971693993751')
+PI = Decimal(
+    '3.1415926535897932384626433832795028841971693993751'
+    '058209749445923078164062862089986280348253421170679'
+)
 SL = Decimal('299792458')  # speed of light in vacuum
 
 
@@ -67,8 +70,8 @@ quantities = {
                 False, data['gon']),
             (_('Degree, °'), Decimal('3600'), 0,
                 False, data['degree']),
-            (_('Radian, rad'), Decimal('648000') / PI, 0),
-            (_('Milliradian, mrad'), Decimal('648') / PI, 0),
+            (_('Radian, rad'), (Decimal('648000'), PI), 0),
+            (_('Milliradian, mrad'), (Decimal('648'), PI), 0),
             #   3600 * 180  = 648000
             # 648000 / 1000 = 648
         ),
@@ -94,7 +97,7 @@ quantities = {
             (_('Hectare, ha'), Decimal('1E+22'), 0),
             (_('Square kilometer, km^2'), Decimal('1E+24'), 0, True),
             (_('Square astronomical unit, au^2'),
-                Decimal('2.2379522915281197E+40'), 0),
+                Decimal('2.237952291797391849E+40'), 0),
             # Imperial and US customary systems
             (_('Square inch, in^2'), Decimal('6.4516E+14'), 1),
             (_('Square foot, ft^2'), Decimal('92903039999997600'), 1),
@@ -282,7 +285,7 @@ quantities = {
             # Nautical units of length
             (_('Nautical mile, nmi'), Decimal('1.852E+15'), 2),
             # Astronomical distance units
-            (_('Astronomical unit, au'), Decimal('1.4959787069100001E+23'), 3),
+            (_('Astronomical unit, au'), Decimal('1.495978707E+23'), 3),
             (_('Light-second, ls'),
                 Decimal('2.99792458E+20'), 3, True, data['ls']),
             (_('Light-minute, lm'), Decimal('1.798754748E+22'), 3, True),
@@ -290,7 +293,7 @@ quantities = {
             (_('Light-day, ld'), Decimal('2.59020683712E+25'), 3, True),
             (_('Light-week, lw'), Decimal('1.813144785984E+26'), 3, True),
             (_('Light-month, lmn'),
-                Decimal('7.883942055625E+26'), 3, True),
+                (Decimal('9.4607304725808E+27'), Decimal('12')), 3, True),
             (_('Light-year, ly'),
                 Decimal('9.4607304725808E+27'), 3, False),
             (_('Parsec, pc'), Decimal('3.085677581E+28'), 3),
@@ -383,12 +386,14 @@ quantities = {
                 Decimal('4186799999999929000'), 1),
             (_('Ton of refrigeration, TR'), Decimal('3.516852842E+21'), 1),
             # Imperial and US customary systems
-            (_('BTU (th) per hour, Btu/h'), Decimal('292874999992899260'), 2),
+            (_('BTU (th) per hour, Btu/h'),
+                (Decimal('1.0543502644383E+21'), Decimal('3600')), 2),
             (_('Foot pound-force per hour'), Decimal('376616096758177'), 2),
             (_('Foot pound-force per second'),
                 Decimal('1355817948329443300'), 2),
             # Legacy units
-            (_('Horsepower (imperial), hp'), Decimal('74569987158227022'), 3),
+            (_('Horsepower (imperial), hp'),
+                Decimal('7.4569987158227022E+20'), 3),
             (_('Horsepower (metric), hp'), Decimal('73549875E+13'), 3),
             (_('Horsepower (electric), hp'), Decimal('746E+18'), 3),
             (_('Horsepower (boiler), hp'), Decimal('9.8095E+21'), 3),
@@ -590,13 +595,13 @@ quantities = {
             (_('Exahertz, EHz'), Decimal('1E+18'), 0, True),
             # Frequency, other units
             (_('Degree per second, deg/s'),
-                Decimal('1') / Decimal('360'), 1),
+                (Decimal('1'), Decimal('360')), 1),
             (_('Radian per second, rad/s'),
-                Decimal('1') / (Decimal('2') * PI), 1),
+                (Decimal('0.5'), PI), 1),
             (_('Revolutions per minute, RPM'),
-                Decimal('1') / Decimal('60'), 1, False, data['rpm']),
+                (Decimal('1'), Decimal('60')), 1, False, data['rpm']),
             (_('Beats per minute, BPM'),
-                Decimal('1') / Decimal('60'), 1, False, data['bpm']),
+                (Decimal('1'), Decimal('60')), 1, False, data['bpm']),
             # Wavelength, metric system
             (_('Angstrom, Å'), Decimal('1E-10'), 2),
             (_('Wavelength, picometer'), Decimal('1E-12'), 2, True),
@@ -612,7 +617,7 @@ quantities = {
             (_('Wavelength, inch (US)'), Decimal('0.0254000508'), 3),
             (_('Wavelength, foot'), Decimal('0.3048'), 3),
             (_('Wavelength, foot (US)'),
-                Decimal('1200') / Decimal('3937'), 3),
+                (Decimal('1200'), Decimal('3937')), 3),
             (_('Wavelength, yard'), Decimal('0.9144'), 3),
             (_('Wavelength, mile'), Decimal('1609.344'), 3),
         ),
@@ -622,6 +627,23 @@ quantities = {
 
 
 # ------------------------------------------------------------------------------
+
+
+def unit_factor(unit) -> Decimal:
+    factor = unit[1]
+    if type(factor) is tuple:
+        return factor[0] / factor[1]
+    return factor
+
+
+def quantize_value(value: Decimal, quantize: str) -> Decimal:
+    try:
+        quantized = value.quantize(Decimal(quantize))
+        if value == 0 or quantized != 0:
+            return quantized
+    except DecimalException:
+        pass
+    return value
 
 
 def conversion(quantity: str,
@@ -642,13 +664,11 @@ def conversion(quantity: str,
         case 'temperature':
             if type(value) is Decimal:
                 temperature = find_temperature(units[index][1], value)
+                if temperature is None:
+                    return None
                 for t in temperature:
-                    try:
-                        v = t.quantize(Decimal(_quantize))
-                    except DecimalException:
-                        v = t
-                    v = v.normalize()
-                    result.append(str(v))
+                    v = quantize_value(t, _quantize)
+                    result.append(str(v.normalize()))
 
         case 'numbers':
             return convert_numbers(units[index][1], value)
@@ -660,12 +680,13 @@ def conversion(quantity: str,
             return convert_wave(index, value, _quantize, scientific)
 
         case _:
-            if type(value) is str:
+            if not isinstance(value, Decimal):
                 return None
-            base_value = value * units[index][1]  # to the lowest value
+            # to the lowest value
+            base_value = value * unit_factor(units[index])
             # unit conversion
             for u in units:
-                v = base_value / u[1]
+                v = base_value / unit_factor(u)
                 result.append(value_processing(v, _quantize, scientific))
 
     return result if len(result) > 0 else None
@@ -674,7 +695,7 @@ def conversion(quantity: str,
 # ------------------------------------------------------------------------------
 
 
-def find_temperature(identifier: str, value: Decimal):
+def find_temperature(identifier: str, value: Decimal) -> list[Decimal] | None:
 
     KELVIN_OFFSET = Decimal('273.15')
     RANKINE_OFFSET = Decimal('459.67')
@@ -721,13 +742,11 @@ def find_temperature(identifier: str, value: Decimal):
 
         case _:
             print(f'Error: "{identifier}" unknown identifier')
-            return ['0'] * len(quantities['temperature']['units'])
+            return None
 
     # checking for physically impossible values
-    if kelvin < 0:
-        kelvin = 0
-    if rankine < 0:
-        rankine = 0
+    if kelvin < 0 or rankine < 0:
+        return None
 
     # order is important
     return [
@@ -871,7 +890,7 @@ def convert_wave(index: int,
 
     unit = units[index]
 
-    ratio, pattern = unit[1], unit[2]
+    ratio, pattern = unit_factor(unit), unit[2]
 
     # base value
     if pattern in (0, 1):
@@ -884,7 +903,7 @@ def convert_wave(index: int,
 
     result = []
     for unit in units:
-        ratio, pattern = unit[1], unit[2]
+        ratio, pattern = unit_factor(unit), unit[2]
         if pattern in (0, 1):
             # frequency
             r = hertz / ratio
@@ -900,11 +919,7 @@ def convert_wave(index: int,
 
 
 def value_processing(value: Decimal, quantize: str, scientific: int) -> str:
-    try:
-        value = value.quantize(Decimal(quantize))
-    except DecimalException:
-        pass  # todo: error?
-    value = value.normalize()
+    value = quantize_value(value, quantize).normalize()
 
     exponent = value.as_tuple().exponent
     digits = len(value.as_tuple().digits)
