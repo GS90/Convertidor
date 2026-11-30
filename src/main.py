@@ -18,12 +18,12 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 
-from decimal import Decimal
+from decimal import Decimal, DecimalException
 import sys
 import gi
 gi.require_version('Gtk', '4.0')
 gi.require_version('Adw', '1')
-from gi.repository import Gtk, Gio, Adw, Gdk, GLib
+from gi.repository import Gtk, Gio, Adw, Gdk
 
 from .convertidor import quantities, conversion, convert_numbers
 from .window import ConvertidorWindow
@@ -206,10 +206,12 @@ class ConvertidorApplication(Adw.Application):
 
     def entries_reset(self, skip_name: str = ''):
         self.freeze = True
-        for i in self.entries:
-            if i.get_name() != skip_name:
-                i.set_text('')
-        self.freeze = False
+        try:
+            for i in self.entries:
+                if i.get_name() != skip_name:
+                    i.set_text('')
+        finally:
+            self.freeze = False
 
     def entries_reset_wrapper(self, _):
         self.entries_reset()
@@ -233,12 +235,8 @@ class ConvertidorApplication(Adw.Application):
             if quantity != 'temperature':
                 decimal = max(decimal, Decimal('0'))
             return decimal, exponent
-        except BaseException:
-            try:
-                return entry.get_text().strip(), None
-            except BaseException:
-                GLib.idle_add(self.entries_reset, entry.get_name())
-                return None
+        except (DecimalException, ValueError):
+            return entry.get_text().strip(), None
 
     def entry_changed(self, entry, quantity):
         if self.freeze:
@@ -268,17 +266,16 @@ class ConvertidorApplication(Adw.Application):
             entry.remove_css_class('css-error')
 
         self.freeze = True
-        for i in self.entries:
-            index = int(i.get_name())
-            if index != int(entry_index):
-                try:
+        try:
+            for i in self.entries:
+                index = int(i.get_name())
+                if index != int(entry_index):
                     i.set_text(result[index])
                     sc = i.get_style_context()
                     if sc.has_class('css-error'):
                         i.remove_css_class('css-error')
-                except BaseException as exception:
-                    print('Error:', str(exception))
-        self.freeze = False
+        finally:
+            self.freeze = False
 
     def adjust_entry(self, entry, delta):
         quantity = self.recent_quantity[1]
@@ -294,18 +291,19 @@ class ConvertidorApplication(Adw.Application):
             else:
                 decimal, exponent = value
             if isinstance(decimal, Decimal) and exponent is not None:
-                self.freeze = True
                 d = decimal + Decimal(str(delta))
                 if delta < 0 and quantity != 'temperature':
                     d = Decimal.max(d, Decimal('0'))
                 if quantity == 'numbers':
                     result = convert_numbers(identifier, d)
                     if result is None:
-                        self.freeze = False
                         return
                     d = result[index]
-                entry.set_text(str(d))
-                self.freeze = False
+                self.freeze = True
+                try:
+                    entry.set_text(str(d))
+                finally:
+                    self.freeze = False
                 self.entry_changed(entry, quantity)
 
     def entry_increment(self, _, entry):

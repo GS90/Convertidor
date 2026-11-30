@@ -21,7 +21,7 @@
 # helped begin implementing frequency/wavelength conversion.
 
 
-from decimal import Decimal, getcontext
+from decimal import Decimal, DecimalException, getcontext
 from gettext import gettext as _
 
 from .data import data
@@ -645,7 +645,7 @@ def conversion(quantity: str,
                 for t in temperature:
                     try:
                         v = t.quantize(Decimal(_quantize))
-                    except BaseException:
+                    except DecimalException:
                         v = t
                     v = v.normalize()
                     result.append(str(v))
@@ -809,7 +809,7 @@ def convert_fuel(identifier: str,
 
     try:
         v = Decimal(str(value))
-    except BaseException as err:
+    except (DecimalException, ValueError) as err:
         print('Error, invalid value: ' + str(err))
         return None
 
@@ -831,7 +831,7 @@ def convert_fuel(identifier: str,
             case _:
                 print('Error: unknown identifier')
                 return None
-    except BaseException as err:
+    except DecimalException as err:
         print('Error getting base value: ' + str(err))
         return None
 
@@ -848,7 +848,7 @@ def convert_fuel(identifier: str,
         for i in conversions:
             result.append(value_processing(i[1], quantize, scientific))
         return result
-    except BaseException as err:
+    except DecimalException as err:
         print('Error during conversion: ' + str(err))
         return None
 
@@ -860,7 +860,7 @@ def convert_wave(index: int,
 
     try:
         v = Decimal(str(value))
-    except BaseException as err:
+    except (DecimalException, ValueError) as err:
         print('Error, invalid value: ' + str(err))
         return None
 
@@ -902,7 +902,7 @@ def convert_wave(index: int,
 def value_processing(value: Decimal, quantize: str, scientific: int) -> str:
     try:
         value = value.quantize(Decimal(quantize))
-    except BaseException:
+    except DecimalException:
         pass  # todo: error?
     value = value.normalize()
 
