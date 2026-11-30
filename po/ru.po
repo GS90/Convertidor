@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1.2.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-20 07:23+0300\n"
+"POT-Creation-Date: 2026-11-30 23:14+0300\n"
 "PO-Revision-Date: 2026-04-19 12:34+0300\n"
 "Last-Translator: Golodnikov Sergey <nn19051990@gmail.com>\n"
 "Language-Team: Russian\n"
@@ -21,12 +21,12 @@ msgstr ""
 "X-DL-Branch: \n"
 "X-DL-Domain: \n"
 
-#: data/tech.digiroad.Convertidor.desktop.in:2
+#: data/tech.digiroad.Convertidor.desktop.in:3
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:5 src/gtk/window.ui:185
 msgid "Convertidor"
 msgstr "Convertidor"
 
-#: data/tech.digiroad.Convertidor.desktop.in:8
+#: data/tech.digiroad.Convertidor.desktop.in:9
 msgid "units;converter;measurement"
 msgstr "converter;units;measurement;конвертер;единицы;измерение"
 
@@ -130,10 +130,6 @@ msgstr "Показать устаревшие единицы измерения"
 msgid "Unit converter"
 msgstr "Конвертер единиц измерения"
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:10
-msgid "Golodnikov Sergey"
-msgstr "Голодников Сергей"
-
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:14 src/window.py:65
 msgid ""
 "Convertidor is a handy and high precision application for converting units "
@@ -174,15 +170,94 @@ msgstr "Convertidor, светлая тема"
 msgid "Convertidor in dark mode"
 msgstr "Convertidor, тёмная тема"
 
-#: src/constants.py:49
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:57
+msgid "Added unit conversion for Frequency and Wavelength."
+msgstr ""
+
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:58
+msgid "Other improvements and additions."
+msgstr ""
+
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:66
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:95
+msgid "Energy unit calculation fixed and improved."
+msgstr ""
+
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:67
+msgid "Added hints (constants)."
+msgstr ""
+
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:68
+#, fuzzy
+msgid "Improved user interface."
+msgstr "Интуитивно понятный и удобный интерфейс."
+
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:69
+msgid "Update runtime."
+msgstr ""
+
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:76
+msgid "Detect system color theme."
+msgstr ""
+
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:82
+msgid "Temperature calculation: corrected and improved."
+msgstr ""
+
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:88
+#, fuzzy
+msgid "Fuel consumption: fixed and improved."
+msgstr "Расход топлива"
+
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:96
+msgid "Theme switching improvements."
+msgstr ""
+
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:103
+#, fuzzy
 msgid ""
-"<b>Watt-hour (SI)</b>\n"
+"Added the ability to hide and display secondary derived units of measurement."
+msgstr "Отображение второстепенных производных единиц измерения"
+
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:109
+msgid "Various fixes and improvements."
+msgstr ""
+
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:116
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:133
+msgid "Minor improvements."
+msgstr ""
+
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:117
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:126
+msgid "Translation update (Russian)."
+msgstr ""
+
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:125
+#, fuzzy
+msgid "Minor fixes."
+msgstr "Производные"
+
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:139
+msgid ""
+"In the new version, a rounding (quantize) feature has been added, and the "
+"default settings have been improved."
+msgstr ""
+
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:145
+msgid "Initial release."
+msgstr ""
+
+#: src/data.py:59
+#, fuzzy
+msgid ""
+"<b>Watt-hour (Wh)</b>\n"
 "1 Wh = 3600 J (exact)"
 msgstr ""
 "<b>Ватт-час (СИ)</b>\n"
 "1 Wh = 3600 J (точно)"
 
-#: src/constants.py:53
+#: src/data.py:63
 #, fuzzy
 msgid ""
 "<b>CODATA 2022 recommended value</b>\n"
@@ -191,7 +266,7 @@ msgstr ""
 "<b>2022 CODATA Value (СИ 2019)</b>\n"
 "1 eV = 1.602176634x10−19 J"
 
-#: src/constants.py:57
+#: src/data.py:67
 msgid ""
 "<b>Erg</b>\n"
 "1 erg = 1E-7 J (exact, CGS unit)"
@@ -199,7 +274,7 @@ msgstr ""
 "<b>Эрг</b>\n"
 "1 erg = 1E-7 J (точно, единица СГС)"
 
-#: src/constants.py:61
+#: src/data.py:71
 msgid ""
 "<b>Thermochemical calorie</b>\n"
 "1 cal (th) = 4.184 J (exact)"
@@ -207,7 +282,7 @@ msgstr ""
 "<b>Термохимическая калория</b>\n"
 "1 cal (th) = 4.184 J (точно)"
 
-#: src/constants.py:65
+#: src/data.py:75
 msgid ""
 "<b>International Table calorie (IT)</b>\n"
 "1 cal (it) = 4.1868 J (exact)"
@@ -215,7 +290,7 @@ msgstr ""
 "<b>Международная табличная калория (IT)</b>\n"
 "1 cal (it) = 4.1868 J (точно)"
 
-#: src/constants.py:69
+#: src/data.py:79
 msgid ""
 "<b>Foot-poundal</b>\n"
 "1 ft-pdl = 0.0421401100938048 J (exact)"
@@ -223,7 +298,7 @@ msgstr ""
 "<b>Фут-паундаль</b>\n"
 "1 ft-pdl = 0.0421401100938048 J (точно)"
 
-#: src/constants.py:73
+#: src/data.py:83
 msgid ""
 "<b>Foot-pound force (ft⋅lbf)</b>\n"
 "1 ft⋅lbf = 1.3558179483314004 J (exact)"
@@ -231,7 +306,7 @@ msgstr ""
 "<b>Футо-фунт-сила (ft⋅lbf)</b>\n"
 "1 ft⋅lbf = 1.3558179483314004 J (точно)"
 
-#: src/constants.py:77
+#: src/data.py:87
 msgid ""
 "<b>British thermal unit (thermochemical)</b>\n"
 "1 Btu (th) = 1054.3502644383 J"
@@ -239,7 +314,7 @@ msgstr ""
 "<b>Британская тепловая единица (термохимическая)</b>\n"
 "1 Btu (th) = 1054.3502644383 J"
 
-#: src/constants.py:81
+#: src/data.py:91
 msgid ""
 "<b>British thermal unit (International Table, IT)</b>\n"
 "1 Btu (it) = 1055.05585262 J"
@@ -247,7 +322,7 @@ msgstr ""
 "<b>Британская тепловая единица (международная табличная)</b>\n"
 "1 Btu (it) = 1055.05585262 J"
 
-#: src/constants.py:85
+#: src/data.py:95
 msgid ""
 "<b>Therm (United States)</b>\n"
 "1 thm (US) = 100 000 Btu (it) = 105 480 400 J"
@@ -255,15 +330,15 @@ msgstr ""
 "<b>Терм (США)</b>\n"
 "1 thm (US) = 100 000 Btu (it) = 105 480 400 J"
 
-#: src/constants.py:89
+#: src/data.py:99
 msgid ""
 "<b>Therm (European Community)</b>\n"
-"1 thm (US) = 100 000 Btu (th) ≈ 105 505 585.257 J"
+"1 thm (EC) = 100 000 Btu (th) ≈ 105 505 585.257 J"
 msgstr ""
 "<b>Терм (Европейское сообщество)</b>\n"
-"1 thm (US) = 100 000 Btu (th) ≈ 105 505 585.257 J"
+"1 thm (EC) = 100 000 Btu (th) ≈ 105 505 585.257 J"
 
-#: src/constants.py:95
+#: src/data.py:105
 msgid ""
 "<b>The distance light travels in 1 second</b>\n"
 "1 light-second (ls) = 299 792 458 m"
@@ -271,29 +346,22 @@ msgstr ""
 "<b>Расстояние, которое свет проходит за 1 секунду</b>\n"
 "1 световая секунда (ls) = 299 792 458 m"
 
-#: src/constants.py:99
-msgid "Based on 1/12 of a Julian year (365.25 days)"
-msgstr "На основе 1/12 юлианского года (365.25 дня)"
-
-#: src/constants.py:101
-msgid "Julian year, 365.25 days"
-msgstr "Юлианский год, 365.25 суток"
-
-#: src/constants.py:105
+#: src/data.py:110
+#, fuzzy
 msgid ""
-"<b>1 RPM = 1/60 Hz</b>\n"
-"Used to measure the rotational speed of mechanical parts,\n"
-"such as an engine crankshaft, a disk, or a fan."
+"<b>1 RPM = 1 revolution per minute</b>\n"
+"Used to measure the rotational speed of mechanical parts, such as an engine "
+"crankshaft, a disk, or a fan."
 msgstr ""
 "<b>1 RPM = 1/60 Hz</b>\n"
 "Используется для измерения частоты вращения механических деталей,\n"
 "таких как коленчатый вал двигателя, диск или вентилятор."
 
-#: src/constants.py:110
+#: src/data.py:115
+#, fuzzy
 msgid ""
-"<b>1 BPM = 1/60 Hz</b>\n"
-"Used to determine the tempo in music or the heart\n"
-"rate (pulse) in medicine."
+"<b>1 BPM = 1 beat per minute</b>\n"
+"Used to indicate musical tempo or heart rate in medicine."
 msgstr ""
 "<b>1 BPM = 1/60 Hz</b>\n"
 "Используется для определения темпа в музыке или частоты\n"
@@ -308,16 +376,19 @@ msgid "Units of measurement"
 msgstr "Единицы измерения"
 
 #: src/convertidor.py:62
-msgid "Second, \""
+#, fuzzy
+msgid "Second, ″"
 msgstr "Секунда, \""
 
 #: src/convertidor.py:64
-msgid "Minute, '"
+#, fuzzy
+msgid "Minute, ′"
 msgstr "Минута, '"
 
 #: src/convertidor.py:66
-msgid "Grad, ^g"
-msgstr "Град, ^g"
+#, fuzzy
+msgid "Gradian, gon"
+msgstr "Гран, gr"
 
 #: src/convertidor.py:68
 msgid "Degree, °"
@@ -1057,8 +1128,8 @@ msgid "Milliwatt, mW"
 msgstr "Милливатт, mW"
 
 #: src/convertidor.py:367
-msgid "Centiwatt, nW"
-msgstr "Сантиватт, nW"
+msgid "Centiwatt, cW"
+msgstr "Сантиватт, cW"
 
 #: src/convertidor.py:368
 msgid "Deciwatt, dW"
@@ -1221,8 +1292,8 @@ msgid "Petapascal, PPa"
 msgstr "Петапаскаль, PPa"
 
 #: src/convertidor.py:423
-msgid "Exapascal, PPa"
-msgstr "Эксапаскаль, PPa"
+msgid "Exapascal, EPa"
+msgstr "Эксапаскаль, EPa"
 
 #: src/convertidor.py:425
 msgid "Millibar, mbar"
@@ -1433,8 +1504,8 @@ msgid "Femtosecond, fs"
 msgstr "Фемтосекунда, fs"
 
 #: src/convertidor.py:512
-msgid "Picosecond, fs"
-msgstr "Пикосекунда, fs"
+msgid "Picosecond, ps"
+msgstr "Пикосекунда, ps"
 
 #: src/convertidor.py:513
 msgid "Nanosecond, ns"
@@ -1835,6 +1906,18 @@ msgstr "Значения сброшены"
 #: src/window.py:64
 msgid "Value copied"
 msgstr "Значение скопировано"
+
+#~ msgid "Golodnikov Sergey"
+#~ msgstr "Голодников Сергей"
+
+#~ msgid "Based on 1/12 of a Julian year (365.25 days)"
+#~ msgstr "На основе 1/12 юлианского года (365.25 дня)"
+
+#~ msgid "Julian year, 365.25 days"
+#~ msgstr "Юлианский год, 365.25 суток"
+
+#~ msgid "Grad, ^g"
+#~ msgstr "Град, ^g"
 
 #~ msgid "Converting units of measurement"
 #~ msgstr "Преобразование единиц измерения"

@@ -364,7 +364,7 @@ quantities = {
             (_('Nanowatt, nW'), Decimal('1E+9'), 0, True),
             (_('Microwatt, µW'), Decimal('1E+12'), 0, True),
             (_('Milliwatt, mW'), Decimal('1E+15'), 0, True),
-            (_('Centiwatt, nW'), Decimal('1E+16'), 0, True),
+            (_('Centiwatt, cW'), Decimal('1E+16'), 0, True),
             (_('Deciwatt, dW'), Decimal('1E+17'), 0, True),
             (_('Watt, W'), Decimal('1E+18'), 0),
             (_('Dekawatt, daW'), Decimal('1E+19'), 0, True),
@@ -420,7 +420,7 @@ quantities = {
             (_('Gigapascal, GPa'), Decimal('1E+27'), 0),
             (_('Terapascal, TPa'), Decimal('1E+30'), 0, True),
             (_('Petapascal, PPa'), Decimal('1E+33'), 0, True),
-            (_('Exapascal, PPa'), Decimal('1E+36'), 0, True),
+            (_('Exapascal, EPa'), Decimal('1E+36'), 0, True),
             # Other pressure units
             (_('Millibar, mbar'), Decimal('1E+20'), 1),
             (_('Millimetre of mercury, mmHg'), Decimal('1.33322387E+20'), 1),
@@ -509,7 +509,7 @@ quantities = {
         'units': (
             (_('Attosecond, as'), Decimal('1'), 0, True),
             (_('Femtosecond, fs'), Decimal('1E+3'), 0, True),
-            (_('Picosecond, fs'), Decimal('1E+6'), 0, True),
+            (_('Picosecond, ps'), Decimal('1E+6'), 0, True),
             (_('Nanosecond, ns'), Decimal('1E+9'), 0),
             (_('Microsecond, μs'), Decimal('1E+12'), 0),
             (_('Millisecond, ms'), Decimal('1E+15'), 0),
@@ -646,7 +646,7 @@ def conversion(quantity: str,
                     try:
                         v = t.quantize(Decimal(_quantize))
                     except BaseException:
-                        pass
+                        v = t
                     v = v.normalize()
                     result.append(str(v))
 
@@ -751,9 +751,9 @@ def convert_numbers(identifier: str, value: Decimal | str) -> list[str] | None:
         # value_str = representation in the original numeral system
         match identifier:
             case 'decimal': value_str = str(value_int)
-            case 'hexadecimal': value_str = hex(value_int)[2:].upper()
-            case 'octal': value_str = oct(value_int)[2:]
-            case 'binary': value_str = bin(value_int)[2:]
+            case 'hexadecimal': value_str = format(value_int, 'X')
+            case 'octal': value_str = format(value_int, 'o')
+            case 'binary': value_str = format(value_int, 'b')
             case _: return None
     elif type(value) is str:
         value_str = value
@@ -772,30 +772,30 @@ def convert_numbers(identifier: str, value: Decimal | str) -> list[str] | None:
     match identifier:
         case 'decimal':
             result = [
-                value_str,                   # decimal
-                hex(value_int)[2:].upper(),  # hexadecimal
-                oct(value_int)[2:],          # octal
-                bin(value_int)[2:],          # binary
+                value_str,              # decimal
+                format(value_int, 'X'),  # hexadecimal
+                format(value_int, 'o'),  # octal
+                format(value_int, 'b'),  # binary
             ]
         case 'hexadecimal':
             result = [
                 str(value_int),
                 value_str,
-                oct(value_int)[2:],
-                bin(value_int)[2:],
+                format(value_int, 'o'),
+                format(value_int, 'b'),
             ]
         case 'octal':
             result = [
                 str(value_int),
-                hex(value_int)[2:].upper(),
+                format(value_int, 'X'),
                 value_str,
-                bin(value_int)[2:],
+                format(value_int, 'b'),
             ]
         case 'binary':
             result = [
                 str(value_int),
-                hex(value_int)[2:].upper(),
-                oct(value_int)[2:],
+                format(value_int, 'X'),
+                format(value_int, 'o'),
                 value_str,
             ]
 

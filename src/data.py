@@ -97,7 +97,7 @@ data = {
     ),
     'thm (EC)': _(
         '<b>Therm (European Community)</b>\n'
-        '1 thm (US) = 100 000 Btu (th) ≈ 105 505 585.257 J'
+        '1 thm (EC) = 100 000 Btu (th) ≈ 105 505 585.257 J'
     ),
 
     # length

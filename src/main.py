@@ -230,7 +230,9 @@ class ConvertidorApplication(Adw.Application):
             exponent = decimal.as_tuple().exponent
             if type(exponent) is not int:
                 return None  # todo: think about it
-            return max(decimal, Decimal('0')), exponent
+            if quantity != 'temperature':
+                decimal = max(decimal, Decimal('0'))
+            return decimal, exponent
         except BaseException:
             try:
                 return entry.get_text().strip(), None
@@ -292,20 +294,19 @@ class ConvertidorApplication(Adw.Application):
             else:
                 decimal, exponent = value
             if isinstance(decimal, Decimal) and exponent is not None:
-                if exponent < 1:
-                    self.freeze = True
-                    d = decimal + Decimal(str(delta))
-                    if delta < 0:
-                        d = Decimal.max(d, Decimal('0'))
-                    if quantity == 'numbers':
-                        result = convert_numbers(identifier, d)
-                        if result is None:
-                            self.freeze = False
-                            return
-                        d = result[index]
-                    entry.set_text(str(d))
-                    self.freeze = False
-                    self.entry_changed(entry, quantity)
+                self.freeze = True
+                d = decimal + Decimal(str(delta))
+                if delta < 0 and quantity != 'temperature':
+                    d = Decimal.max(d, Decimal('0'))
+                if quantity == 'numbers':
+                    result = convert_numbers(identifier, d)
+                    if result is None:
+                        self.freeze = False
+                        return
+                    d = result[index]
+                entry.set_text(str(d))
+                self.freeze = False
+                self.entry_changed(entry, quantity)
 
     def entry_increment(self, _, entry):
         self.adjust_entry(entry, 1)
