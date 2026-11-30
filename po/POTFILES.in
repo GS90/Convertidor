@@ -3,6 +3,7 @@
 data/tech.digiroad.Convertidor.desktop.in
 data/tech.digiroad.Convertidor.gschema.xml
 data/tech.digiroad.Convertidor.metainfo.xml.in
+src/constants.py
 src/convertidor.py
 src/gtk/help-overlay.ui
 src/gtk/window.ui

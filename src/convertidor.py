@@ -18,82 +18,13 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 #
 # <stuartdonald214@gmail.com> added chain & furlong to length converter,
-# helped begin implementing frequency/wavelength conversion
+# helped begin implementing frequency/wavelength conversion.
 
 
 from decimal import Decimal, getcontext
 from gettext import gettext as _
 
-
-constants = {
-    # energy
-    'Wh': _(
-        '<b>Watt-hour (SI)</b>\n'
-        '1 Wh = 3600 J (exact)'
-    ),
-    'eV': _(
-        '<b>2022 CODATA Value (SI 2019)</b>\n'
-        '1 eV = 1.602176634x10−19 J'
-    ),
-    'erg': _(
-        '<b>Erg</b>\n'
-        '1 erg = 1E-7 J (exact, CGS unit)'
-    ),
-    'cal (th)': _(
-        '<b>Thermochemical calorie</b>\n'
-        '1 cal (th) = 4.184 J (exact)'
-    ),
-    'cal (it)': _(
-        '<b>International Table calorie (IT)</b>\n'
-        '1 cal (it) = 4.1868 J (exact)'
-    ),
-    'ft-pdl': _(
-        '<b>Foot-poundal</b>\n'
-        '1 ft-pdl = 0.0421401100938048 J (exact)'
-    ),
-    'ft⋅lbf': _(
-        '<b>Foot-pound force (ft⋅lbf)</b>\n'
-        '1 ft⋅lbf = 1.3558179483314004 J (exact)'
-    ),
-    'Btu (th)': _(
-        '<b>British thermal unit (thermochemical)</b>\n'
-        '1 Btu (th) = 1054.3502644383 J'
-    ),
-    'Btu (it)': _(
-        '<b>British thermal unit (International Table, IT)</b>\n'
-        '1 Btu (it) = 1055.05585262 J'
-    ),
-    'thm (US)': _(
-        '<b>Therm (United States)</b>\n'
-        '1 thm (US) = 100 000 Btu (it) = 105 480 400 J'
-    ),
-    'thm (EC)': _(
-        '<b>Therm (European Community)</b>\n'
-        '1 thm (US) = 100 000 Btu (th) ≈ 105 505 585.257 J'
-    ),
-    # length
-    'ls': _(
-        '<b>The distance light travels in 1 second</b>\n'
-        '1 light-second (ls) = 299 792 458 m'
-    ),
-    'lmn': _(
-        'Based on 1/12 of a Julian year (365.25 days)'
-    ),
-    'ly': _(
-        'Julian year, 365.25 days'
-    ),
-    # wave
-    'RPM': _(
-        '<b>1 RPM = 1/60 Hz</b>\n'
-        'Used to measure the rotational speed of mechanical parts,\n'
-        'such as an engine crankshaft, a disk, or a fan.'
-    ),
-    'BPM': _(
-        '<b>1 BPM = 1/60 Hz</b>\n'
-        'Used to determine the tempo in music or the heart\n'
-        'rate (pulse) in medicine.'
-    ),
-}
+from .data import data
 
 
 # angle
@@ -128,10 +59,14 @@ quantities = {
             (_('Units of measurement'), ''),
         ),
         'units': (
-            (_('Second, "'), Decimal('1'), 0),
-            (_("Minute, '"), Decimal('60'), 0),
-            (_('Grad, ^g'), Decimal('3240'), 0),
-            (_('Degree, °'), Decimal('3600'), 0),
+            (_('Second, ″'), Decimal('1'), 0,
+                False, data['arc"second']),
+            (_('Minute, ′'), Decimal('60'), 0,
+                False, data["arc'minute"]),
+            (_('Gradian, gon'), Decimal('3240'), 0,
+                False, data['gon']),
+            (_('Degree, °'), Decimal('3600'), 0,
+                False, data['degree']),
             (_('Radian, rad'), Decimal('648000') / PI, 0),
             (_('Milliradian, mrad'), Decimal('648') / PI, 0),
             #   3600 * 180  = 648000
@@ -228,33 +163,33 @@ quantities = {
             (_('Terajoule, TJ'), Decimal('1E+12'), 0, True),
             # Electrical energy
             (_('Watt-hour, Wh'),
-                Decimal('3.6E+3'), 1, False, constants['Wh']),
+                Decimal('3.6E+3'), 1, False, data['wh']),
             (_('Kilowatt-hour, kWh'), Decimal('3.6E+6'), 1),
             (_('Megawatt-hour, MWh'), Decimal('3.6E+9'), 1),
             (_('Gigawatt-hour, GWh'), Decimal('3.6E+12'), 1, True),
             # Other energy units
             (_('Electronvolt, eV'),
-                Decimal('1.602176634E-19'), 2, False, constants['eV']),
-            (_('Erg, erg'), Decimal('1E-7'), 2, False, constants['erg']),
+                Decimal('1.602176634E-19'), 2, False, data['eV']),
+            (_('Erg, erg'), Decimal('1E-7'), 2, False, data['erg']),
             (_('Calorie (th), cal'),
-                Decimal('4.184'), 2, False, constants['cal (th)']),
+                Decimal('4.184'), 2, False, data['cal (th)']),
             (_('Calorie (it), cal'),
-                Decimal('4.1868'), 2, False, constants['cal (it)']),
+                Decimal('4.1868'), 2, False, data['cal (it)']),
             (_('Kilocalorie (th), kcal'), Decimal('4184'), 2),
             (_('Kilocalorie (it), kcal'), Decimal('4186.8'), 2),
             # Imperial and US customary systems
             (_('Foot-poundal, ft-pdl'),
-                Decimal('0.0421401100938048'), 3, False, constants['ft-pdl']),
+                Decimal('0.0421401100938048'), 3, False, data['ft-pdl']),
             (_('Foot-pound, ft⋅lbf'),
-                Decimal('1.3558179483314004'), 3, False, constants['ft⋅lbf']),
+                Decimal('1.3558179483314004'), 3, False, data['ft⋅lbf']),
             (_('British thermal unit (th), Btu'),
-                Decimal('1054.3502644383'), 3, False, constants['Btu (th)']),
+                Decimal('1054.3502644383'), 3, False, data['Btu (th)']),
             (_('British thermal unit (it), Btu'),
-                Decimal('1055.05585262'), 3, False, constants['Btu (it)']),
+                Decimal('1055.05585262'), 3, False, data['Btu (it)']),
             (_('Therm (US), thm'),
-                Decimal('105480400'), 3, False, constants['thm (US)']),
+                Decimal('105480400'), 3, False, data['thm (US)']),
             (_('Therm (EC), thm'),
-                Decimal('105505585.257'), 3, False, constants['thm (EC)']),
+                Decimal('105505585.257'), 3, False, data['thm (EC)']),
         )
     },
 
@@ -349,15 +284,15 @@ quantities = {
             # Astronomical distance units
             (_('Astronomical unit, au'), Decimal('1.4959787069100001E+23'), 3),
             (_('Light-second, ls'),
-                Decimal('2.99792458E+20'), 3, True, constants['ls']),
+                Decimal('2.99792458E+20'), 3, True, data['ls']),
             (_('Light-minute, lm'), Decimal('1.798754748E+22'), 3, True),
             (_('Light-hour, lh'), Decimal('1.0792528488E+24'), 3, True),
             (_('Light-day, ld'), Decimal('2.59020683712E+25'), 3, True),
             (_('Light-week, lw'), Decimal('1.813144785984E+26'), 3, True),
             (_('Light-month, lmn'),
-                Decimal('7.883942055625E+26'), 3, True, constants['lmn']),
+                Decimal('7.883942055625E+26'), 3, True),
             (_('Light-year, ly'),
-                Decimal('9.4607304725808E+27'), 3, False, constants['ly']),
+                Decimal('9.4607304725808E+27'), 3, False),
             (_('Parsec, pc'), Decimal('3.085677581E+28'), 3),
         ),
     },
@@ -659,9 +594,9 @@ quantities = {
             (_('Radian per second, rad/s'),
                 Decimal('1') / (Decimal('2') * PI), 1),
             (_('Revolutions per minute, RPM'),
-                Decimal('1') / Decimal('60'), 1, False, constants['RPM']),
+                Decimal('1') / Decimal('60'), 1, False, data['rpm']),
             (_('Beats per minute, BPM'),
-                Decimal('1') / Decimal('60'), 1, False, constants['BPM']),
+                Decimal('1') / Decimal('60'), 1, False, data['bpm']),
             # Wavelength, metric system
             (_('Angstrom, Å'), Decimal('1E-10'), 2),
             (_('Wavelength, picometer'), Decimal('1E-12'), 2, True),
@@ -813,16 +748,26 @@ def convert_numbers(identifier: str, value: Decimal | str) -> list[str] | None:
 
     if type(value) is Decimal:
         value_int = int(value.to_integral_value(rounding='ROUND_HALF_UP'))
-        value_str = str(value_int)
+        # value_str = representation in the original numeral system
+        match identifier:
+            case 'decimal': value_str = str(value_int)
+            case 'hexadecimal': value_str = hex(value_int)[2:].upper()
+            case 'octal': value_str = oct(value_int)[2:]
+            case 'binary': value_str = bin(value_int)[2:]
+            case _: return None
     elif type(value) is str:
         value_str = value
-        if identifier == 'hexadecimal':
-            try:
-                value_int = int(value_str, 16)
-            except ValueError:
-                return None
-        else:
+        try:
+            match identifier:
+                case 'decimal': value_int = int(value_str, 10)
+                case 'hexadecimal': value_int = int(value_str, 16)
+                case 'octal': value_int = int(value_str, 8)
+                case 'binary': value_int = int(value_str, 2)
+                case _: return None
+        except ValueError:
             return None
+    else:
+        return None
 
     match identifier:
         case 'decimal':
@@ -840,22 +785,17 @@ def convert_numbers(identifier: str, value: Decimal | str) -> list[str] | None:
                 bin(value_int)[2:],
             ]
         case 'octal':
-            d = int(value_str, 8)
             result = [
-                str(d),
-                hex(d)[2:].upper(),
+                str(value_int),
+                hex(value_int)[2:].upper(),
                 value_str,
-                bin(d)[2:],
+                bin(value_int)[2:],
             ]
         case 'binary':
-            try:
-                d = int(value_str, 2)
-            except ValueError:
-                return None
             result = [
-                str(d),
-                hex(d)[2:].upper(),
-                oct(d)[2:],
+                str(value_int),
+                hex(value_int)[2:].upper(),
+                oct(value_int)[2:],
                 value_str,
             ]
 

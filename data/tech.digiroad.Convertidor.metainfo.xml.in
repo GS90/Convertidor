@@ -5,7 +5,7 @@
   <name>Convertidor</name>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
-  <summary>Converting units of measurement</summary>
+  <summary>Unit converter</summary>
   <developer id="tech.digiroad">
     <name>Golodnikov Sergey</name>
   </developer>

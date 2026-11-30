@@ -29,6 +29,7 @@ configure_file(
 convertidor_sources = [
   '__init__.py',
   'convertidor.py',
+  'data.py',
   'main.py',
   'window.py',
 ]

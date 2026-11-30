@@ -217,11 +217,15 @@ class ConvertidorApplication(Adw.Application):
             element[1].unselect_all()
         self.w.overlay.add_toast(Adw.Toast(title=self.w.ts_reset, timeout=2))
 
-    def entry_get(self, entry) -> tuple[Decimal | str, int | None] | None:
+    def entry_get(self,
+                  entry,
+                  quantity=None) -> tuple[Decimal | str, int | None] | None:
         try:
             text = entry.get_text().replace(',', '.').strip()
             if text == '':
                 text = '0'
+            if quantity == 'numbers':
+                return text, None  # don't lose the numeral system
             decimal = Decimal(text)
             exponent = decimal.as_tuple().exponent
             if type(exponent) is not int:
@@ -240,7 +244,7 @@ class ConvertidorApplication(Adw.Application):
 
         entry_index = entry.get_name()
 
-        value = self.entry_get(entry)
+        value = self.entry_get(entry, quantity)
         if value is None:
             return
 
