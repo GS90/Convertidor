@@ -25,7 +25,7 @@ gi.require_version('Gtk', '4.0')
 gi.require_version('Adw', '1')
 from gi.repository import Gtk, Gio, Adw, Gdk, GLib
 
-from .convertidor import quantities, conversion
+from .convertidor import quantities, conversion, convert_numbers
 from .window import ConvertidorWindow
 
 
@@ -279,18 +279,33 @@ class ConvertidorApplication(Adw.Application):
         self.freeze = False
 
     def adjust_entry(self, entry, delta):
-        value = self.entry_get(entry)
+        quantity = self.recent_quantity[1]
+        value = self.entry_get(entry, quantity)
         if value is not None:
-            decimal, exponent = value
+            if quantity == 'numbers':
+                index = int(entry.get_name())
+                identifier = quantities[quantity]['units'][index][1]
+                result = convert_numbers(identifier, value[0])
+                if result is None:
+                    return
+                decimal, exponent = Decimal(result[0]), 0
+            else:
+                decimal, exponent = value
             if isinstance(decimal, Decimal) and exponent is not None:
                 if exponent < 1:
                     self.freeze = True
                     d = decimal + Decimal(str(delta))
                     if delta < 0:
                         d = Decimal.max(d, Decimal('0'))
+                    if quantity == 'numbers':
+                        result = convert_numbers(identifier, d)
+                        if result is None:
+                            self.freeze = False
+                            return
+                        d = result[index]
                     entry.set_text(str(d))
                     self.freeze = False
-                    self.entry_changed(entry, self.recent_quantity[1])
+                    self.entry_changed(entry, quantity)
 
     def entry_increment(self, _, entry):
         self.adjust_entry(entry, 1)
