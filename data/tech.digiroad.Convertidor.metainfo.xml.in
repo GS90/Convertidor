@@ -51,6 +51,16 @@
 
   <releases>
 
+    <release version="1.5.0" date="2026-12-02">
+      <description translate="no">
+        <ul>
+          <li>Improved calculation accuracy and updated unit definitions and conversion factors to align with the SI and relevant IEC, NIST, and IAU references.</li>
+          <li>Added and expanded reference notes covering unit definitions, standards, and physical constants.</li>
+          <li>Updated the Russian translation and fixed bugs.</li>
+        </ul>
+      </description>
+    </release>
+
     <release version="1.4.2" date="2026-04-10">
       <description translate="no">
         <ul>

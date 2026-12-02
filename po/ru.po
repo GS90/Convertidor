@@ -21,12 +21,12 @@ msgstr ""
 "X-DL-Branch: \n"
 "X-DL-Domain: \n"
 
-#: data/tech.digiroad.Convertidor.desktop.in:3
+#: data/tech.digiroad.Convertidor.desktop.in:2
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:5 src/gtk/window.ui:185
 msgid "Convertidor"
 msgstr "Convertidor"
 
-#: data/tech.digiroad.Convertidor.desktop.in:9
+#: data/tech.digiroad.Convertidor.desktop.in:8
 msgid "units;converter;measurement"
 msgstr "converter;units;measurement;конвертер;единицы;измерение"
 
@@ -130,9 +130,12 @@ msgstr "Показать устаревшие единицы измерения"
 msgid "Unit converter"
 msgstr "Конвертер единиц измерения"
 
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:10
+msgid "Golodnikov Sergey"
+msgstr "Голодников Сергей"
+
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:14 src/window.py:65
-msgid ""
-"Convertidor is a handy, high-precision unit converter."
+msgid "Convertidor is a handy, high-precision unit converter."
 msgstr "Convertidor — это удобный и высокоточный конвертер единиц измерения."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:15
@@ -166,86 +169,6 @@ msgstr "Convertidor, светлая тема"
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:48
 msgid "Convertidor in dark mode"
 msgstr "Convertidor, тёмная тема"
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:57
-msgid "Added unit conversion for Frequency and Wavelength."
-msgstr "Добавлено преобразование единиц «Частота» и «Длина волны»."
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:58
-msgid "Other improvements and additions."
-msgstr "Другие улучшения и дополнения."
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:66
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:95
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:66
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:95
-msgid "Energy unit calculation fixed and improved."
-msgstr "Исправлен и улучшен расчёт единиц энергии."
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:67
-msgid "Added hints (constants)."
-msgstr "Добавлены подсказки (константы)."
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:68
-msgid "Improved user interface."
-msgstr "Улучшен пользовательский интерфейс."
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:69
-msgid "Update runtime."
-msgstr "Обновление среды выполнения (runtime)."
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:76
-msgid "Detect system color theme."
-msgstr "Определение системной цветовой темы."
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:82
-msgid "Temperature calculation: corrected and improved."
-msgstr "Расчёт температуры: исправлен и улучшен."
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:88
-msgid "Fuel consumption: fixed and improved."
-msgstr "Расход топлива: исправлен и улучшен."
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:96
-msgid "Theme switching improvements."
-msgstr "Улучшения переключения темы."
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:103
-msgid ""
-"Added the ability to hide and display secondary derived units of measurement."
-msgstr "Добавлена возможность скрывать и показывать второстепенные производные единицы измерения."
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:109
-msgid "Various fixes and improvements."
-msgstr "Различные исправления и улучшения."
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:116
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:133
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:116
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:133
-msgid "Minor improvements."
-msgstr "Незначительные улучшения."
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:117
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:126
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:117
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:126
-msgid "Translation update (Russian)."
-msgstr "Обновление перевода (русский язык)."
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:125
-msgid "Minor fixes."
-msgstr "Незначительные исправления."
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:139
-msgid ""
-"In the new version, a rounding (quantize) feature has been added, and the "
-"default settings have been improved."
-msgstr "В новой версии добавлена функция округления (quantize) и улучшены настройки по умолчанию."
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:145
-msgid "Initial release."
-msgstr "Первый выпуск."
 
 #: src/convertidor.py:60
 msgid "Angle"
@@ -1713,14 +1636,21 @@ msgid ""
 "\n"
 "Used for high-precision angular measurements in astronomy, geodesy, and "
 "ballistics. Example: 1′ = 60″."
-msgstr "<b>1/60 угловой минуты ( ′ )</b>\n\nИспользуется для высокоточных угловых измерений в астрономии, геодезии и баллистике. Пример: 1′ = 60″."
+msgstr ""
+"<b>1/60 угловой минуты ( ′ )</b>\n"
+"\n"
+"Используется для высокоточных угловых измерений в астрономии, геодезии и "
+"баллистике. Пример: 1′ = 60″."
 
 #: src/data.py:32
 msgid ""
 "<b>1/60 of a degree ( ° )</b>\n"
 "\n"
 "Commonly used in navigation, cartography, and surveying. Example: 1° = 60′."
-msgstr "<b>1/60 градуса ( ° )</b>\n\nШироко используется в навигации, картографии и геодезии. Пример: 1° = 60′."
+msgstr ""
+"<b>1/60 градуса ( ° )</b>\n"
+"\n"
+"Широко используется в навигации, картографии и геодезии. Пример: 1° = 60′."
 
 #: src/data.py:37
 msgid ""
@@ -1728,14 +1658,21 @@ msgid ""
 "\n"
 "A full circle contains 400 gon. Used in engineering and geodesy. Example: "
 "90° = 100 gon."
-msgstr "<b>1/100 прямого угла</b>\n\nПолный круг содержит 400 гонов. Используется в инженерии и геодезии. Пример: 90° = 100 гон."
+msgstr ""
+"<b>1/100 прямого угла</b>\n"
+"\n"
+"Полный круг содержит 400 гонов. Используется в инженерии и геодезии. Пример: "
+"90° = 100 гон."
 
 #: src/data.py:43
 msgid ""
 "<b>1/360 of a full rotation</b>\n"
 "\n"
 "The most widely used unit for measuring angles."
-msgstr "<b>1/360 полного оборота</b>\n\nСамая распространённая единица измерения углов."
+msgstr ""
+"<b>1/360 полного оборота</b>\n"
+"\n"
+"Самая распространённая единица измерения углов."
 
 #: src/data.py:47
 msgid ""
@@ -1744,19 +1681,28 @@ msgid ""
 "One radian equals the angle subtended by an arc equal in length to the "
 "radius. A full circle contains 2π ≈ 6.283 radians. Used in trigonometry, "
 "calculus, and physics. Example: 180° = π rad ≈ 3.14159 rad."
-msgstr "<b>Стандартная единица угла в математике и физике</b>\n\nОдин радиан — угол, опирающийся на дугу, равную по длине радиусу. Полный круг содержит 2π ≈ 6,283 радиан. Используется в тригонометрии, математическом анализе и физике. Пример: 180° = π рад ≈ 3,14159 рад."
+msgstr ""
+"<b>Стандартная единица угла в математике и физике</b>\n"
+"\n"
+"Один радиан — угол, опирающийся на дугу, равную по длине радиусу. Полный "
+"круг содержит 2π ≈ 6,283 радиан. Используется в тригонометрии, "
+"математическом анализе и физике. Пример: 180° = π рад ≈ 3,14159 рад."
 
 #: src/data.py:56
 msgid ""
 "<b>Watt-hour (Wh)</b>\n"
 "1 Wh = 3600 J (exact)"
-msgstr "<b>Ватт-час</b>\n1 Wh = 3600 Дж (точно)"
+msgstr ""
+"<b>Ватт-час</b>\n"
+"1 Wh = 3600 Дж (точно)"
 
 #: src/data.py:60
 msgid ""
 "<b>Exact value since the SI redefinition (2019)</b>\n"
 "1 eV = 1.602176634×10⁻¹⁹ J (exact)"
-msgstr "<b>Точное значение с момента переопределения СИ (2019)</b>\n1 эВ = 1,602176634×10⁻¹⁹ Дж (точно)"
+msgstr ""
+"<b>Точное значение с момента переопределения СИ (2019)</b>\n"
+"1 эВ = 1,602176634×10⁻¹⁹ Дж (точно)"
 
 #: src/data.py:64
 msgid ""
@@ -1794,13 +1740,17 @@ msgstr ""
 msgid ""
 "<b>Foot-pound force (ft-lbf)</b>\n"
 "1 ft-lbf = 1.3558179483314004 J (exact)"
-msgstr "<b>Фут-фунт-сила (ft-lbf)</b>\n1 ft-lbf = 1,3558179483314004 Дж (точно)"
+msgstr ""
+"<b>Фут-фунт-сила (ft-lbf)</b>\n"
+"1 ft-lbf = 1,3558179483314004 Дж (точно)"
 
 #: src/data.py:84
 msgid ""
 "<b>British thermal unit (thermochemical)</b>\n"
 "1 Btu (th) = 4.184 × 453.59237 × 5/9 = 1054.35026449 J"
-msgstr "<b>Британская тепловая единица (термохимическая)</b>\n1 Btu (th) = 4,184 × 453,59237 × 5/9 = 1054,35026449 Дж"
+msgstr ""
+"<b>Британская тепловая единица (термохимическая)</b>\n"
+"1 Btu (th) = 4,184 × 453,59237 × 5/9 = 1054,35026449 Дж"
 
 #: src/data.py:88
 msgid ""
@@ -1822,13 +1772,17 @@ msgstr ""
 msgid ""
 "<b>Therm (United Kingdom)</b>\n"
 "1 thm (UK) = 105 505 585.257348 J ≈ 100 000 Btu"
-msgstr "<b>Терм (ВБ)</b>\n1 thm (UK) = 105 505 585,257348 Дж ≈ 100 000 Btu"
+msgstr ""
+"<b>Терм (ВБ)</b>\n"
+"1 thm (UK) = 105 505 585,257348 Дж ≈ 100 000 Btu"
 
 #: src/data.py:100
 msgid ""
 "<b>Therm (European Community)</b>\n"
 "1 thm (EC) = 105 506 000 J ≈ 100 000 Btu"
-msgstr "<b>Терм (ЕС)</b>\n1 thm (EC) = 105 506 000 Дж ≈ 100 000 Btu"
+msgstr ""
+"<b>Терм (ЕС)</b>\n"
+"1 thm (EC) = 105 506 000 Дж ≈ 100 000 Btu"
 
 #: src/data.py:106
 msgid ""
@@ -1916,7 +1870,9 @@ msgstr ""
 msgid ""
 "<b>The distance light travels in 1 second</b>\n"
 "1 light-second (ls) = 299 792 458 m"
-msgstr "<b>Расстояние, которое свет проходит за 1 секунду</b>\n1 световая секунда (ls) = 299 792 458 м"
+msgstr ""
+"<b>Расстояние, которое свет проходит за 1 секунду</b>\n"
+"1 световая секунда (ls) = 299 792 458 м"
 
 #: src/data.py:157
 msgid ""
@@ -1942,7 +1898,8 @@ msgid ""
 "1 nmi = 1852 m (exact, International Hydrographic Conference, 1929)"
 msgstr ""
 "<b>Морская миля</b>\n"
-"1 морская миля = 1852 м (точно, Международная гидрографическая конференция, 1929)"
+"1 морская миля = 1852 м (точно, Международная гидрографическая конференция, "
+"1929)"
 
 #: src/data.py:170
 msgid ""
@@ -2028,13 +1985,19 @@ msgid ""
 "<b>1 RPM = 1 revolution per minute</b>\n"
 "Used to measure the rotational speed of mechanical parts, such as an engine "
 "crankshaft, a disk, or a fan."
-msgstr "<b>1 RPM = 1 оборот в минуту</b>\nИспользуется для измерения частоты вращения механических деталей, таких как коленчатый вал двигателя, диск или вентилятор."
+msgstr ""
+"<b>1 RPM = 1 оборот в минуту</b>\n"
+"Используется для измерения частоты вращения механических деталей, таких как "
+"коленчатый вал двигателя, диск или вентилятор."
 
 #: src/data.py:226
 msgid ""
 "<b>1 BPM = 1 beat per minute</b>\n"
 "Used to indicate musical tempo or heart rate in medicine."
-msgstr "<b>1 BPM = 1 удар в минуту</b>\nИспользуется для указания темпа в музыке или частоты сердечных сокращений (пульса) в медицине."
+msgstr ""
+"<b>1 BPM = 1 удар в минуту</b>\n"
+"Используется для указания темпа в музыке или частоты сердечных сокращений "
+"(пульса) в медицине."
 
 #: src/gtk/help-overlay.ui:11
 msgctxt "shortcut window"
@@ -2124,8 +2087,64 @@ msgstr "Значения сброшены"
 msgid "Value copied"
 msgstr "Значение скопировано"
 
-#~ msgid "Golodnikov Sergey"
-#~ msgstr "Голодников Сергей"
+#~ msgid "Added unit conversion for Frequency and Wavelength."
+#~ msgstr "Добавлено преобразование единиц «Частота» и «Длина волны»."
+
+#~ msgid "Other improvements and additions."
+#~ msgstr "Другие улучшения и дополнения."
+
+#~ msgid "Energy unit calculation fixed and improved."
+#~ msgstr "Исправлен и улучшен расчёт единиц энергии."
+
+#~ msgid "Added hints (constants)."
+#~ msgstr "Добавлены подсказки (константы)."
+
+#~ msgid "Improved user interface."
+#~ msgstr "Улучшен пользовательский интерфейс."
+
+#~ msgid "Update runtime."
+#~ msgstr "Обновление среды выполнения (runtime)."
+
+#~ msgid "Detect system color theme."
+#~ msgstr "Определение системной цветовой темы."
+
+#~ msgid "Temperature calculation: corrected and improved."
+#~ msgstr "Расчёт температуры: исправлен и улучшен."
+
+#~ msgid "Fuel consumption: fixed and improved."
+#~ msgstr "Расход топлива: исправлен и улучшен."
+
+#~ msgid "Theme switching improvements."
+#~ msgstr "Улучшения переключения темы."
+
+#~ msgid ""
+#~ "Added the ability to hide and display secondary derived units of "
+#~ "measurement."
+#~ msgstr ""
+#~ "Добавлена возможность скрывать и показывать второстепенные производные "
+#~ "единицы измерения."
+
+#~ msgid "Various fixes and improvements."
+#~ msgstr "Различные исправления и улучшения."
+
+#~ msgid "Minor improvements."
+#~ msgstr "Незначительные улучшения."
+
+#~ msgid "Translation update (Russian)."
+#~ msgstr "Обновление перевода (русский язык)."
+
+#~ msgid "Minor fixes."
+#~ msgstr "Незначительные исправления."
+
+#~ msgid ""
+#~ "In the new version, a rounding (quantize) feature has been added, and the "
+#~ "default settings have been improved."
+#~ msgstr ""
+#~ "В новой версии добавлена функция округления (quantize) и улучшены "
+#~ "настройки по умолчанию."
+
+#~ msgid "Initial release."
+#~ msgstr "Первый выпуск."
 
 #~ msgid "Data transfer rates"
 #~ msgstr "Скорости передачи данных"

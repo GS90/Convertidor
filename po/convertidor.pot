@@ -16,12 +16,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: data/tech.digiroad.Convertidor.desktop.in:3
+#: data/tech.digiroad.Convertidor.desktop.in:2
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:5 src/gtk/window.ui:185
 msgid "Convertidor"
 msgstr ""
 
-#: data/tech.digiroad.Convertidor.desktop.in:9
+#: data/tech.digiroad.Convertidor.desktop.in:8
 msgid "units;converter;measurement"
 msgstr ""
 
@@ -125,6 +125,10 @@ msgstr ""
 msgid "Unit converter"
 msgstr ""
 
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:10
+msgid "Golodnikov Sergey"
+msgstr ""
+
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:14 src/window.py:65
 msgid "Convertidor is a handy, high-precision unit converter."
 msgstr ""
@@ -159,80 +163,6 @@ msgstr ""
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:48
 msgid "Convertidor in dark mode"
-msgstr ""
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:57
-msgid "Added unit conversion for Frequency and Wavelength."
-msgstr ""
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:58
-msgid "Other improvements and additions."
-msgstr ""
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:66
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:95
-msgid "Energy unit calculation fixed and improved."
-msgstr ""
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:67
-msgid "Added hints (constants)."
-msgstr ""
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:68
-msgid "Improved user interface."
-msgstr ""
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:69
-msgid "Update runtime."
-msgstr ""
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:76
-msgid "Detect system color theme."
-msgstr ""
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:82
-msgid "Temperature calculation: corrected and improved."
-msgstr ""
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:88
-msgid "Fuel consumption: fixed and improved."
-msgstr ""
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:96
-msgid "Theme switching improvements."
-msgstr ""
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:103
-msgid ""
-"Added the ability to hide and display secondary derived units of measurement."
-msgstr ""
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:109
-msgid "Various fixes and improvements."
-msgstr ""
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:116
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:133
-msgid "Minor improvements."
-msgstr ""
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:117
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:126
-msgid "Translation update (Russian)."
-msgstr ""
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:125
-msgid "Minor fixes."
-msgstr ""
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:139
-msgid ""
-"In the new version, a rounding (quantize) feature has been added, and the "
-"default settings have been improved."
-msgstr ""
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:145
-msgid "Initial release."
 msgstr ""
 
 #: src/convertidor.py:60
