@@ -51,7 +51,7 @@
 
   <releases>
 
-    <release version="1.5.0" date="2026-12-02">
+    <release version="1.5.1" date="2026-12-03">
       <description translate="no">
         <ul>
           <li>Improved calculation accuracy and updated unit definitions and conversion factors to align with the SI and relevant IEC, NIST, and IAU references.</li>

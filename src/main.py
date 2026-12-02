@@ -29,7 +29,7 @@ from .convertidor import quantities, conversion, convert_numbers
 from .window import ConvertidorWindow
 
 
-APP_VERSION = '1.5.0'
+APP_VERSION = '1.5.1'
 
 
 class ConvertidorApplication(Adw.Application):
@@ -40,8 +40,7 @@ class ConvertidorApplication(Adw.Application):
                          resource_base_path='/tech/digiroad/Convertidor')
         self.create_action('quit', lambda *_: self.quit(), ['<primary>q'])
         self.create_action('about', self.about_action, None)
-        self.create_action('preferences',
-                           self.preferences_action,
+        self.create_action('preferences', self.preferences_action,
                            ['<primary>p'])
 
     def do_activate(self):
@@ -174,7 +173,8 @@ class ConvertidorApplication(Adw.Application):
 
             entry = Gtk.Entry(
                 hexpand=True,
-                input_purpose='digits' if key != 'numbers' else 'none',
+                input_purpose=(Gtk.InputPurpose.DIGITS if key != 'numbers'
+                               else Gtk.InputPurpose.FREE_FORM),
                 name=str(index),
                 # text='0',
             )
