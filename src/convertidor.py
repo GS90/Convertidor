@@ -279,6 +279,7 @@ quantities = {
             (_('Kilometer, km'), Decimal('1E+15'), 0),
             # Imperial and US customary systems
             (_('Inch, in'), Decimal('2.54E+10'), 1),
+            (_('Mil, mil'), Decimal('2.54E+7'), 1, False, data['mil']),
             (_('Inch (US survey), in'),
                 (Decimal('1E+14'), Decimal('3937')), 1),
             (_('Foot, ft'), Decimal('3.048E+11'), 1),

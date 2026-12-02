@@ -153,6 +153,12 @@ data = {
         '<b>The distance light travels in 1 second</b>\n'
         '1 light-second (ls) = 299 792 458 m'
     ),
+    'mil': _(
+        '<b>Mil (thou)</b>\n'
+        '1 mil = 0.001 inch = 25.4 µm (exact). '
+        'Standard unit of length in PCB design and microelectronics '
+        'for trace width and copper thickness.'
+    ),
     'au': _(
         '<b>Astronomical unit (IAU 2012)</b>\n'
         '1 au = 149 597 870 700 m (exact)'
