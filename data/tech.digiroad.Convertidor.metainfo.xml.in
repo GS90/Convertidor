@@ -11,14 +11,14 @@
   </developer>
 
   <description>
-    <p>Convertidor is a handy and high precision application for converting units of measurement.</p>
+    <p>Convertidor is a handy, high-precision unit converter.</p>
     <p>Features:</p>
     <ul>
       <li>Conversion of 300+ units of measurement.</li>
-      <li>Instant and accurate (synchronous) unit conversion.</li>
-      <li>Control of calculation accuracy.</li>
+      <li>Real-time, bidirectional unit conversion as you type.</li>
+      <li>Customizable decimal precision.</li>
       <li>Intuitive and user-friendly interface.</li>
-      <li>Tips for units and constants.</li>
+      <li>Built-in notes for units, standards, and constants.</li>
     </ul>
   </description>
 
@@ -34,8 +34,8 @@
   <content_rating type="oars-1.1"/>
 
   <branding>
-    <color type="primary" scheme_preference="light">#f6f5f4</color>
-    <color type="primary" scheme_preference="dark">#77767b</color>
+    <color type="primary" scheme_preference="light">#f8e4e6</color>
+    <color type="primary" scheme_preference="dark">#5e171d</color>
   </branding>
 
   <screenshots>

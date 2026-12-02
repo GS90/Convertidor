@@ -21,7 +21,7 @@
 # helped begin implementing frequency/wavelength conversion.
 
 
-from decimal import Decimal, DecimalException, getcontext
+from decimal import Decimal, DecimalException, localcontext
 from gettext import gettext as _
 
 from .data import data
@@ -70,7 +70,8 @@ quantities = {
                 False, data['gon']),
             (_('Degree, °'), Decimal('3600'), 0,
                 False, data['degree']),
-            (_('Radian, rad'), (Decimal('648000'), PI), 0),
+            (_('Radian, rad'), (Decimal('648000'), PI), 0,
+                False, data['radian']),
             (_('Milliradian, mrad'), (Decimal('648'), PI), 0),
             #   3600 * 180  = 648000
             # 648000 / 1000 = 648
@@ -86,7 +87,7 @@ quantities = {
         'units': (
             # Metric system
             (_('Square nanometer, nm^2'), Decimal('1'), 0, True),
-            (_('Square micrometer μm^2'), Decimal('1E+6'), 0, True),
+            (_('Square micrometer, μm^2'), Decimal('1E+6'), 0, True),
             (_('Square millimeter, mm^2'), Decimal('1E+12'), 0),
             (_('Square centimeter, cm^2'), Decimal('1E+14'), 0),
             (_('Square decimeter, dm^2'), Decimal('1E+16'), 0, True),
@@ -100,25 +101,28 @@ quantities = {
                 Decimal('2.237952291797391849E+40'), 0),
             # Imperial and US customary systems
             (_('Square inch, in^2'), Decimal('6.4516E+14'), 1),
-            (_('Square foot, ft^2'), Decimal('92903039999997600'), 1),
-            (_('Square foot (US), ft^2'), Decimal('92903411613275790'), 1),
-            (_('Square yard, yd^2'), Decimal('836127359999986200'), 1),
+            (_('Square foot, ft^2'), Decimal('9.290304E+16'), 1),
+            (_('Square foot (US survey), ft^2'),
+                (Decimal('1.44E+24'), Decimal('15499969')), 1),
+            (_('Square yard, yd^2'), Decimal('8.3612736E+17'), 1),
             (_('Acre, ac'), Decimal('4.0468564224E+21'), 1),
-            (_('Acre (US), ac'), Decimal('4.0468726099999997E+21'), 1),
+            (_('Acre (US survey), ac'),
+                (Decimal('6.27264E+28'), Decimal('15499969')), 1),
             (_('Square mile, mi^2'), Decimal('2.589988110336E+24'), 1),
-            (_('Square mile (US), mi^2'), Decimal('2.58999847031952E+24'), 1),
+            (_('Square mile (US survey), mi^2'),
+                (Decimal('4.0144896E+31'), Decimal('15499969')), 1),
         ),
     },
 
     'digital': {
         'title': _('Digital data'),
         'pattern': (
-            (_('Data transfer rates'), ''),
-            (_('Size of files and data'), ''),
-            (_('Binary contexts'), ''),
+            (_('Decimal bits'), ''),
+            (_('Decimal bytes'), ''),
+            (_('Binary bytes'), ''),
         ),
         'units': (
-            # Data transfer rates
+            # Decimal bits
             (_('Bit, b'), Decimal('1'), 0),
             (_('Kilobit, Kb'), Decimal('1E+3'), 0),
             (_('Megabit, Mb'), Decimal('1E+6'), 0),
@@ -126,7 +130,7 @@ quantities = {
             (_('Terabit, Tb'), Decimal('1E+12'), 0),
             (_('Petabit, Pb'), Decimal('1E+15'), 0, True),
             (_('Exabit, Eb'), Decimal('1E+18'), 0, True),
-            # Size of files and data
+            # Decimal bytes
             (_('Byte, B'), Decimal('8'), 1),
             (_('Kilobyte, KB'), Decimal('8E+3'), 1),
             (_('Megabyte, MB'), Decimal('8E+6'), 1),
@@ -134,7 +138,7 @@ quantities = {
             (_('Terabyte, TB'), Decimal('8E+12'), 1),
             (_('Petabyte, PB'), Decimal('8E+15'), 1, True),
             (_('Exabyte, EB'), Decimal('8E+18'), 1, True),
-            # Binary contexts
+            # Binary bytes
             (_('Kibibyte, KiB'), Decimal('8192'), 2),
             (_('Mebibyte, MiB'), Decimal('8388608'), 2),
             (_('Gibibyte, GiB'), Decimal('8589934592'), 2),
@@ -183,16 +187,19 @@ quantities = {
             # Imperial and US customary systems
             (_('Foot-poundal, ft-pdl'),
                 Decimal('0.0421401100938048'), 3, False, data['ft-pdl']),
-            (_('Foot-pound, ft⋅lbf'),
-                Decimal('1.3558179483314004'), 3, False, data['ft⋅lbf']),
+            (_('Foot-pound, ft-lbf'),
+                Decimal('1.3558179483314004'), 3, False, data['ft-lbf']),
             (_('British thermal unit (th), Btu'),
-                Decimal('1054.3502644383'), 3, False, data['Btu (th)']),
+                (Decimal('9.4891523804E+3'), Decimal('9')), 3, False,
+                data['Btu (th)']),
             (_('British thermal unit (it), Btu'),
                 Decimal('1055.05585262'), 3, False, data['Btu (it)']),
             (_('Therm (US), thm'),
                 Decimal('105480400'), 3, False, data['thm (US)']),
+            (_('Therm (UK), thm'),
+                Decimal('105505585.257348'), 3, False, data['thm (UK)']),
             (_('Therm (EC), thm'),
-                Decimal('105505585.257'), 3, False, data['thm (EC)']),
+                Decimal('105506000'), 3, False, data['thm (EC)']),
         )
     },
 
@@ -202,7 +209,6 @@ quantities = {
             (_('Newton units'), ''),
             (_('Other force units'), ''),
             (_('Imperial and US customary systems'), 'imperial'),
-            (_('Legacy units'), 'legacy'),
         ),
         'units': (
             # Newton units
@@ -215,7 +221,7 @@ quantities = {
             (_('Centinewton, cN'), Decimal('1E+16'), 0, True),
             (_('Decinewton, dN'), Decimal('1E+17'), 0, True),
             (_('Newton, N'), Decimal('1E+18'), 0),
-            (_('Dekanewton, daN'), Decimal('1E+19'), 0, True),
+            (_('Decanewton, daN'), Decimal('1E+19'), 0, True),
             (_('Hectonewton, hN'), Decimal('1E+20'), 0, True),
             (_('Kilonewton, kN'), Decimal('1E+21'), 0),
             (_('Meganewton, MN'), Decimal('1E+24'), 0),
@@ -225,15 +231,14 @@ quantities = {
             (_('Exanewton, EN'), Decimal('1E+36'), 0, True),
             # Other force units
             (_('Dyne, dyn'), Decimal('1E+13'), 1),
-            (_('Kilogram-force, kgf'), Decimal('9806650000000272000'), 1),
+            (_('Kilogram-force, kgf'), Decimal('9.80665E+18'), 1),
             (_('Ton-force (metric), tf'), Decimal('9.80665E+21'), 1),
             # Imperial and US customary systems
-            (_('Poundal, pdl'), Decimal('138254954375999900'), 2),
-            (_('Kip, kip'), Decimal('4.448221615E+21'), 2),
-            (_('Ton-force (short)'), Decimal('8.89644323E+21'), 2),
-            (_('Ton-force (long)'), Decimal('9.964016418E+21'), 2),
-            # Legacy units
-            (_('Pond-force, lbf'), Decimal('4448221615254771700'), 3),
+            (_('Poundal, pdl'), Decimal('1.38254954376E+17'), 2),
+            (_('Pound-force, lbf'), Decimal('4.4482216152605E+18'), 2),
+            (_('Kip, kip'), Decimal('4.4482216152605E+21'), 2),
+            (_('Ton-force (short), tn.f'), Decimal('8.896443230521E+21'), 2),
+            (_('Ton-force (long), lt.f'), Decimal('9.96401641818352E+21'), 2),
         )
     },
 
@@ -274,29 +279,36 @@ quantities = {
             (_('Kilometer, km'), Decimal('1E+15'), 0),
             # Imperial and US customary systems
             (_('Inch, in'), Decimal('2.54E+10'), 1),
-            (_('Inch (US), in'), Decimal('25400050800'), 1),
+            (_('Inch (US survey), in'),
+                (Decimal('1E+14'), Decimal('3937')), 1),
             (_('Foot, ft'), Decimal('3.048E+11'), 1),
-            (_('Foot (US), ft'), Decimal('304800609601.21906'), 1),
+            (_('Foot (US survey), ft'),
+                (Decimal('1.2E+15'), Decimal('3937')), 1,
+                False, data['ft-us']),
             (_('Yard, yd'), Decimal('9.144E+11'), 1),
             (_('Chain, ch'), Decimal('2.01168E+13'), 1),
             (_('Furlong, fur'), Decimal('2.01168E+14'), 1),
             (_('Mile, mi'), Decimal('1.609344E+15'), 1),
-            (_('Statute mile (US), mi'), Decimal('1609347218694436'), 1),
+            (_('Statute mile (US survey), mi'),
+                (Decimal('6.336E+18'), Decimal('3937')), 1),
             # Nautical units of length
-            (_('Nautical mile, nmi'), Decimal('1.852E+15'), 2),
+            (_('Nautical mile, nmi'), Decimal('1.852E+15'), 2,
+                False, data['nmi']),
             # Astronomical distance units
-            (_('Astronomical unit, au'), Decimal('1.495978707E+23'), 3),
-            (_('Light-second, ls'),
-                Decimal('2.99792458E+20'), 3, True, data['ls']),
+            (_('Light-second, ls'), Decimal('2.99792458E+20'), 3,
+                True, data['ls']),
             (_('Light-minute, lm'), Decimal('1.798754748E+22'), 3, True),
+            (_('Astronomical unit, au'), Decimal('1.495978707E+23'), 3,
+                False, data['au']),
             (_('Light-hour, lh'), Decimal('1.0792528488E+24'), 3, True),
             (_('Light-day, ld'), Decimal('2.59020683712E+25'), 3, True),
             (_('Light-week, lw'), Decimal('1.813144785984E+26'), 3, True),
             (_('Light-month, lmn'),
                 (Decimal('9.4607304725808E+27'), Decimal('12')), 3, True),
-            (_('Light-year, ly'),
-                Decimal('9.4607304725808E+27'), 3, False),
-            (_('Parsec, pc'), Decimal('3.085677581E+28'), 3),
+            (_('Light-year, ly'), Decimal('9.4607304725808E+27'), 3,
+                False, data['ly']),
+            (_('Parsec, pc'), (Decimal('9.69394202136E+28'), PI), 3,
+                False, data['pc']),
         ),
     },
 
@@ -312,6 +324,7 @@ quantities = {
             # Metric system
             (_('Microgram, μg'), Decimal('1'), 0, True),
             (_('Milligram, mg'), Decimal('1E+3'), 0),
+            (_('Carat, ct'), Decimal('2E+5'), 0, False, data['carat']),
             (_('Gram, g'), Decimal('1E+6'), 0),
             (_('Kilogram, kg'), Decimal('1E+9'), 0),
             (_('Tonne, t'), Decimal('1E+12'), 0),
@@ -319,18 +332,17 @@ quantities = {
             # Imperial and US customary systems
             (_('Grain, gr'), Decimal('64798.91'), 1),
             (_('Pennyweight, pwt'), Decimal('1555173.84'), 1),
-            (_('Carat, ct'), Decimal('2E+5'), 1),
             (_('Ounce, oz'), Decimal('28349523.125'), 1),
-            (_('Pound, lbs'), Decimal('453592370'), 1),
-            (_('Hundredweight (US, short), cwt'), Decimal('45359237000'), 1),
-            (_('Hundredweight (UK, long), cwt'), Decimal('50802345440'), 1),
+            (_('Pound, lb'), Decimal('453592370'), 1),
+            (_('Stone, st'), Decimal('6350293180'), 1),
             (_('Quarter (US), qr'), Decimal('11339809250'), 1),
             (_('Quarter (UK), qr'), Decimal('12700586360'), 1),
-            (_('Stone, st'), Decimal('6350293180'), 1),
+            (_('Hundredweight (US, short), cwt'), Decimal('45359237000'), 1),
+            (_('Hundredweight (UK, long), cwt'), Decimal('50802345440'), 1),
             (_('Ton (short), ton'), Decimal('907184740000'), 1),
             (_('Ton (long), ton'), Decimal('1016046908800'), 1),
             # Masses of celestial bodies
-            (_("Moon mass"), Decimal('7.348E+31'), 2),
+            (_("Moon mass"), Decimal('7.342E+31'), 2),
             (_("Earth mass"), Decimal('5.9722E+33'), 2),
             (_("Solar mass"), Decimal('1.988416E+39'), 2),
             # Legacy units
@@ -370,7 +382,7 @@ quantities = {
             (_('Centiwatt, cW'), Decimal('1E+16'), 0, True),
             (_('Deciwatt, dW'), Decimal('1E+17'), 0, True),
             (_('Watt, W'), Decimal('1E+18'), 0),
-            (_('Dekawatt, daW'), Decimal('1E+19'), 0, True),
+            (_('Decawatt, daW'), Decimal('1E+19'), 0, True),
             (_('Hectowatt, hW'), Decimal('1E+20'), 0, True),
             (_('Kilowatt, kW'), Decimal('1E+21'), 0),
             (_('Megawatt, MW'), Decimal('1E+24'), 0),
@@ -381,22 +393,29 @@ quantities = {
             # Other power units
             (_('Erg per second, erg/s'), Decimal('1E+11'), 1),
             (_('Calorie (it) per hour, cal/h'),
-                Decimal('1163000000000007'), 1),
+                Decimal('1.163E+15'), 1),
             (_('Calorie (it) per second, cal/s'),
-                Decimal('4186799999999929000'), 1),
-            (_('Ton of refrigeration, TR'), Decimal('3.516852842E+21'), 1),
+                Decimal('4.1868E+18'), 1),
             # Imperial and US customary systems
-            (_('BTU (th) per hour, Btu/h'),
-                (Decimal('1.0543502644383E+21'), Decimal('3600')), 2),
-            (_('Foot pound-force per hour'), Decimal('376616096758177'), 2),
-            (_('Foot pound-force per second'),
-                Decimal('1355817948329443300'), 2),
+            (_('Btu (th) per hour, Btu/h'),
+                (Decimal('2.3722880951E+19'), Decimal('81')), 2),
+            (_('Foot pound-force per hour, ft-lbf/h'),
+                (Decimal('1355817948331400400'), Decimal('3600')), 2),
+            (_('Foot pound-force per second, ft-lbf/s'),
+                Decimal('1355817948331400400'), 2),
+            (_('Ton of refrigeration, TR'),
+                (Decimal('1.05505585262E+22'), Decimal('3')), 2,
+                False, data['tr']),
             # Legacy units
+            (_('Horsepower (metric), hp'), Decimal('73549875E+13'), 3,
+                False, data['hp-metric']),
             (_('Horsepower (imperial), hp'),
-                Decimal('7.4569987158227022E+20'), 3),
-            (_('Horsepower (metric), hp'), Decimal('73549875E+13'), 3),
-            (_('Horsepower (electric), hp'), Decimal('746E+18'), 3),
-            (_('Horsepower (boiler), hp'), Decimal('9.8095E+21'), 3),
+                Decimal('7.4569987158227022E+20'), 3,
+                False, data['hp-imperial']),
+            (_('Horsepower (electric), hp'), Decimal('746E+18'), 3,
+                False, data['hp-electric']),
+            (_('Horsepower (boiler), hp'), Decimal('9.8095E+21'), 3,
+                False, data['hp-boiler']),
         )
     },
 
@@ -418,7 +437,7 @@ quantities = {
             (_('Centipascal, cPa'), Decimal('1E+16'), 0, True),
             (_('Decipascal, dPa'), Decimal('1E+17'), 0, True),
             (_('Pascal, Pa'), Decimal('1E+18'), 0),
-            (_('Dekapascal, daPa'), Decimal('1E+19'), 0, True),
+            (_('Decapascal, daPa'), Decimal('1E+19'), 0, True),
             (_('Hectopascal, hPa'), Decimal('1E+20'), 0, True),
             (_('Kilopascal, kPa'), Decimal('1E+21'), 0),
             (_('Megapascal, MPa'), Decimal('1E+24'), 0),
@@ -428,8 +447,10 @@ quantities = {
             (_('Exapascal, EPa'), Decimal('1E+36'), 0, True),
             # Other pressure units
             (_('Millibar, mbar'), Decimal('1E+20'), 1),
-            (_('Millimetre of mercury, mmHg'), Decimal('1.33322387E+20'), 1),
-            (_('Torr'), Decimal('133322368421082810000'), 1),
+            (_('Millimeter of mercury, mmHg'),
+                Decimal('1.33322387415E+20'), 1, False, data['torr']),
+            (_('Torr'), (Decimal('1.01325E+23'), Decimal('760')), 1,
+                False, data['torr']),
             (_('Atmosphere (technical), at'), Decimal('9.80665E+22'), 1),
             (_('Bar, bar'), Decimal('1E+23'), 1),
             (_('Atmosphere (standard), atm'), Decimal('1.01325E+23'), 1),
@@ -437,9 +458,9 @@ quantities = {
             (_('Inch of mercury (60°F), inHg'), Decimal('3.37685E+21'), 2),
             (_('Inch of mercury (32°F), inHg'), Decimal('3.38638E+21'), 2),
             (_('Pound per square inch, psi'),
-                Decimal('6.894757293E+21'), 2),
+                (Decimal('4.4482216152605E+26'), Decimal('64516')), 2),
             (_('Kilopound per square inch, ksi'),
-                Decimal('6.894757293E+24'), 2),
+                (Decimal('4.4482216152605E+29'), Decimal('64516')), 2),
         )
     },
 
@@ -452,37 +473,43 @@ quantities = {
         ),
         'units': (
             # Metric system
-            (_('Millimeter per Hour, mm/h'), Decimal('1'), 0, True),
-            (_('Millimeter per Minute, mm/min'), Decimal('60'), 0, True),
-            (_('Millimeter per Second, mm/s'), Decimal('3600'), 0, True),
-            (_('Centimeter per Hour, cm/h'), Decimal('10'), 0, True),
-            (_('Centimeter per Minute, cm/min'), Decimal('600'), 0, True),
-            (_('Centimeter per Second, cm/s'), Decimal('36000'), 0, True),
-            (_('Meter per Hour, m/h'), Decimal('1000'), 0, True),
-            (_('Meter per Minute, m/min'), Decimal('60000'), 0),
-            (_('Meter per Second, m/s'), Decimal('3600000'), 0),
-            (_('Kilometer per Hour, km/h'), Decimal('1000000'), 0),
-            (_('Kilometer per Minute, km/min'), Decimal('60000000'), 0),
-            (_('Kilometer per Second, km/s'), Decimal('3600000000'), 0, True),
+            (_('Millimeter per hour, mm/h'), Decimal('1'), 0, True),
+            (_('Millimeter per minute, mm/min'), Decimal('60'), 0, True),
+            (_('Millimeter per second, mm/s'), Decimal('3600'), 0, True),
+            (_('Centimeter per hour, cm/h'), Decimal('10'), 0, True),
+            (_('Centimeter per minute, cm/min'), Decimal('600'), 0, True),
+            (_('Centimeter per second, cm/s'), Decimal('36000'), 0, True),
+            (_('Meter per hour, m/h'), Decimal('1000'), 0, True),
+            (_('Meter per minute, m/min'), Decimal('60000'), 0),
+            (_('Meter per second, m/s'), Decimal('3600000'), 0),
+            (_('Kilometer per hour, km/h'), Decimal('1000000'), 0),
+            (_('Kilometer per minute, km/min'), Decimal('60000000'), 0),
+            (_('Kilometer per second, km/s'), Decimal('3600000000'), 0, True),
             # Imperial and US customary systems
-            (_('Feet per Hour, ft/h'), Decimal('304.8'), 1, True),
-            (_('Feet per Minute, ft/min'), Decimal('18288'), 1),
-            (_('Feet per Second, ft/s'), Decimal('1097280'), 1),
-            (_('Yard per Hour, yd/h'), Decimal('914.4'), 1, True),
-            (_('Yard per Minute, yd/min'), Decimal('54864'), 1, True),
-            (_('Yard per Second, yd/s'), Decimal('3291840'), 1),
-            (_('Mile per Hour, mi/h'), Decimal('1609344'), 1),
-            (_('Mile per Minute, mi/min'), Decimal('96560640'), 1, True),
-            (_('Mile per Second, mi/s'), Decimal('5793638400'), 1, True),
+            (_('Foot per hour, ft/h'), Decimal('304.8'), 1, True),
+            (_('Foot per minute, ft/min'), Decimal('18288'), 1),
+            (_('Foot per second, ft/s'), Decimal('1097280'), 1),
+            (_('Yard per hour, yd/h'), Decimal('914.4'), 1, True),
+            (_('Yard per minute, yd/min'), Decimal('54864'), 1, True),
+            (_('Yard per second, yd/s'), Decimal('3291840'), 1),
+            (_('Mile per hour, mi/h'), Decimal('1609344'), 1),
+            (_('Mile per minute, mi/min'), Decimal('96560640'), 1, True),
+            (_('Mile per second, mi/s'), Decimal('5793638400'), 1, True),
             # Other speed units
-            (_('Knot, kn'), Decimal('1852000'), 2),
-            (_('Mach (SI)'), Decimal('1062167040'), 2),
-            (_('Mach (20°C, 1 atm)'), Decimal('1236960000'), 2),
-            (_('Cosmic velocity - first'), Decimal('28440000000'), 2),
-            (_('Cosmic velocity - second'), Decimal('40320000000'), 2),
-            (_('Cosmic velocity - third'), Decimal('60012000000'), 2),
-            (_("Earth's velocity"), Decimal('107154000000'), 2),
-            (_('Speed of light (vacuum)'), Decimal('1079252848799998'), 2),
+            (_('Knot, kn'), Decimal('1852000'), 2, False, data['knot']),
+            (_('Mach (SI), M'), Decimal('1062167040'), 2,
+                False, data['mach-si']),
+            (_('Mach (20°C, 1 atm), M'), Decimal('1236960000'), 2,
+                False, data['mach-20c']),
+            (_('Cosmic velocity - first'), Decimal('28440000000'), 2,
+                False, data['cosmic-1']),
+            (_('Cosmic velocity - second'), Decimal('40320000000'), 2,
+                False, data['cosmic-2']),
+            (_('Cosmic velocity - third'), Decimal('60012000000'), 2,
+                False, data['cosmic-3']),
+            (_("Earth's velocity"), Decimal('107154000000'), 2,
+                False, data['earth-vel']),
+            (_('Speed of light (vacuum), c'), Decimal('1079252848800000'), 2),
         )
     },
 
@@ -522,12 +549,14 @@ quantities = {
             (_('Minute, min'), Decimal('6E+19'), 0),
             (_('Hour, h'), Decimal('3.6E+21'), 0),
             (_('Day, d'), Decimal('8.64E+22'), 0),
-            (_('Week'), Decimal('6.048E+23'), 0),
-            (_('Month'), Decimal('2.628E+24'), 0),
-            (_('Year (365 days), y'), Decimal('3.1535999999999997E+25'), 0),
-            (_('Decade'), Decimal('3.155759999E+26'), 0),
-            (_('Century'), Decimal('3.155759999E+27'), 0),
-            (_('Millennium'), Decimal('3.155759999E+28'), 0),
+            (_('Week, wk'), Decimal('6.048E+23'), 0),
+            (_('Month, mo'), Decimal('2.628E+24'), 0, False, data['month']),
+            (_('Year (365 days), y'), Decimal('3.1536E+25'), 0),
+            (_('Year (Julian), y'), Decimal('3.15576E+25'), 0,
+                False, data['year-julian']),
+            (_('Decade'), Decimal('3.15576E+26'), 0),
+            (_('Century'), Decimal('3.15576E+27'), 0),
+            (_('Millennium'), Decimal('3.15576E+28'), 0),
         )
     },
 
@@ -550,23 +579,24 @@ quantities = {
             (_('Cubic inch, in^3'), Decimal('16387.064'), 1),
             (_('Cubic foot, ft^3'), Decimal('28316846.592'), 1),
             (_('Cubic yard, yd^3'), Decimal('764554857.984'), 1),
-            (_('Cubic mile, mi^3'), Decimal('4168181825440539600'), 1),
-            (_('Acre - inch, ac⋅in'), Decimal('102790153129'), 1),
-            (_('Acre - foot, ac⋅ft'), Decimal('1233481837548'), 1),
-            (_('Acre - foot (US), ac⋅ft'), Decimal('1233489238468'), 1),
-            (_('Ounce, oz'), Decimal('28413.0625'), 1),
-            (_('Ounce (US), oz'), Decimal('29573.529562'), 1),
+            (_('Cubic mile, mi^3'), Decimal('4168181825440579584'), 1),
+            (_('Acre-inch, ac-in'), Decimal('102790153128.96'), 1),
+            (_('Acre-foot, ac-ft'), Decimal('1233481837547.52'), 1),
+            (_('Acre-foot (US survey), ac-ft'),
+                (Decimal('7.527168E+22'), Decimal('61023377953')), 1),
+            (_('Fluid ounce, fl oz'), Decimal('28413.0625'), 1),
+            (_('Fluid ounce (US liquid), fl oz'), Decimal('29573.5295625'), 1),
             (_('Gill, gi'), Decimal('142065.3125'), 1),
-            (_('Gill (US), gi'), Decimal('118294.11825'), 1),
+            (_('Gill (US liquid), gi'), Decimal('118294.11825'), 1),
             (_('Pint, pt'), Decimal('568261.25'), 1),
-            (_('Pint (US), pt'), Decimal('473176.473'), 1),
+            (_('Pint (US liquid), pt'), Decimal('473176.473'), 1),
             (_('Quart, qt'), Decimal('1136522.5'), 1),
-            (_('Quart (US), qt'), Decimal('946352.946'), 1),
+            (_('Quart (US liquid), qt'), Decimal('946352.946'), 1),
             (_('Gallon, gal'), Decimal('4546090'), 1),
-            (_('Gallon (US), gal'), Decimal('3785411.784'), 1),
+            (_('Gallon (US liquid), gal'), Decimal('3785411.784'), 1),
             (_('Barrel, bbl'), Decimal('163659240'), 1),
-            (_('Barrel (US), bbl'), Decimal('119240471.2'), 1),
-            (_('Barrel (oil), bbl'), Decimal('158987294.93'), 1),
+            (_('Barrel (US liquid), bbl'), Decimal('119240471.196'), 1),
+            (_('Barrel (oil), bbl'), Decimal('158987294.928'), 1),
         )
     },
 
@@ -594,10 +624,8 @@ quantities = {
             (_('Petahertz, PHz'), Decimal('1E+15'), 0, True),
             (_('Exahertz, EHz'), Decimal('1E+18'), 0, True),
             # Frequency, other units
-            (_('Degree per second, deg/s'),
-                (Decimal('1'), Decimal('360')), 1),
-            (_('Radian per second, rad/s'),
-                (Decimal('0.5'), PI), 1),
+            (_('Degree per second, deg/s'), (Decimal('1'), Decimal('360')), 1),
+            (_('Radian per second, rad/s'), (Decimal('0.5'), PI), 1),
             (_('Revolutions per minute, RPM'),
                 (Decimal('1'), Decimal('60')), 1, False, data['rpm']),
             (_('Beats per minute, BPM'),
@@ -614,9 +642,10 @@ quantities = {
             (_('Wavelength, kilometer'), Decimal('1E+3'), 2, True),
             # Wavelength, imperial and US customary systems
             (_('Wavelength, inch'), Decimal('0.0254'), 3),
-            (_('Wavelength, inch (US)'), Decimal('0.0254000508'), 3),
+            (_('Wavelength, inch (US survey)'),
+                (Decimal('100'), Decimal('3937')), 3),
             (_('Wavelength, foot'), Decimal('0.3048'), 3),
-            (_('Wavelength, foot (US)'),
+            (_('Wavelength, foot (US survey)'),
                 (Decimal('1200'), Decimal('3937')), 3),
             (_('Wavelength, yard'), Decimal('0.9144'), 3),
             (_('Wavelength, mile'), Decimal('1609.344'), 3),
@@ -655,39 +684,41 @@ def conversion(quantity: str,
 
     _quantize = f'{0:.{quantize}f}'
 
-    getcontext().prec = precision
-    units = quantities[quantity]['units']
-    result = []
+    with localcontext() as ctx:
+        ctx.prec = precision
+        units = quantities[quantity]['units']
+        result = []
 
-    match quantity:
+        match quantity:
 
-        case 'temperature':
-            if type(value) is Decimal:
-                temperature = find_temperature(units[index][1], value)
-                if temperature is None:
+            case 'temperature':
+                if type(value) is Decimal:
+                    temperature = find_temperature(units[index][1], value)
+                    if temperature is None:
+                        return None
+                    for t in temperature:
+                        v = quantize_value(t, _quantize)
+                        result.append(str(v.normalize()))
+
+            case 'numbers':
+                return convert_numbers(units[index][1], value)
+
+            case 'fuel':
+                return convert_fuel(units[index][1], value,
+                                    _quantize, scientific)
+
+            case 'wave':
+                return convert_wave(index, value, _quantize, scientific)
+
+            case _:
+                if not isinstance(value, Decimal):
                     return None
-                for t in temperature:
-                    v = quantize_value(t, _quantize)
-                    result.append(str(v.normalize()))
-
-        case 'numbers':
-            return convert_numbers(units[index][1], value)
-
-        case 'fuel':
-            return convert_fuel(units[index][1], value, _quantize, scientific)
-
-        case 'wave':
-            return convert_wave(index, value, _quantize, scientific)
-
-        case _:
-            if not isinstance(value, Decimal):
-                return None
-            # to the lowest value
-            base_value = value * unit_factor(units[index])
-            # unit conversion
-            for u in units:
-                v = base_value / unit_factor(u)
-                result.append(value_processing(v, _quantize, scientific))
+                # to the lowest value
+                base_value = value * unit_factor(units[index])
+                # unit conversion
+                for u in units:
+                    v = base_value / unit_factor(u)
+                    result.append(value_processing(v, _quantize, scientific))
 
     return result if len(result) > 0 else None
 

@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1.2.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 23:14+0300\n"
+"POT-Creation-Date: 2026-12-02 21:34+0300\n"
 "PO-Revision-Date: 2026-04-19 12:34+0300\n"
 "Last-Translator: Golodnikov Sergey <nn19051990@gmail.com>\n"
 "Language-Team: Russian\n"
@@ -132,11 +132,8 @@ msgstr "Конвертер единиц измерения"
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:14 src/window.py:65
 msgid ""
-"Convertidor is a handy and high precision application for converting units "
-"of measurement."
-msgstr ""
-"Convertidor - это удобное и высокоточное приложение для преобразования "
-"единиц измерения."
+"Convertidor is a handy, high-precision unit converter."
+msgstr "Convertidor — это удобный и высокоточный конвертер единиц измерения."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:15
 msgid "Features:"
@@ -147,20 +144,20 @@ msgid "Conversion of 300+ units of measurement."
 msgstr "Поддерживает более 300 различных единиц измерения."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:18
-msgid "Instant and accurate (synchronous) unit conversion."
-msgstr "Мгновенное (синхронное) и точное преобразование."
+msgid "Real-time, bidirectional unit conversion as you type."
+msgstr "Мгновенный пересчёт в реальном времени при вводе."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:19
-msgid "Control of calculation accuracy."
-msgstr "Контроль точности вычислений."
+msgid "Customizable decimal precision."
+msgstr "Настраиваемая точность (число знаков после запятой)."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:20
 msgid "Intuitive and user-friendly interface."
 msgstr "Интуитивно понятный и удобный интерфейс."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:21
-msgid "Tips for units and constants."
-msgstr "Подсказки для единиц измерения и констант."
+msgid "Built-in notes for units, standards, and constants."
+msgstr "Встроенные справки по единицам измерения, стандартам и константам."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:44
 msgid "Convertidor in light mode"
@@ -172,1502 +169,1393 @@ msgstr "Convertidor, тёмная тема"
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:57
 msgid "Added unit conversion for Frequency and Wavelength."
-msgstr ""
+msgstr "Добавлено преобразование единиц «Частота» и «Длина волны»."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:58
 msgid "Other improvements and additions."
-msgstr ""
+msgstr "Другие улучшения и дополнения."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:66
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:95
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:66
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:95
 msgid "Energy unit calculation fixed and improved."
-msgstr ""
+msgstr "Исправлен и улучшен расчёт единиц энергии."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:67
 msgid "Added hints (constants)."
-msgstr ""
+msgstr "Добавлены подсказки (константы)."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:68
-#, fuzzy
 msgid "Improved user interface."
-msgstr "Интуитивно понятный и удобный интерфейс."
+msgstr "Улучшен пользовательский интерфейс."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:69
 msgid "Update runtime."
-msgstr ""
+msgstr "Обновление среды выполнения (runtime)."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:76
 msgid "Detect system color theme."
-msgstr ""
+msgstr "Определение системной цветовой темы."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:82
 msgid "Temperature calculation: corrected and improved."
-msgstr ""
+msgstr "Расчёт температуры: исправлен и улучшен."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:88
-#, fuzzy
 msgid "Fuel consumption: fixed and improved."
-msgstr "Расход топлива"
+msgstr "Расход топлива: исправлен и улучшен."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:96
 msgid "Theme switching improvements."
-msgstr ""
+msgstr "Улучшения переключения темы."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:103
-#, fuzzy
 msgid ""
 "Added the ability to hide and display secondary derived units of measurement."
-msgstr "Отображение второстепенных производных единиц измерения"
+msgstr "Добавлена возможность скрывать и показывать второстепенные производные единицы измерения."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:109
 msgid "Various fixes and improvements."
-msgstr ""
+msgstr "Различные исправления и улучшения."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:116
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:133
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:116
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:133
 msgid "Minor improvements."
-msgstr ""
+msgstr "Незначительные улучшения."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:117
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:126
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:117
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:126
 msgid "Translation update (Russian)."
-msgstr ""
+msgstr "Обновление перевода (русский язык)."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:125
-#, fuzzy
 msgid "Minor fixes."
-msgstr "Производные"
+msgstr "Незначительные исправления."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:139
 msgid ""
 "In the new version, a rounding (quantize) feature has been added, and the "
 "default settings have been improved."
-msgstr ""
+msgstr "В новой версии добавлена функция округления (quantize) и улучшены настройки по умолчанию."
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:145
 msgid "Initial release."
-msgstr ""
+msgstr "Первый выпуск."
 
-#: src/data.py:59
-#, fuzzy
-msgid ""
-"<b>Watt-hour (Wh)</b>\n"
-"1 Wh = 3600 J (exact)"
-msgstr ""
-"<b>Ватт-час (СИ)</b>\n"
-"1 Wh = 3600 J (точно)"
-
-#: src/data.py:63
-#, fuzzy
-msgid ""
-"<b>CODATA 2022 recommended value</b>\n"
-"1 eV = 1.602176634x10−19 J"
-msgstr ""
-"<b>2022 CODATA Value (СИ 2019)</b>\n"
-"1 eV = 1.602176634x10−19 J"
-
-#: src/data.py:67
-msgid ""
-"<b>Erg</b>\n"
-"1 erg = 1E-7 J (exact, CGS unit)"
-msgstr ""
-"<b>Эрг</b>\n"
-"1 erg = 1E-7 J (точно, единица СГС)"
-
-#: src/data.py:71
-msgid ""
-"<b>Thermochemical calorie</b>\n"
-"1 cal (th) = 4.184 J (exact)"
-msgstr ""
-"<b>Термохимическая калория</b>\n"
-"1 cal (th) = 4.184 J (точно)"
-
-#: src/data.py:75
-msgid ""
-"<b>International Table calorie (IT)</b>\n"
-"1 cal (it) = 4.1868 J (exact)"
-msgstr ""
-"<b>Международная табличная калория (IT)</b>\n"
-"1 cal (it) = 4.1868 J (точно)"
-
-#: src/data.py:79
-msgid ""
-"<b>Foot-poundal</b>\n"
-"1 ft-pdl = 0.0421401100938048 J (exact)"
-msgstr ""
-"<b>Фут-паундаль</b>\n"
-"1 ft-pdl = 0.0421401100938048 J (точно)"
-
-#: src/data.py:83
-msgid ""
-"<b>Foot-pound force (ft⋅lbf)</b>\n"
-"1 ft⋅lbf = 1.3558179483314004 J (exact)"
-msgstr ""
-"<b>Футо-фунт-сила (ft⋅lbf)</b>\n"
-"1 ft⋅lbf = 1.3558179483314004 J (точно)"
-
-#: src/data.py:87
-msgid ""
-"<b>British thermal unit (thermochemical)</b>\n"
-"1 Btu (th) = 1054.3502644383 J"
-msgstr ""
-"<b>Британская тепловая единица (термохимическая)</b>\n"
-"1 Btu (th) = 1054.3502644383 J"
-
-#: src/data.py:91
-msgid ""
-"<b>British thermal unit (International Table, IT)</b>\n"
-"1 Btu (it) = 1055.05585262 J"
-msgstr ""
-"<b>Британская тепловая единица (международная табличная)</b>\n"
-"1 Btu (it) = 1055.05585262 J"
-
-#: src/data.py:95
-msgid ""
-"<b>Therm (United States)</b>\n"
-"1 thm (US) = 100 000 Btu (it) = 105 480 400 J"
-msgstr ""
-"<b>Терм (США)</b>\n"
-"1 thm (US) = 100 000 Btu (it) = 105 480 400 J"
-
-#: src/data.py:99
-msgid ""
-"<b>Therm (European Community)</b>\n"
-"1 thm (EC) = 100 000 Btu (th) ≈ 105 505 585.257 J"
-msgstr ""
-"<b>Терм (Европейское сообщество)</b>\n"
-"1 thm (EC) = 100 000 Btu (th) ≈ 105 505 585.257 J"
-
-#: src/data.py:105
-msgid ""
-"<b>The distance light travels in 1 second</b>\n"
-"1 light-second (ls) = 299 792 458 m"
-msgstr ""
-"<b>Расстояние, которое свет проходит за 1 секунду</b>\n"
-"1 световая секунда (ls) = 299 792 458 m"
-
-#: src/data.py:110
-#, fuzzy
-msgid ""
-"<b>1 RPM = 1 revolution per minute</b>\n"
-"Used to measure the rotational speed of mechanical parts, such as an engine "
-"crankshaft, a disk, or a fan."
-msgstr ""
-"<b>1 RPM = 1/60 Hz</b>\n"
-"Используется для измерения частоты вращения механических деталей,\n"
-"таких как коленчатый вал двигателя, диск или вентилятор."
-
-#: src/data.py:115
-#, fuzzy
-msgid ""
-"<b>1 BPM = 1 beat per minute</b>\n"
-"Used to indicate musical tempo or heart rate in medicine."
-msgstr ""
-"<b>1 BPM = 1/60 Hz</b>\n"
-"Используется для определения темпа в музыке или частоты\n"
-"сердечных сокращений (пульса) в медицине."
-
-#: src/convertidor.py:57
+#: src/convertidor.py:60
 msgid "Angle"
 msgstr "Угол"
 
-#: src/convertidor.py:59
+#: src/convertidor.py:62
 msgid "Units of measurement"
 msgstr "Единицы измерения"
 
-#: src/convertidor.py:62
-#, fuzzy
+#: src/convertidor.py:65
 msgid "Second, ″"
-msgstr "Секунда, \""
+msgstr "Секунда, ″"
 
-#: src/convertidor.py:64
-#, fuzzy
+#: src/convertidor.py:67
 msgid "Minute, ′"
-msgstr "Минута, '"
+msgstr "Минута, ′"
 
-#: src/convertidor.py:66
-#, fuzzy
+#: src/convertidor.py:69
 msgid "Gradian, gon"
-msgstr "Гран, gr"
+msgstr "Гон, gon"
 
-#: src/convertidor.py:68
+#: src/convertidor.py:71
 msgid "Degree, °"
 msgstr "Градус, °"
 
-#: src/convertidor.py:70
+#: src/convertidor.py:73
 msgid "Radian, rad"
 msgstr "Радиан, rad"
 
-#: src/convertidor.py:71
+#: src/convertidor.py:75
 msgid "Milliradian, mrad"
-msgstr "Тысячная, mrad"
+msgstr "Миллирадиан, mrad"
 
-#: src/convertidor.py:78
+#: src/convertidor.py:82
 msgid "Area"
 msgstr "Площадь"
 
-#: src/convertidor.py:80 src/convertidor.py:240 src/convertidor.py:257
-#: src/convertidor.py:303 src/convertidor.py:444 src/convertidor.py:532
+#: src/convertidor.py:84 src/convertidor.py:248 src/convertidor.py:265
+#: src/convertidor.py:318 src/convertidor.py:470 src/convertidor.py:566
 msgid "Metric system"
 msgstr "Метрическая система"
 
-#: src/convertidor.py:81 src/convertidor.py:151 src/convertidor.py:201
-#: src/convertidor.py:241 src/convertidor.py:258 src/convertidor.py:304
-#: src/convertidor.py:356 src/convertidor.py:403 src/convertidor.py:445
-#: src/convertidor.py:488 src/convertidor.py:533
+#: src/convertidor.py:85 src/convertidor.py:158 src/convertidor.py:211
+#: src/convertidor.py:249 src/convertidor.py:266 src/convertidor.py:319
+#: src/convertidor.py:371 src/convertidor.py:427 src/convertidor.py:471
+#: src/convertidor.py:520 src/convertidor.py:567
 msgid "Imperial and US customary systems"
 msgstr "Имперская и американская системы"
 
-#: src/convertidor.py:85
+#: src/convertidor.py:89
 msgid "Square nanometer, nm^2"
 msgstr "Квадратный нанометр, nm^2"
 
-#: src/convertidor.py:86
-msgid "Square micrometer μm^2"
+#: src/convertidor.py:90
+msgid "Square micrometer, μm^2"
 msgstr "Квадратный микрометр, μm^2"
 
-#: src/convertidor.py:87
+#: src/convertidor.py:91
 msgid "Square millimeter, mm^2"
 msgstr "Квадратный миллиметр, mm^2"
 
-#: src/convertidor.py:88
+#: src/convertidor.py:92
 msgid "Square centimeter, cm^2"
 msgstr "Квадратный сантиметр, cm^2"
 
-#: src/convertidor.py:89
+#: src/convertidor.py:93
 msgid "Square decimeter, dm^2"
 msgstr "Квадратный дециметр, dm^2"
 
-#: src/convertidor.py:90
+#: src/convertidor.py:94
 msgid "Square meter, m^2"
 msgstr "Квадратный метр, m^2"
 
-#: src/convertidor.py:91
+#: src/convertidor.py:95
 msgid "Square dekameter, dam^2"
 msgstr "Квадратный декаметр, dam^2"
 
-#: src/convertidor.py:92
+#: src/convertidor.py:96
 msgid "Are, a"
 msgstr "Ар (сотка), a"
 
-#: src/convertidor.py:93
+#: src/convertidor.py:97
 msgid "Square hectometer, hm^2"
 msgstr "Квадратный гектометр, hm^2"
 
-#: src/convertidor.py:94
+#: src/convertidor.py:98
 msgid "Hectare, ha"
 msgstr "Гектар, ha"
 
-#: src/convertidor.py:95
+#: src/convertidor.py:99
 msgid "Square kilometer, km^2"
 msgstr "Квадратный километр, km^2"
 
-#: src/convertidor.py:96
+#: src/convertidor.py:100
 msgid "Square astronomical unit, au^2"
 msgstr "Квадратная астрономическая единица, au^2"
 
-#: src/convertidor.py:99
+#: src/convertidor.py:103
 msgid "Square inch, in^2"
 msgstr "Квадратный дюйм, in^2"
 
-#: src/convertidor.py:100
+#: src/convertidor.py:104
 msgid "Square foot, ft^2"
 msgstr "Квадратный фут, ft^2"
 
-#: src/convertidor.py:101
-msgid "Square foot (US), ft^2"
-msgstr "Квадратный фут (США), ft^2"
+#: src/convertidor.py:105
+msgid "Square foot (US survey), ft^2"
+msgstr "Квадратный фут (геодезический США), ft^2"
 
-#: src/convertidor.py:102
+#: src/convertidor.py:107
 msgid "Square yard, yd^2"
 msgstr "Квадратный ярд, yd^2"
 
-#: src/convertidor.py:103
+#: src/convertidor.py:108
 msgid "Acre, ac"
 msgstr "Акр, ac"
 
-#: src/convertidor.py:104
-msgid "Acre (US), ac"
-msgstr "Акр (США), ac"
+#: src/convertidor.py:109
+msgid "Acre (US survey), ac"
+msgstr "Акр (геодезический США), ac"
 
-#: src/convertidor.py:105
+#: src/convertidor.py:111
 msgid "Square mile, mi^2"
 msgstr "Квадратная миля, mi^2"
 
-#: src/convertidor.py:106
-msgid "Square mile (US), mi^2"
-msgstr "Квадратная миля (США), mi^2"
+#: src/convertidor.py:112
+msgid "Square mile (US survey), mi^2"
+msgstr "Квадратная миля (геодезическая США), mi^2"
 
-#: src/convertidor.py:111
+#: src/convertidor.py:118
 msgid "Digital data"
 msgstr "Цифровые данные"
 
-#: src/convertidor.py:113
-msgid "Data transfer rates"
-msgstr "Скорости передачи данных"
+#: src/convertidor.py:120
+msgid "Decimal bits"
+msgstr "Десятичные биты"
 
-#: src/convertidor.py:114
-msgid "Size of files and data"
-msgstr "Размеры файлов и данных"
+#: src/convertidor.py:121
+msgid "Decimal bytes"
+msgstr "Десятичные байты"
 
-#: src/convertidor.py:115
-msgid "Binary contexts"
-msgstr "Двоичные данные"
+#: src/convertidor.py:122
+msgid "Binary bytes"
+msgstr "Двоичные байты"
 
-#: src/convertidor.py:119
+#: src/convertidor.py:126
 msgid "Bit, b"
 msgstr "Бит, b"
 
-#: src/convertidor.py:120
+#: src/convertidor.py:127
 msgid "Kilobit, Kb"
 msgstr "Килобит, Kb"
 
-#: src/convertidor.py:121
+#: src/convertidor.py:128
 msgid "Megabit, Mb"
 msgstr "Мегабит, Mb"
 
-#: src/convertidor.py:122
+#: src/convertidor.py:129
 msgid "Gigabit, Gb"
 msgstr "Гигабит, Gb"
 
-#: src/convertidor.py:123
+#: src/convertidor.py:130
 msgid "Terabit, Tb"
 msgstr "Терабит, Tb"
 
-#: src/convertidor.py:124
+#: src/convertidor.py:131
 msgid "Petabit, Pb"
 msgstr "Петабит, Pb"
 
-#: src/convertidor.py:125
+#: src/convertidor.py:132
 msgid "Exabit, Eb"
 msgstr "Экзабит, Eb"
 
-#: src/convertidor.py:127
+#: src/convertidor.py:134
 msgid "Byte, B"
 msgstr "Байт, B"
 
-#: src/convertidor.py:128
+#: src/convertidor.py:135
 msgid "Kilobyte, KB"
 msgstr "Килобайт, KB"
 
-#: src/convertidor.py:129
+#: src/convertidor.py:136
 msgid "Megabyte, MB"
 msgstr "Мегабайт, MB"
 
-#: src/convertidor.py:130
+#: src/convertidor.py:137
 msgid "Gigabyte, GB"
 msgstr "Гигабайт, GB"
 
-#: src/convertidor.py:131
+#: src/convertidor.py:138
 msgid "Terabyte, TB"
 msgstr "Терабайт, TB"
 
-#: src/convertidor.py:132
+#: src/convertidor.py:139
 msgid "Petabyte, PB"
 msgstr "Петабайт, PB"
 
-#: src/convertidor.py:133
+#: src/convertidor.py:140
 msgid "Exabyte, EB"
 msgstr "Экзабайт, EB"
 
-#: src/convertidor.py:135
+#: src/convertidor.py:142
 msgid "Kibibyte, KiB"
 msgstr "Кибибайт, KiB"
 
-#: src/convertidor.py:136
+#: src/convertidor.py:143
 msgid "Mebibyte, MiB"
 msgstr "Мебибайт, MiB"
 
-#: src/convertidor.py:137
+#: src/convertidor.py:144
 msgid "Gibibyte, GiB"
 msgstr "Гибибайт, GiB"
 
-#: src/convertidor.py:138
+#: src/convertidor.py:145
 msgid "Tebibyte, TiB"
 msgstr "Тебибайт, TiB"
 
-#: src/convertidor.py:139
+#: src/convertidor.py:146
 msgid "Pebibyte, PiB"
 msgstr "Пебибайт, PiB"
 
-#: src/convertidor.py:140
+#: src/convertidor.py:147
 msgid "Exbibyte, EiB"
 msgstr "Экзибайт, EiB"
 
-#: src/convertidor.py:146
+#: src/convertidor.py:153
 msgid "Energy"
 msgstr "Энергия"
 
-#: src/convertidor.py:148
+#: src/convertidor.py:155
 msgid "Joule units"
 msgstr "Единицы измерения в джоулях"
 
-#: src/convertidor.py:149
+#: src/convertidor.py:156
 msgid "Electrical energy"
 msgstr "Электрическая энергия"
 
-#: src/convertidor.py:150
+#: src/convertidor.py:157
 msgid "Other energy units"
 msgstr "Другие единицы энергии"
 
-#: src/convertidor.py:155
+#: src/convertidor.py:162
 msgid "Attojoule, aJ"
 msgstr "Аттоджоуль, aJ"
 
-#: src/convertidor.py:156
+#: src/convertidor.py:163
 msgid "Nanojoule, nJ"
 msgstr "Наноджоуль, nJ"
 
-#: src/convertidor.py:157
+#: src/convertidor.py:164
 msgid "Microjoule, μJ"
 msgstr "Микроджоуль, μJ"
 
-#: src/convertidor.py:158
+#: src/convertidor.py:165
 msgid "Millijoule, mJ"
-msgstr "Миладжоуль, mJ"
+msgstr "Миллиджоуль, mJ"
 
-#: src/convertidor.py:159
+#: src/convertidor.py:166
 msgid "Joule, J"
 msgstr "Джоуль, J"
 
-#: src/convertidor.py:160
+#: src/convertidor.py:167
 msgid "Kilojoule, kJ"
 msgstr "Килоджоуль, kJ"
 
-#: src/convertidor.py:161
+#: src/convertidor.py:168
 msgid "Megajoule, MJ"
 msgstr "Мегаджоуль, MJ"
 
-#: src/convertidor.py:162
+#: src/convertidor.py:169
 msgid "Gigajoule, GJ"
 msgstr "Гигаджоуль, GJ"
 
-#: src/convertidor.py:163
+#: src/convertidor.py:170
 msgid "Terajoule, TJ"
 msgstr "Тераджоуль, TJ"
 
-#: src/convertidor.py:165
+#: src/convertidor.py:172
 msgid "Watt-hour, Wh"
 msgstr "Ватт-час, Wh"
 
-#: src/convertidor.py:167
+#: src/convertidor.py:174
 msgid "Kilowatt-hour, kWh"
 msgstr "Киловатт-час, kWh"
 
-#: src/convertidor.py:168
+#: src/convertidor.py:175
 msgid "Megawatt-hour, MWh"
 msgstr "Мегаватт-час, MWh"
 
-#: src/convertidor.py:169
+#: src/convertidor.py:176
 msgid "Gigawatt-hour, GWh"
 msgstr "Гигаватт-час, GWh"
 
-#: src/convertidor.py:171
+#: src/convertidor.py:178
 msgid "Electronvolt, eV"
 msgstr "Электронвольт, eV"
 
-#: src/convertidor.py:173
+#: src/convertidor.py:180
 msgid "Erg, erg"
 msgstr "Эрг, erg"
 
-#: src/convertidor.py:174
+#: src/convertidor.py:181
 msgid "Calorie (th), cal"
 msgstr "Калория (th), cal"
 
-#: src/convertidor.py:176
+#: src/convertidor.py:183
 msgid "Calorie (it), cal"
 msgstr "Калория (it), cal"
 
-#: src/convertidor.py:178
+#: src/convertidor.py:185
 msgid "Kilocalorie (th), kcal"
 msgstr "Килокалория (th), kcal"
 
-#: src/convertidor.py:179
+#: src/convertidor.py:186
 msgid "Kilocalorie (it), kcal"
 msgstr "Килокалория (it), kcal"
 
-#: src/convertidor.py:181
+#: src/convertidor.py:188
 msgid "Foot-poundal, ft-pdl"
 msgstr "Фут-паундаль, ft-pdl"
 
-#: src/convertidor.py:183
-msgid "Foot-pound, ft⋅lbf"
-msgstr "Фут-фунт, ft⋅lbf"
+#: src/convertidor.py:190
+msgid "Foot-pound, ft-lbf"
+msgstr "Фут-фунт, ft-lbf"
 
-#: src/convertidor.py:185
+#: src/convertidor.py:192
 msgid "British thermal unit (th), Btu"
 msgstr "Британская тепловая единица (th), Btu"
 
-#: src/convertidor.py:187
+#: src/convertidor.py:195
 msgid "British thermal unit (it), Btu"
 msgstr "Британская тепловая единица (it), Btu"
 
-#: src/convertidor.py:189
+#: src/convertidor.py:197
 msgid "Therm (US), thm"
 msgstr "Терм (США), thm"
 
-#: src/convertidor.py:191
+#: src/convertidor.py:199
+msgid "Therm (UK), thm"
+msgstr "Терм (ВБ), thm"
+
+#: src/convertidor.py:201
 msgid "Therm (EC), thm"
 msgstr "Терм (ЕС), thm"
 
-#: src/convertidor.py:197
+#: src/convertidor.py:207
 msgid "Force"
 msgstr "Сила"
 
-#: src/convertidor.py:199
+#: src/convertidor.py:209
 msgid "Newton units"
 msgstr "Единицы измерения в ньютонах"
 
-#: src/convertidor.py:200
+#: src/convertidor.py:210
 msgid "Other force units"
 msgstr "Другие единицы силы"
 
-#: src/convertidor.py:202 src/convertidor.py:306 src/convertidor.py:357
-#: src/convertidor.py:489
-msgid "Legacy units"
-msgstr "Устаревшие единицы"
-
-#: src/convertidor.py:206
+#: src/convertidor.py:215
 msgid "Attonewton, aN"
 msgstr "Аттоньютон, aN"
 
-#: src/convertidor.py:207
+#: src/convertidor.py:216
 msgid "Femtonewton, fN"
 msgstr "Фемтоньютон, fN"
 
-#: src/convertidor.py:208
+#: src/convertidor.py:217
 msgid "Piconewton, pN"
 msgstr "Пиконьютон, pN"
 
-#: src/convertidor.py:209
+#: src/convertidor.py:218
 msgid "Nanonewton, nN"
 msgstr "Наноньютон, nN"
 
-#: src/convertidor.py:210
+#: src/convertidor.py:219
 msgid "Micronewton, μN"
 msgstr "Микроньютон, μN"
 
-#: src/convertidor.py:211
+#: src/convertidor.py:220
 msgid "Millinewton, mN"
 msgstr "Миллиньютон, mN"
 
-#: src/convertidor.py:212
+#: src/convertidor.py:221
 msgid "Centinewton, cN"
 msgstr "Сантиньютон, cN"
 
-#: src/convertidor.py:213
+#: src/convertidor.py:222
 msgid "Decinewton, dN"
 msgstr "Дециньютон, dN"
 
-#: src/convertidor.py:214
+#: src/convertidor.py:223
 msgid "Newton, N"
 msgstr "Ньютон, N"
 
-#: src/convertidor.py:215
-msgid "Dekanewton, daN"
+#: src/convertidor.py:224
+msgid "Decanewton, daN"
 msgstr "Деканьютон, daN"
 
-#: src/convertidor.py:216
+#: src/convertidor.py:225
 msgid "Hectonewton, hN"
 msgstr "Гектоньютон, hN"
 
-#: src/convertidor.py:217
+#: src/convertidor.py:226
 msgid "Kilonewton, kN"
 msgstr "Килоньютон, kN"
 
-#: src/convertidor.py:218
+#: src/convertidor.py:227
 msgid "Meganewton, MN"
 msgstr "Меганьютон, MN"
 
-#: src/convertidor.py:219
+#: src/convertidor.py:228
 msgid "Giganewton, GN"
 msgstr "Гиганьютон, GN"
 
-#: src/convertidor.py:220
+#: src/convertidor.py:229
 msgid "Teranewton, TN"
 msgstr "Тераньютон, TN"
 
-#: src/convertidor.py:221
+#: src/convertidor.py:230
 msgid "Petanewton, PN"
 msgstr "Петаньютон, PN"
 
-#: src/convertidor.py:222
+#: src/convertidor.py:231
 msgid "Exanewton, EN"
 msgstr "Эксаньютон, EN"
 
-#: src/convertidor.py:224
+#: src/convertidor.py:233
 msgid "Dyne, dyn"
 msgstr "Дина, dyn"
 
-#: src/convertidor.py:225
+#: src/convertidor.py:234
 msgid "Kilogram-force, kgf"
 msgstr "Килограмм-сила, kgf"
 
-#: src/convertidor.py:226
+#: src/convertidor.py:235
 msgid "Ton-force (metric), tf"
 msgstr "Тонна-сила (метрическая), tf"
 
-#: src/convertidor.py:228
+#: src/convertidor.py:237
 msgid "Poundal, pdl"
 msgstr "Паундаль, pdl"
 
-#: src/convertidor.py:229
+#: src/convertidor.py:238
+msgid "Pound-force, lbf"
+msgstr "Фунт-сила, lbf"
+
+#: src/convertidor.py:239
 msgid "Kip, kip"
 msgstr "Кип, kip"
 
-#: src/convertidor.py:230
-msgid "Ton-force (short)"
-msgstr "Тонна-сила (США, короткая)"
+#: src/convertidor.py:240
+msgid "Ton-force (short), tn.f"
+msgstr "Тонна-сила (короткая), tn.f"
 
-#: src/convertidor.py:231
-msgid "Ton-force (long)"
-msgstr "Тонна-сила (длинная)"
+#: src/convertidor.py:241
+msgid "Ton-force (long), lt.f"
+msgstr "Тонна-сила (длинная), lt.f"
 
-#: src/convertidor.py:233
-msgid "Pond-force, lbf"
-msgstr "Фунт-сила, lbf"
-
-#: src/convertidor.py:238
+#: src/convertidor.py:246
 msgid "Fuel consumption"
 msgstr "Расход топлива"
 
-#: src/convertidor.py:245
+#: src/convertidor.py:253
 msgid "Meter per liter, m/L"
 msgstr "Метр на литр, m/L"
 
-#: src/convertidor.py:246
+#: src/convertidor.py:254
 msgid "Kilometer per liter, km/L"
 msgstr "Километр на литр, km/L"
 
-#: src/convertidor.py:247
+#: src/convertidor.py:255
 msgid "Liters per 100 kilometers, L/100 km"
 msgstr "Литры на 100 километров, L/100 km"
 
-#: src/convertidor.py:249
+#: src/convertidor.py:257
 msgid "Mile per gallon (US), mpg(us)"
 msgstr "Миля на галлон (США), mpg(us)"
 
-#: src/convertidor.py:250
+#: src/convertidor.py:258
 msgid "Mile per gallon (UK), mpg(uk)"
 msgstr "Миля на галлон (ВБ), mpg(uk)"
 
-#: src/convertidor.py:255
+#: src/convertidor.py:263
 msgid "Length"
 msgstr "Длина"
 
-#: src/convertidor.py:259
+#: src/convertidor.py:267
 msgid "Nautical units of length"
 msgstr "Морские единицы длины"
 
-#: src/convertidor.py:260
+#: src/convertidor.py:268
 msgid "Astronomical distance units"
 msgstr "Астрономические единицы расстояния"
 
-#: src/convertidor.py:264
+#: src/convertidor.py:272
 msgid "Picometer, pm"
 msgstr "Пикометр, pm"
 
-#: src/convertidor.py:265
+#: src/convertidor.py:273
 msgid "Nanometer, nm"
 msgstr "Нанометр, nm"
 
-#: src/convertidor.py:266
+#: src/convertidor.py:274
 msgid "Micrometer, μm"
 msgstr "Микрометр, μm"
 
-#: src/convertidor.py:267
+#: src/convertidor.py:275
 msgid "Millimeter, mm"
 msgstr "Миллиметр, mm"
 
-#: src/convertidor.py:268
+#: src/convertidor.py:276
 msgid "Centimeter, cm"
 msgstr "Сантиметр, cm"
 
-#: src/convertidor.py:269
+#: src/convertidor.py:277
 msgid "Decimeter, dm"
 msgstr "Дециметр, dm"
 
-#: src/convertidor.py:270
+#: src/convertidor.py:278
 msgid "Meter, m"
 msgstr "Метр, m"
 
-#: src/convertidor.py:271
+#: src/convertidor.py:279
 msgid "Kilometer, km"
 msgstr "Километр, km"
 
-#: src/convertidor.py:273
+#: src/convertidor.py:281
 msgid "Inch, in"
 msgstr "Дюйм, in"
 
-#: src/convertidor.py:274
-msgid "Inch (US), in"
-msgstr "Дюйм (США), in"
+#: src/convertidor.py:282
+msgid "Inch (US survey), in"
+msgstr "Дюйм (геодезический США), in"
 
-#: src/convertidor.py:275
+#: src/convertidor.py:284
 msgid "Foot, ft"
 msgstr "Фут, ft"
 
-#: src/convertidor.py:276
-msgid "Foot (US), ft"
-msgstr "Фут (США), ft"
+#: src/convertidor.py:285
+msgid "Foot (US survey), ft"
+msgstr "Фут (геодезический США), ft"
 
-#: src/convertidor.py:277
+#: src/convertidor.py:288
 msgid "Yard, yd"
 msgstr "Ярд, yd"
 
-#: src/convertidor.py:278
+#: src/convertidor.py:289
 msgid "Chain, ch"
 msgstr "Чейн, ch"
 
-#: src/convertidor.py:279
+#: src/convertidor.py:290
 msgid "Furlong, fur"
 msgstr "Фурлонг, fur"
 
-#: src/convertidor.py:280
+#: src/convertidor.py:291
 msgid "Mile, mi"
 msgstr "Миля, mi"
 
-#: src/convertidor.py:281
-msgid "Statute mile (US), mi"
-msgstr "Статутная миля (США), mi"
+#: src/convertidor.py:292
+msgid "Statute mile (US survey), mi"
+msgstr "Статутная миля (геодезическая США), mi"
 
-#: src/convertidor.py:283
+#: src/convertidor.py:295
 msgid "Nautical mile, nmi"
 msgstr "Морская миля, nmi"
 
-#: src/convertidor.py:285
-msgid "Astronomical unit, au"
-msgstr "Астрономическая единица, au"
-
-#: src/convertidor.py:286
+#: src/convertidor.py:298
 msgid "Light-second, ls"
 msgstr "Световая секунда, ls"
 
-#: src/convertidor.py:288
+#: src/convertidor.py:300
 msgid "Light-minute, lm"
 msgstr "Световая минута, lm"
 
-#: src/convertidor.py:289
+#: src/convertidor.py:301
+msgid "Astronomical unit, au"
+msgstr "Астрономическая единица, au"
+
+#: src/convertidor.py:303
 msgid "Light-hour, lh"
 msgstr "Световой час, lh"
 
-#: src/convertidor.py:290
+#: src/convertidor.py:304
 msgid "Light-day, ld"
 msgstr "Световые сутки, ld"
 
-#: src/convertidor.py:291
+#: src/convertidor.py:305
 msgid "Light-week, lw"
 msgstr "Световая неделя, lw"
 
-#: src/convertidor.py:292
+#: src/convertidor.py:306
 msgid "Light-month, lmn"
 msgstr "Световой месяц, lmn"
 
-#: src/convertidor.py:294
+#: src/convertidor.py:308
 msgid "Light-year, ly"
 msgstr "Световой год, ly"
 
-#: src/convertidor.py:296
+#: src/convertidor.py:310
 msgid "Parsec, pc"
 msgstr "Парсек, pc"
 
-#: src/convertidor.py:301
+#: src/convertidor.py:316
 msgid "Weight and Mass"
 msgstr "Вес и масса"
 
-#: src/convertidor.py:305
+#: src/convertidor.py:320
 msgid "Masses of celestial bodies"
 msgstr "Массы небесных тел"
 
-#: src/convertidor.py:310
+#: src/convertidor.py:321 src/convertidor.py:372 src/convertidor.py:521
+msgid "Legacy units"
+msgstr "Устаревшие единицы"
+
+#: src/convertidor.py:325
 msgid "Microgram, μg"
 msgstr "Микрограмм, μg"
 
-#: src/convertidor.py:311
+#: src/convertidor.py:326
 msgid "Milligram, mg"
 msgstr "Миллиграмм, mg"
 
-#: src/convertidor.py:312
-msgid "Gram, g"
-msgstr "Грамм, g"
-
-#: src/convertidor.py:313
-msgid "Kilogram, kg"
-msgstr "Килограмм, kg"
-
-#: src/convertidor.py:314
-msgid "Tonne, t"
-msgstr "Тонна, t"
-
-#: src/convertidor.py:315
-msgid "Kiloton, kt"
-msgstr "Килотонна, kt"
-
-#: src/convertidor.py:317
-msgid "Grain, gr"
-msgstr "Гран, gr"
-
-#: src/convertidor.py:318
-msgid "Pennyweight, pwt"
-msgstr "Пеннивейт, pwt"
-
-#: src/convertidor.py:319
+#: src/convertidor.py:327
 msgid "Carat, ct"
 msgstr "Карат, ct"
 
-#: src/convertidor.py:320 src/convertidor.py:552
+#: src/convertidor.py:328
+msgid "Gram, g"
+msgstr "Грамм, g"
+
+#: src/convertidor.py:329
+msgid "Kilogram, kg"
+msgstr "Килограмм, kg"
+
+#: src/convertidor.py:330
+msgid "Tonne, t"
+msgstr "Тонна, t"
+
+#: src/convertidor.py:331
+msgid "Kiloton, kt"
+msgstr "Килотонна, kt"
+
+#: src/convertidor.py:333
+msgid "Grain, gr"
+msgstr "Гран, gr"
+
+#: src/convertidor.py:334
+msgid "Pennyweight, pwt"
+msgstr "Пеннивейт, pwt"
+
+#: src/convertidor.py:335
 msgid "Ounce, oz"
 msgstr "Унция, oz"
 
-#: src/convertidor.py:321
-msgid "Pound, lbs"
-msgstr "Фунт, lbs"
+#: src/convertidor.py:336
+msgid "Pound, lb"
+msgstr "Фунт, lb"
 
-#: src/convertidor.py:322
-msgid "Hundredweight (US, short), cwt"
-msgstr "Хандредвейт (США, короткий), cwt"
-
-#: src/convertidor.py:323
-msgid "Hundredweight (UK, long), cwt"
-msgstr "Хандредвейт (ВБ, длинный), cwt"
-
-#: src/convertidor.py:324
-msgid "Quarter (US), qr"
-msgstr "Кварта (США), qr"
-
-#: src/convertidor.py:325
-msgid "Quarter (UK), qr"
-msgstr "Кварта (ВБ), qr"
-
-#: src/convertidor.py:326
+#: src/convertidor.py:337
 msgid "Stone, st"
 msgstr "Стоун, st"
 
-#: src/convertidor.py:327
+#: src/convertidor.py:338
+msgid "Quarter (US), qr"
+msgstr "Квартер (США), qr"
+
+#: src/convertidor.py:339
+msgid "Quarter (UK), qr"
+msgstr "Квартер (ВБ), qr"
+
+#: src/convertidor.py:340
+msgid "Hundredweight (US, short), cwt"
+msgstr "Хандредвейт (США, короткий), cwt"
+
+#: src/convertidor.py:341
+msgid "Hundredweight (UK, long), cwt"
+msgstr "Хандредвейт (ВБ, длинный), cwt"
+
+#: src/convertidor.py:342
 msgid "Ton (short), ton"
 msgstr "Тонна (короткая), ton"
 
-#: src/convertidor.py:328
+#: src/convertidor.py:343
 msgid "Ton (long), ton"
 msgstr "Тонна (длинная), ton"
 
-#: src/convertidor.py:330
+#: src/convertidor.py:345
 msgid "Moon mass"
 msgstr "Масса Луны"
 
-#: src/convertidor.py:331
+#: src/convertidor.py:346
 msgid "Earth mass"
 msgstr "Масса Земли"
 
-#: src/convertidor.py:332
+#: src/convertidor.py:347
 msgid "Solar mass"
 msgstr "Солнечная масса"
 
-#: src/convertidor.py:334
+#: src/convertidor.py:349
 msgid "Quintal, q"
-msgstr "Квинтал, q"
+msgstr "Центнер, q"
 
-#: src/convertidor.py:339
+#: src/convertidor.py:354
 msgid "Numbers"
 msgstr "Числа"
 
-#: src/convertidor.py:341
+#: src/convertidor.py:356
 msgid "Numeral systems"
 msgstr "Системы счисления"
 
-#: src/convertidor.py:344
+#: src/convertidor.py:359
 msgid "Decimal"
 msgstr "Десятичная"
 
-#: src/convertidor.py:345
+#: src/convertidor.py:360
 msgid "Hexadecimal"
 msgstr "Шестнадцатеричная"
 
-#: src/convertidor.py:346
+#: src/convertidor.py:361
 msgid "Octal"
 msgstr "Восьмеричная"
 
-#: src/convertidor.py:347
+#: src/convertidor.py:362
 msgid "Binary"
 msgstr "Двоичная"
 
-#: src/convertidor.py:352
+#: src/convertidor.py:367
 msgid "Power"
 msgstr "Мощность"
 
-#: src/convertidor.py:354
+#: src/convertidor.py:369
 msgid "Watt-based units"
 msgstr "Единицы измерения в ваттах"
 
-#: src/convertidor.py:355
+#: src/convertidor.py:370
 msgid "Other power units"
 msgstr "Другие единицы мощности"
 
-#: src/convertidor.py:361
+#: src/convertidor.py:376
 msgid "Attowatt, aW"
 msgstr "Аттоватт, aW"
 
-#: src/convertidor.py:362
+#: src/convertidor.py:377
 msgid "Femtowatt, fW"
 msgstr "Фемтоватт, fW"
 
-#: src/convertidor.py:363
+#: src/convertidor.py:378
 msgid "Picowatt, pW"
 msgstr "Пиковатт, pW"
 
-#: src/convertidor.py:364
+#: src/convertidor.py:379
 msgid "Nanowatt, nW"
 msgstr "Нановатт, nW"
 
-#: src/convertidor.py:365
+#: src/convertidor.py:380
 msgid "Microwatt, µW"
 msgstr "Микроватт, µW"
 
-#: src/convertidor.py:366
+#: src/convertidor.py:381
 msgid "Milliwatt, mW"
 msgstr "Милливатт, mW"
 
-#: src/convertidor.py:367
+#: src/convertidor.py:382
 msgid "Centiwatt, cW"
 msgstr "Сантиватт, cW"
 
-#: src/convertidor.py:368
+#: src/convertidor.py:383
 msgid "Deciwatt, dW"
 msgstr "Дециватт, dW"
 
-#: src/convertidor.py:369
+#: src/convertidor.py:384
 msgid "Watt, W"
 msgstr "Ватт, W"
 
-#: src/convertidor.py:370
-msgid "Dekawatt, daW"
+#: src/convertidor.py:385
+msgid "Decawatt, daW"
 msgstr "Декаватт, daW"
 
-#: src/convertidor.py:371
+#: src/convertidor.py:386
 msgid "Hectowatt, hW"
 msgstr "Гектоватт, hW"
 
-#: src/convertidor.py:372
+#: src/convertidor.py:387
 msgid "Kilowatt, kW"
 msgstr "Киловатт, kW"
 
-#: src/convertidor.py:373
+#: src/convertidor.py:388
 msgid "Megawatt, MW"
 msgstr "Мегаватт, MW"
 
-#: src/convertidor.py:374
+#: src/convertidor.py:389
 msgid "Gigawatt, GW"
 msgstr "Гигаватт, GW"
 
-#: src/convertidor.py:375
+#: src/convertidor.py:390
 msgid "Terawatt, TW"
 msgstr "Тераватт, TW"
 
-#: src/convertidor.py:376
+#: src/convertidor.py:391
 msgid "Petawatt, PW"
 msgstr "Петаватт, PW"
 
-#: src/convertidor.py:377
+#: src/convertidor.py:392
 msgid "Exawatt, EW"
 msgstr "Эксаватт, EW"
 
-#: src/convertidor.py:379
+#: src/convertidor.py:394
 msgid "Erg per second, erg/s"
 msgstr "Эрг в секунду, erg/s"
 
-#: src/convertidor.py:380
+#: src/convertidor.py:395
 msgid "Calorie (it) per hour, cal/h"
 msgstr "Калория (it) в час, cal/h"
 
-#: src/convertidor.py:382
+#: src/convertidor.py:397
 msgid "Calorie (it) per second, cal/s"
 msgstr "Калория (it) в секунду, cal/s"
 
-#: src/convertidor.py:384
+#: src/convertidor.py:400
+msgid "Btu (th) per hour, Btu/h"
+msgstr "БТЕ (th) в час, Btu/h"
+
+#: src/convertidor.py:402
+msgid "Foot pound-force per hour, ft-lbf/h"
+msgstr "Фут-фунт в час, ft-lbf/h"
+
+#: src/convertidor.py:404
+msgid "Foot pound-force per second, ft-lbf/s"
+msgstr "Фут-фунт в секунду, ft-lbf/s"
+
+#: src/convertidor.py:406
 msgid "Ton of refrigeration, TR"
 msgstr "Тонна охлаждения, TR"
 
-#: src/convertidor.py:386
-msgid "BTU (th) per hour, Btu/h"
-msgstr "БТЕ в час, Btu/h"
-
-#: src/convertidor.py:387
-msgid "Foot pound-force per hour"
-msgstr "Фунт-сила на фут в час"
-
-#: src/convertidor.py:388
-msgid "Foot pound-force per second"
-msgstr "Фунт-сила на фут в секунду"
-
-#: src/convertidor.py:391
-msgid "Horsepower (imperial), hp"
-msgstr "Лошадиная сила (имперская), hp"
-
-#: src/convertidor.py:392
+#: src/convertidor.py:410
 msgid "Horsepower (metric), hp"
 msgstr "Лошадиная сила (метрическая), hp"
 
-#: src/convertidor.py:393
+#: src/convertidor.py:412
+msgid "Horsepower (imperial), hp"
+msgstr "Лошадиная сила (имперская), hp"
+
+#: src/convertidor.py:415
 msgid "Horsepower (electric), hp"
 msgstr "Лошадиная сила (электрическая), hp"
 
-#: src/convertidor.py:394
+#: src/convertidor.py:417
 msgid "Horsepower (boiler), hp"
-msgstr "Лошадиная сила (мощность котла), hp"
+msgstr "Котловая лошадиная сила, hp"
 
-#: src/convertidor.py:399
+#: src/convertidor.py:423
 msgid "Pressure"
 msgstr "Давление"
 
-#: src/convertidor.py:401
+#: src/convertidor.py:425
 msgid "Pascal units"
 msgstr "Паскаль и его производные"
 
-#: src/convertidor.py:402
+#: src/convertidor.py:426
 msgid "Other pressure units"
 msgstr "Другие единицы давления"
 
-#: src/convertidor.py:407
+#: src/convertidor.py:431
 msgid "Attopascal, aPa"
 msgstr "Аттопаскаль, aPa"
 
-#: src/convertidor.py:408
+#: src/convertidor.py:432
 msgid "Femtopascal, fPa"
 msgstr "Фемтопаскаль, fPa"
 
-#: src/convertidor.py:409
+#: src/convertidor.py:433
 msgid "Picopascal, pPa"
 msgstr "Пикопаскаль, pPa"
 
-#: src/convertidor.py:410
+#: src/convertidor.py:434
 msgid "Nanopascal, nPa"
 msgstr "Нанопаскаль, nPa"
 
-#: src/convertidor.py:411
+#: src/convertidor.py:435
 msgid "Micropascal, µPa"
 msgstr "Микропаскаль, µPa"
 
-#: src/convertidor.py:412
+#: src/convertidor.py:436
 msgid "Millipascal, mPa"
 msgstr "Миллипаскаль, mPa"
 
-#: src/convertidor.py:413
+#: src/convertidor.py:437
 msgid "Centipascal, cPa"
 msgstr "Сантипаскаль, cPa"
 
-#: src/convertidor.py:414
+#: src/convertidor.py:438
 msgid "Decipascal, dPa"
 msgstr "Деципаскаль, dPa"
 
-#: src/convertidor.py:415
+#: src/convertidor.py:439
 msgid "Pascal, Pa"
 msgstr "Паскаль, Pa"
 
-#: src/convertidor.py:416
-msgid "Dekapascal, daPa"
-msgstr "Декапаскаль, dPa"
+#: src/convertidor.py:440
+msgid "Decapascal, daPa"
+msgstr "Декапаскаль, daPa"
 
-#: src/convertidor.py:417
+#: src/convertidor.py:441
 msgid "Hectopascal, hPa"
 msgstr "Гектопаскаль, hPa"
 
-#: src/convertidor.py:418
+#: src/convertidor.py:442
 msgid "Kilopascal, kPa"
 msgstr "Килопаскаль, kPa"
 
-#: src/convertidor.py:419
+#: src/convertidor.py:443
 msgid "Megapascal, MPa"
 msgstr "Мегапаскаль, MPa"
 
-#: src/convertidor.py:420
+#: src/convertidor.py:444
 msgid "Gigapascal, GPa"
 msgstr "Гигапаскаль, GPa"
 
-#: src/convertidor.py:421
+#: src/convertidor.py:445
 msgid "Terapascal, TPa"
 msgstr "Терапаскаль, TPa"
 
-#: src/convertidor.py:422
+#: src/convertidor.py:446
 msgid "Petapascal, PPa"
 msgstr "Петапаскаль, PPa"
 
-#: src/convertidor.py:423
+#: src/convertidor.py:447
 msgid "Exapascal, EPa"
 msgstr "Эксапаскаль, EPa"
 
-#: src/convertidor.py:425
+#: src/convertidor.py:449
 msgid "Millibar, mbar"
 msgstr "Миллибар, mbar"
 
-#: src/convertidor.py:426
-msgid "Millimetre of mercury, mmHg"
+#: src/convertidor.py:450
+msgid "Millimeter of mercury, mmHg"
 msgstr "Миллиметр ртутного столба, mmHg"
 
-#: src/convertidor.py:427
+#: src/convertidor.py:452
 msgid "Torr"
 msgstr "Торр"
 
-#: src/convertidor.py:428
+#: src/convertidor.py:454
 msgid "Atmosphere (technical), at"
 msgstr "Атмосфера (техническая), at"
 
-#: src/convertidor.py:429
+#: src/convertidor.py:455
 msgid "Bar, bar"
 msgstr "Бар, bar"
 
-#: src/convertidor.py:430
+#: src/convertidor.py:456
 msgid "Atmosphere (standard), atm"
-msgstr "Атмосфера (стандартная), at"
+msgstr "Атмосфера (стандартная), atm"
 
-#: src/convertidor.py:432
+#: src/convertidor.py:458
 msgid "Inch of mercury (60°F), inHg"
 msgstr "Дюйм ртутного столба (60°F), inHg"
 
-#: src/convertidor.py:433
+#: src/convertidor.py:459
 msgid "Inch of mercury (32°F), inHg"
 msgstr "Дюйм ртутного столба (32°F), inHg"
 
-#: src/convertidor.py:434
+#: src/convertidor.py:460
 msgid "Pound per square inch, psi"
 msgstr "Фунт на квадратный дюйм, psi"
 
-#: src/convertidor.py:436
+#: src/convertidor.py:462
 msgid "Kilopound per square inch, ksi"
 msgstr "Килофунт на квадратный дюйм, ksi"
 
-#: src/convertidor.py:442
+#: src/convertidor.py:468
 msgid "Speed"
 msgstr "Скорость"
 
-#: src/convertidor.py:446
+#: src/convertidor.py:472
 msgid "Other speed units"
 msgstr "Другие единицы скорости"
 
-#: src/convertidor.py:450
-msgid "Millimeter per Hour, mm/h"
+#: src/convertidor.py:476
+msgid "Millimeter per hour, mm/h"
 msgstr "Миллиметр в час, mm/h"
 
-#: src/convertidor.py:451
-msgid "Millimeter per Minute, mm/min"
+#: src/convertidor.py:477
+msgid "Millimeter per minute, mm/min"
 msgstr "Миллиметр в минуту, mm/min"
 
-#: src/convertidor.py:452
-msgid "Millimeter per Second, mm/s"
+#: src/convertidor.py:478
+msgid "Millimeter per second, mm/s"
 msgstr "Миллиметр в секунду, mm/s"
 
-#: src/convertidor.py:453
-msgid "Centimeter per Hour, cm/h"
+#: src/convertidor.py:479
+msgid "Centimeter per hour, cm/h"
 msgstr "Сантиметр в час, cm/h"
 
-#: src/convertidor.py:454
-msgid "Centimeter per Minute, cm/min"
+#: src/convertidor.py:480
+msgid "Centimeter per minute, cm/min"
 msgstr "Сантиметр в минуту, cm/min"
 
-#: src/convertidor.py:455
-msgid "Centimeter per Second, cm/s"
+#: src/convertidor.py:481
+msgid "Centimeter per second, cm/s"
 msgstr "Сантиметр в секунду, cm/s"
 
-#: src/convertidor.py:456
-msgid "Meter per Hour, m/h"
+#: src/convertidor.py:482
+msgid "Meter per hour, m/h"
 msgstr "Метр в час, m/h"
 
-#: src/convertidor.py:457
-msgid "Meter per Minute, m/min"
+#: src/convertidor.py:483
+msgid "Meter per minute, m/min"
 msgstr "Метр в минуту, m/min"
 
-#: src/convertidor.py:458
-msgid "Meter per Second, m/s"
+#: src/convertidor.py:484
+msgid "Meter per second, m/s"
 msgstr "Метр в секунду, m/s"
 
-#: src/convertidor.py:459
-msgid "Kilometer per Hour, km/h"
+#: src/convertidor.py:485
+msgid "Kilometer per hour, km/h"
 msgstr "Километр в час, km/h"
 
-#: src/convertidor.py:460
-msgid "Kilometer per Minute, km/min"
+#: src/convertidor.py:486
+msgid "Kilometer per minute, km/min"
 msgstr "Километр в минуту, km/min"
 
-#: src/convertidor.py:461
-msgid "Kilometer per Second, km/s"
+#: src/convertidor.py:487
+msgid "Kilometer per second, km/s"
 msgstr "Километр в секунду, km/s"
 
-#: src/convertidor.py:463
-msgid "Feet per Hour, ft/h"
+#: src/convertidor.py:489
+msgid "Foot per hour, ft/h"
 msgstr "Фут в час, ft/h"
 
-#: src/convertidor.py:464
-msgid "Feet per Minute, ft/min"
+#: src/convertidor.py:490
+msgid "Foot per minute, ft/min"
 msgstr "Фут в минуту, ft/min"
 
-#: src/convertidor.py:465
-msgid "Feet per Second, ft/s"
+#: src/convertidor.py:491
+msgid "Foot per second, ft/s"
 msgstr "Фут в секунду, ft/s"
 
-#: src/convertidor.py:466
-msgid "Yard per Hour, yd/h"
+#: src/convertidor.py:492
+msgid "Yard per hour, yd/h"
 msgstr "Ярд в час, yd/h"
 
-#: src/convertidor.py:467
-msgid "Yard per Minute, yd/min"
+#: src/convertidor.py:493
+msgid "Yard per minute, yd/min"
 msgstr "Ярд в минуту, yd/min"
 
-#: src/convertidor.py:468
-msgid "Yard per Second, yd/s"
+#: src/convertidor.py:494
+msgid "Yard per second, yd/s"
 msgstr "Ярд в секунду, yd/s"
 
-#: src/convertidor.py:469
-msgid "Mile per Hour, mi/h"
+#: src/convertidor.py:495
+msgid "Mile per hour, mi/h"
 msgstr "Миля в час, mi/h"
 
-#: src/convertidor.py:470
-msgid "Mile per Minute, mi/min"
+#: src/convertidor.py:496
+msgid "Mile per minute, mi/min"
 msgstr "Миля в минуту, mi/min"
 
-#: src/convertidor.py:471
-msgid "Mile per Second, mi/s"
+#: src/convertidor.py:497
+msgid "Mile per second, mi/s"
 msgstr "Миля в секунду, mi/s"
 
-#: src/convertidor.py:473
+#: src/convertidor.py:499
 msgid "Knot, kn"
 msgstr "Узел, kn"
 
-#: src/convertidor.py:474
-msgid "Mach (SI)"
-msgstr "Мах (СИ)"
+#: src/convertidor.py:500
+msgid "Mach (SI), M"
+msgstr "Мах (СИ), M"
 
-#: src/convertidor.py:475
-msgid "Mach (20°C, 1 atm)"
-msgstr "Мах (20°C, 1 atm)"
+#: src/convertidor.py:502
+msgid "Mach (20°C, 1 atm), M"
+msgstr "Мах (20°C, 1 атм), M"
 
-#: src/convertidor.py:476
+#: src/convertidor.py:504
 msgid "Cosmic velocity - first"
 msgstr "Первая космическая скорость"
 
-#: src/convertidor.py:477
+#: src/convertidor.py:506
 msgid "Cosmic velocity - second"
 msgstr "Вторая космическая скорость"
 
-#: src/convertidor.py:478
+#: src/convertidor.py:508
 msgid "Cosmic velocity - third"
 msgstr "Третья космическая скорость"
 
-#: src/convertidor.py:479
+#: src/convertidor.py:510
 msgid "Earth's velocity"
-msgstr "Скорость Земли"
+msgstr "Орбитальная скорость Земли"
 
-#: src/convertidor.py:480
-msgid "Speed of light (vacuum)"
-msgstr "Скорость света (в вакууме)"
+#: src/convertidor.py:512
+msgid "Speed of light (vacuum), c"
+msgstr "Скорость света (в вакууме), c"
 
-#: src/convertidor.py:485
+#: src/convertidor.py:517
 msgid "Temperature"
 msgstr "Температура"
 
-#: src/convertidor.py:487
+#: src/convertidor.py:519
 msgid "SI system"
 msgstr "Система СИ"
 
-#: src/convertidor.py:494
+#: src/convertidor.py:526
 msgid "Celsius, °C"
 msgstr "Цельсий, °C"
 
-#: src/convertidor.py:495
+#: src/convertidor.py:527
 msgid "Kelvin, K"
 msgstr "Кельвин, K"
 
-#: src/convertidor.py:497
+#: src/convertidor.py:529
 msgid "Fahrenheit, °F"
 msgstr "Фаренгейт, °F"
 
-#: src/convertidor.py:498
+#: src/convertidor.py:530
 msgid "Rankine, °R"
 msgstr "Ранкин, °R"
 
-#: src/convertidor.py:500
+#: src/convertidor.py:532
 msgid "Reaumur, °r"
 msgstr "Реомюр, °r"
 
-#: src/convertidor.py:505
+#: src/convertidor.py:537
 msgid "Time"
 msgstr "Время"
 
-#: src/convertidor.py:507
+#: src/convertidor.py:539
 msgid "Units of time"
 msgstr "Единицы времени"
 
-#: src/convertidor.py:510
+#: src/convertidor.py:542
 msgid "Attosecond, as"
 msgstr "Аттосекунда, as"
 
-#: src/convertidor.py:511
+#: src/convertidor.py:543
 msgid "Femtosecond, fs"
 msgstr "Фемтосекунда, fs"
 
-#: src/convertidor.py:512
+#: src/convertidor.py:544
 msgid "Picosecond, ps"
 msgstr "Пикосекунда, ps"
 
-#: src/convertidor.py:513
+#: src/convertidor.py:545
 msgid "Nanosecond, ns"
 msgstr "Наносекунда, ns"
 
-#: src/convertidor.py:514
+#: src/convertidor.py:546
 msgid "Microsecond, μs"
 msgstr "Микросекунда, μs"
 
-#: src/convertidor.py:515
+#: src/convertidor.py:547
 msgid "Millisecond, ms"
 msgstr "Миллисекунда, ms"
 
-#: src/convertidor.py:516
+#: src/convertidor.py:548
 msgid "Second, s"
 msgstr "Секунда, s"
 
-#: src/convertidor.py:517
+#: src/convertidor.py:549
 msgid "Minute, min"
 msgstr "Минута, min"
 
-#: src/convertidor.py:518
+#: src/convertidor.py:550
 msgid "Hour, h"
 msgstr "Час, h"
 
-#: src/convertidor.py:519
+#: src/convertidor.py:551
 msgid "Day, d"
 msgstr "День, d"
 
-#: src/convertidor.py:520
-msgid "Week"
-msgstr "Неделя"
+#: src/convertidor.py:552
+msgid "Week, wk"
+msgstr "Неделя, wk"
 
-#: src/convertidor.py:521
-msgid "Month"
-msgstr "Месяц"
+#: src/convertidor.py:553
+msgid "Month, mo"
+msgstr "Месяц, mo"
 
-#: src/convertidor.py:522
+#: src/convertidor.py:554
 msgid "Year (365 days), y"
 msgstr "Год (365 дней), y"
 
-#: src/convertidor.py:523
+#: src/convertidor.py:555
+msgid "Year (Julian), y"
+msgstr "Год (юлианский), y"
+
+#: src/convertidor.py:557
 msgid "Decade"
 msgstr "Десятилетие"
 
-#: src/convertidor.py:524
+#: src/convertidor.py:558
 msgid "Century"
 msgstr "Век"
 
-#: src/convertidor.py:525
+#: src/convertidor.py:559
 msgid "Millennium"
 msgstr "Тысячелетие"
 
-#: src/convertidor.py:530
+#: src/convertidor.py:564
 msgid "Volume"
-msgstr "Объем"
+msgstr "Объём"
 
-#: src/convertidor.py:537
+#: src/convertidor.py:571
 msgid "Cubic millimeter, mm^3"
 msgstr "Кубический миллиметр, mm^3"
 
-#: src/convertidor.py:538
+#: src/convertidor.py:572
 msgid "Cubic centimeter, cm^3"
 msgstr "Кубический сантиметр, cm^3"
 
-#: src/convertidor.py:539
+#: src/convertidor.py:573
 msgid "Cubic decimeter, dm^3"
 msgstr "Кубический дециметр, dm^3"
 
-#: src/convertidor.py:540
+#: src/convertidor.py:574
 msgid "Cubic meter, m^3"
 msgstr "Кубический метр, m^3"
 
-#: src/convertidor.py:541
+#: src/convertidor.py:575
 msgid "Cubic kilometer, km^3"
 msgstr "Кубический километр, km^3"
 
-#: src/convertidor.py:542
+#: src/convertidor.py:576
 msgid "Milliliter, mL"
 msgstr "Миллилитр, mL"
 
-#: src/convertidor.py:543
+#: src/convertidor.py:577
 msgid "Liter, L"
 msgstr "Литр, L"
 
-#: src/convertidor.py:545
+#: src/convertidor.py:579
 msgid "Cubic inch, in^3"
 msgstr "Кубический дюйм, in^3"
 
-#: src/convertidor.py:546
+#: src/convertidor.py:580
 msgid "Cubic foot, ft^3"
 msgstr "Кубический фут, ft^3"
 
-#: src/convertidor.py:547
+#: src/convertidor.py:581
 msgid "Cubic yard, yd^3"
 msgstr "Кубический ярд, yd^3"
 
-#: src/convertidor.py:548
+#: src/convertidor.py:582
 msgid "Cubic mile, mi^3"
 msgstr "Кубическая миля, mi^3"
 
-#: src/convertidor.py:549
-msgid "Acre - inch, ac⋅in"
-msgstr "Акр - дюйм, ac⋅in"
+#: src/convertidor.py:583
+msgid "Acre-inch, ac-in"
+msgstr "Акр-дюйм, ac-in"
 
-#: src/convertidor.py:550
-msgid "Acre - foot, ac⋅ft"
-msgstr "Акр - фут, ac⋅ft"
+#: src/convertidor.py:584
+msgid "Acre-foot, ac-ft"
+msgstr "Акр-фут, ac-ft"
 
-#: src/convertidor.py:551
-msgid "Acre - foot (US), ac⋅ft"
-msgstr "Акр - фут (США), ac⋅ft"
+#: src/convertidor.py:585
+msgid "Acre-foot (US survey), ac-ft"
+msgstr "Акр-фут (геодезический США), ac-ft"
 
-#: src/convertidor.py:553
-msgid "Ounce (US), oz"
-msgstr "Унция (США), oz"
+#: src/convertidor.py:587
+msgid "Fluid ounce, fl oz"
+msgstr "Жидкая унция, fl oz"
 
-#: src/convertidor.py:554
+#: src/convertidor.py:588
+msgid "Fluid ounce (US liquid), fl oz"
+msgstr "Жидкая унция (США), fl oz"
+
+#: src/convertidor.py:589
 msgid "Gill, gi"
 msgstr "Джилл, gi"
 
-#: src/convertidor.py:555
-msgid "Gill (US), gi"
+#: src/convertidor.py:590
+msgid "Gill (US liquid), gi"
 msgstr "Джилл (США), gi"
 
-#: src/convertidor.py:556
+#: src/convertidor.py:591
 msgid "Pint, pt"
 msgstr "Пинта, pt"
 
-#: src/convertidor.py:557
-msgid "Pint (US), pt"
+#: src/convertidor.py:592
+msgid "Pint (US liquid), pt"
 msgstr "Пинта (США), pt"
 
-#: src/convertidor.py:558
+#: src/convertidor.py:593
 msgid "Quart, qt"
-msgstr "Кварт, qt"
+msgstr "Кварта, qt"
 
-#: src/convertidor.py:559
-msgid "Quart (US), qt"
-msgstr "Кварт (США), qt"
+#: src/convertidor.py:594
+msgid "Quart (US liquid), qt"
+msgstr "Кварта (США), qt"
 
-#: src/convertidor.py:560
+#: src/convertidor.py:595
 msgid "Gallon, gal"
 msgstr "Галлон, gal"
 
-#: src/convertidor.py:561
-msgid "Gallon (US), gal"
+#: src/convertidor.py:596
+msgid "Gallon (US liquid), gal"
 msgstr "Галлон (США), gal"
 
-#: src/convertidor.py:562
+#: src/convertidor.py:597
 msgid "Barrel, bbl"
 msgstr "Баррель, bbl"
 
-#: src/convertidor.py:563
-msgid "Barrel (US), bbl"
+#: src/convertidor.py:598
+msgid "Barrel (US liquid), bbl"
 msgstr "Баррель (США), bbl"
 
-#: src/convertidor.py:564
+#: src/convertidor.py:599
 msgid "Barrel (oil), bbl"
 msgstr "Баррель (нефть), bbl"
 
-#: src/convertidor.py:569
+#: src/convertidor.py:604
 msgid ""
 "Frequency\n"
 "Wavelength"
@@ -1675,149 +1563,478 @@ msgstr ""
 "Частота\n"
 "Длина волны"
 
-#: src/convertidor.py:571
+#: src/convertidor.py:606
 msgid "Frequency, metric system"
 msgstr "Частота, метрическая система"
 
-#: src/convertidor.py:572
+#: src/convertidor.py:607
 msgid "Frequency, other units"
 msgstr "Частота, другие единицы"
 
-#: src/convertidor.py:573
+#: src/convertidor.py:608
 msgid "Wavelength, metric system"
 msgstr "Длина волны, метрическая система"
 
-#: src/convertidor.py:574
+#: src/convertidor.py:609
 msgid "Wavelength, imperial and US customary systems"
 msgstr "Длина волны, имперская и американская системы"
 
-#: src/convertidor.py:578
+#: src/convertidor.py:613
 msgid "Attohertz, aHz"
 msgstr "Аттогерц, aHz"
 
-#: src/convertidor.py:579
+#: src/convertidor.py:614
 msgid "Femtohertz, fHz"
 msgstr "Фемтогерц, fHz"
 
-#: src/convertidor.py:580
+#: src/convertidor.py:615
 msgid "Picohertz, pHz"
 msgstr "Пикогерц, pHz"
 
-#: src/convertidor.py:581
+#: src/convertidor.py:616
 msgid "Nanohertz, nHz"
 msgstr "Наногерц, nHz"
 
-#: src/convertidor.py:582
+#: src/convertidor.py:617
 msgid "Microhertz, µHz"
 msgstr "Микрогерц, µHz"
 
-#: src/convertidor.py:583
+#: src/convertidor.py:618
 msgid "Millihertz, mHz"
 msgstr "Миллигерц, mHz"
 
-#: src/convertidor.py:584
+#: src/convertidor.py:619
 msgid "Hertz, Hz"
 msgstr "Герц, Hz"
 
-#: src/convertidor.py:585
+#: src/convertidor.py:620
 msgid "Kilohertz, kHz"
 msgstr "Килогерц, kHz"
 
-#: src/convertidor.py:586
+#: src/convertidor.py:621
 msgid "Megahertz, MHz"
 msgstr "Мегагерц, MHz"
 
-#: src/convertidor.py:587
+#: src/convertidor.py:622
 msgid "Gigahertz, GHz"
 msgstr "Гигагерц, GHz"
 
-#: src/convertidor.py:588
+#: src/convertidor.py:623
 msgid "Terahertz, THz"
 msgstr "Терагерц, THz"
 
-#: src/convertidor.py:589
+#: src/convertidor.py:624
 msgid "Petahertz, PHz"
 msgstr "Петагерц, PHz"
 
-#: src/convertidor.py:590
+#: src/convertidor.py:625
 msgid "Exahertz, EHz"
 msgstr "Эксагерц, EHz"
 
-#: src/convertidor.py:592
+#: src/convertidor.py:627
 msgid "Degree per second, deg/s"
 msgstr "Градус в секунду, deg/s"
 
-#: src/convertidor.py:594
+#: src/convertidor.py:628
 msgid "Radian per second, rad/s"
 msgstr "Радиан в секунду, rad/s"
 
-#: src/convertidor.py:596
+#: src/convertidor.py:629
 msgid "Revolutions per minute, RPM"
 msgstr "Обороты в минуту, RPM"
 
-#: src/convertidor.py:598
+#: src/convertidor.py:631
 msgid "Beats per minute, BPM"
 msgstr "Удары в минуту, BPM"
 
-#: src/convertidor.py:601
+#: src/convertidor.py:634
 msgid "Angstrom, Å"
 msgstr "Ангстрем, Å"
 
-#: src/convertidor.py:602
+#: src/convertidor.py:635
 msgid "Wavelength, picometer"
 msgstr "Длина волны, пикометр"
 
-#: src/convertidor.py:603
+#: src/convertidor.py:636
 msgid "Wavelength, nanometer"
 msgstr "Длина волны, нанометр"
 
-#: src/convertidor.py:604
+#: src/convertidor.py:637
 msgid "Wavelength, micrometer"
 msgstr "Длина волны, микрометр"
 
-#: src/convertidor.py:605
+#: src/convertidor.py:638
 msgid "Wavelength, millimeter"
 msgstr "Длина волны, миллиметр"
 
-#: src/convertidor.py:606
+#: src/convertidor.py:639
 msgid "Wavelength, centimeter"
 msgstr "Длина волны, сантиметр"
 
-#: src/convertidor.py:607
+#: src/convertidor.py:640
 msgid "Wavelength, decimeter"
 msgstr "Длина волны, дециметр"
 
-#: src/convertidor.py:608
+#: src/convertidor.py:641
 msgid "Wavelength, meter"
 msgstr "Длина волны, метр"
 
-#: src/convertidor.py:609
+#: src/convertidor.py:642
 msgid "Wavelength, kilometer"
 msgstr "Длина волны, километр"
 
-#: src/convertidor.py:611
+#: src/convertidor.py:644
 msgid "Wavelength, inch"
 msgstr "Длина волны, дюйм"
 
-#: src/convertidor.py:612
-msgid "Wavelength, inch (US)"
-msgstr "Длина волны, дюйм (США)"
+#: src/convertidor.py:645
+msgid "Wavelength, inch (US survey)"
+msgstr "Длина волны, дюйм (геодезический США)"
 
-#: src/convertidor.py:613
+#: src/convertidor.py:647
 msgid "Wavelength, foot"
 msgstr "Длина волны, фут"
 
-#: src/convertidor.py:614
-msgid "Wavelength, foot (US)"
-msgstr "Длина волны, фут (США)"
+#: src/convertidor.py:648
+msgid "Wavelength, foot (US survey)"
+msgstr "Длина волны, фут (геодезический США)"
 
-#: src/convertidor.py:616
+#: src/convertidor.py:650
 msgid "Wavelength, yard"
 msgstr "Длина волны, ярд"
 
-#: src/convertidor.py:617
+#: src/convertidor.py:651
 msgid "Wavelength, mile"
 msgstr "Длина волны, миля"
+
+#: src/data.py:27
+msgid ""
+"<b>1/60 of an arcminute ( ′ )</b>\n"
+"\n"
+"Used for high-precision angular measurements in astronomy, geodesy, and "
+"ballistics. Example: 1′ = 60″."
+msgstr "<b>1/60 угловой минуты ( ′ )</b>\n\nИспользуется для высокоточных угловых измерений в астрономии, геодезии и баллистике. Пример: 1′ = 60″."
+
+#: src/data.py:32
+msgid ""
+"<b>1/60 of a degree ( ° )</b>\n"
+"\n"
+"Commonly used in navigation, cartography, and surveying. Example: 1° = 60′."
+msgstr "<b>1/60 градуса ( ° )</b>\n\nШироко используется в навигации, картографии и геодезии. Пример: 1° = 60′."
+
+#: src/data.py:37
+msgid ""
+"<b>1/100 of a right angle</b>\n"
+"\n"
+"A full circle contains 400 gon. Used in engineering and geodesy. Example: "
+"90° = 100 gon."
+msgstr "<b>1/100 прямого угла</b>\n\nПолный круг содержит 400 гонов. Используется в инженерии и геодезии. Пример: 90° = 100 гон."
+
+#: src/data.py:43
+msgid ""
+"<b>1/360 of a full rotation</b>\n"
+"\n"
+"The most widely used unit for measuring angles."
+msgstr "<b>1/360 полного оборота</b>\n\nСамая распространённая единица измерения углов."
+
+#: src/data.py:47
+msgid ""
+"<b>The standard unit of angle in mathematics and physics</b>\n"
+"\n"
+"One radian equals the angle subtended by an arc equal in length to the "
+"radius. A full circle contains 2π ≈ 6.283 radians. Used in trigonometry, "
+"calculus, and physics. Example: 180° = π rad ≈ 3.14159 rad."
+msgstr "<b>Стандартная единица угла в математике и физике</b>\n\nОдин радиан — угол, опирающийся на дугу, равную по длине радиусу. Полный круг содержит 2π ≈ 6,283 радиан. Используется в тригонометрии, математическом анализе и физике. Пример: 180° = π рад ≈ 3,14159 рад."
+
+#: src/data.py:56
+msgid ""
+"<b>Watt-hour (Wh)</b>\n"
+"1 Wh = 3600 J (exact)"
+msgstr "<b>Ватт-час</b>\n1 Wh = 3600 Дж (точно)"
+
+#: src/data.py:60
+msgid ""
+"<b>Exact value since the SI redefinition (2019)</b>\n"
+"1 eV = 1.602176634×10⁻¹⁹ J (exact)"
+msgstr "<b>Точное значение с момента переопределения СИ (2019)</b>\n1 эВ = 1,602176634×10⁻¹⁹ Дж (точно)"
+
+#: src/data.py:64
+msgid ""
+"<b>Erg</b>\n"
+"1 erg = 1E-7 J (exact, CGS unit)"
+msgstr ""
+"<b>Эрг</b>\n"
+"1 erg = 1E-7 Дж (точно, единица СГС)"
+
+#: src/data.py:68
+msgid ""
+"<b>Thermochemical calorie</b>\n"
+"1 cal (th) = 4.184 J (exact)"
+msgstr ""
+"<b>Термохимическая калория</b>\n"
+"1 cal (th) = 4.184 Дж (точно)"
+
+#: src/data.py:72
+msgid ""
+"<b>International Table calorie (IT)</b>\n"
+"1 cal (it) = 4.1868 J (exact)"
+msgstr ""
+"<b>Международная табличная калория (IT)</b>\n"
+"1 cal (it) = 4.1868 Дж (точно)"
+
+#: src/data.py:76
+msgid ""
+"<b>Foot-poundal</b>\n"
+"1 ft-pdl = 0.0421401100938048 J (exact)"
+msgstr ""
+"<b>Фут-паундаль</b>\n"
+"1 ft-pdl = 0.0421401100938048 Дж (точно)"
+
+#: src/data.py:80
+msgid ""
+"<b>Foot-pound force (ft-lbf)</b>\n"
+"1 ft-lbf = 1.3558179483314004 J (exact)"
+msgstr "<b>Фут-фунт-сила (ft-lbf)</b>\n1 ft-lbf = 1,3558179483314004 Дж (точно)"
+
+#: src/data.py:84
+msgid ""
+"<b>British thermal unit (thermochemical)</b>\n"
+"1 Btu (th) = 4.184 × 453.59237 × 5/9 = 1054.35026449 J"
+msgstr "<b>Британская тепловая единица (термохимическая)</b>\n1 Btu (th) = 4,184 × 453,59237 × 5/9 = 1054,35026449 Дж"
+
+#: src/data.py:88
+msgid ""
+"<b>British thermal unit (International Table, IT)</b>\n"
+"1 Btu (it) = 1055.05585262 J"
+msgstr ""
+"<b>Британская тепловая единица (международная табличная)</b>\n"
+"1 Btu (it) = 1055.05585262 Дж"
+
+#: src/data.py:92
+msgid ""
+"<b>Therm (United States)</b>\n"
+"1 thm (US) = 105 480 400 J (exact) = 100 000 Btu (59 °F)"
+msgstr ""
+"<b>Терм (США)</b>\n"
+"1 thm (US) = 105 480 400 Дж (точно) = 100 000 Btu (59 °F)"
+
+#: src/data.py:96
+msgid ""
+"<b>Therm (United Kingdom)</b>\n"
+"1 thm (UK) = 105 505 585.257348 J ≈ 100 000 Btu"
+msgstr "<b>Терм (ВБ)</b>\n1 thm (UK) = 105 505 585,257348 Дж ≈ 100 000 Btu"
+
+#: src/data.py:100
+msgid ""
+"<b>Therm (European Community)</b>\n"
+"1 thm (EC) = 105 506 000 J ≈ 100 000 Btu"
+msgstr "<b>Терм (ЕС)</b>\n1 thm (EC) = 105 506 000 Дж ≈ 100 000 Btu"
+
+#: src/data.py:106
+msgid ""
+"<b>Speed of sound at the tropopause (standard atmosphere)</b>\n"
+"1 Mach ≈ 295 m/s (~11 km altitude, −56.5 °C). At sea level it is ≈ 340 m/s "
+"(15 °C)."
+msgstr ""
+"<b>Скорость звука у тропопаузы (стандартная атмосфера)</b>\n"
+"1 Мах ≈ 295 м/с (~11 км, −56,5 °C). У земли ≈ 340 м/с (15 °C)."
+
+#: src/data.py:111
+msgid ""
+"<b>Speed of sound at 20 °C, 1 atm</b>\n"
+"1 Mach ≈ 343.6 m/s. Compare with Mach (SI) — the speed of sound at the "
+"tropopause."
+msgstr ""
+"<b>Скорость звука при 20 °C, 1 атм</b>\n"
+"1 Мах ≈ 343,6 м/с. Для сравнения: Мах (SI) — это скорость звука у тропопаузы."
+
+#: src/data.py:116
+msgid ""
+"<b>Knot</b>\n"
+"1 kn = 1 nautical mile per hour = 1852 m/h"
+msgstr ""
+"<b>Узел</b>\n"
+"1 узел = 1 морская миля в час = 1852 м/ч"
+
+#: src/data.py:120
+msgid ""
+"<b>Cosmic velocity — first</b>\n"
+"≈ 7.9 km/s — the minimum orbital velocity for a low circular orbit around "
+"Earth (neglecting atmosphere)."
+msgstr ""
+"<b>Первая космическая скорость</b>\n"
+"≈ 7,9 км/с — минимальная орбитальная скорость для низкой круговой орбиты "
+"вокруг Земли (без учёта атмосферы)."
+
+#: src/data.py:125
+msgid ""
+"<b>Cosmic velocity — second</b>\n"
+"≈ 11.2 km/s — the escape velocity from the Earth gravity."
+msgstr ""
+"<b>Вторая космическая скорость</b>\n"
+"≈ 11,2 км/с — скорость убегания из гравитационного поля Земли."
+
+#: src/data.py:129
+msgid ""
+"<b>Cosmic velocity — third</b>\n"
+"≈ 16.7 km/s — the minimum launch velocity from Earth to escape the Solar "
+"System."
+msgstr ""
+"<b>Третья космическая скорость</b>\n"
+"≈ 16,7 км/с — минимальная стартовая скорость с Земли для выхода из Солнечной "
+"системы."
+
+#: src/data.py:134
+msgid ""
+"<b>Earth orbital velocity</b>\n"
+"≈ 29.765 km/s — the mean speed of the Earth orbiting the Sun."
+msgstr ""
+"<b>Орбитальная скорость Земли</b>\n"
+"≈ 29,765 км/с — средняя скорость обращения Земли вокруг Солнца."
+
+#: src/data.py:140
+msgid ""
+"<b>Month (mean calendar)</b>\n"
+"1 month = Year (365 days) / 12 = 30.4167 days. Decade, century and "
+"millennium are based on the Julian year (365.25 days)."
+msgstr ""
+"<b>Месяц (средний календарный)</b>\n"
+"1 месяц = Год (365 дней) / 12 = 30,4167 дня. Десятилетие, век и тысячелетие "
+"основаны на юлианском годе (365,25 дня)."
+
+#: src/data.py:146
+msgid ""
+"<b>Year (Julian)</b>\n"
+"1 y = 365.25 days (exact). Accepted for use with SI in astronomy. Decade, "
+"century and millennium use this year."
+msgstr ""
+"<b>Год (юлианский)</b>\n"
+"1 год = 365,25 дня (точно). Допущен для использования с СИ в астрономии. "
+"Десятилетие, век и тысячелетие используют этот год."
+
+#: src/data.py:153
+msgid ""
+"<b>The distance light travels in 1 second</b>\n"
+"1 light-second (ls) = 299 792 458 m"
+msgstr "<b>Расстояние, которое свет проходит за 1 секунду</b>\n1 световая секунда (ls) = 299 792 458 м"
+
+#: src/data.py:157
+msgid ""
+"<b>Astronomical unit (IAU 2012)</b>\n"
+"1 au = 149 597 870 700 m (exact)"
+msgstr ""
+"<b>Астрономическая единица (резолюция МАС, 2012)</b>\n"
+"1 а.е. = 149 597 870 700 м (точно)"
+
+#: src/data.py:161
+msgid ""
+"<b>Parsec (IAU 2015)</b>\n"
+"1 pc = 648000/π au (exact, ≈ 3.0857E+16 m) — the distance at which 1 au "
+"subtends an angle of 1 arcsecond."
+msgstr ""
+"<b>Парсек (резолюция МАС, 2015)</b>\n"
+"1 пк = 648000/π а.е. (точно, ≈ 3.0857E+16 м) — расстояние, с которого 1 а.е. "
+"видна под углом 1 угловая секунда."
+
+#: src/data.py:166
+msgid ""
+"<b>Nautical mile</b>\n"
+"1 nmi = 1852 m (exact, International Hydrographic Conference, 1929)"
+msgstr ""
+"<b>Морская миля</b>\n"
+"1 морская миля = 1852 м (точно, Международная гидрографическая конференция, 1929)"
+
+#: src/data.py:170
+msgid ""
+"<b>Light-year (Julian)</b>\n"
+"1 ly = Julian year × c = 9 460 730 472 580 800 m. Light-month = 1/12 light-"
+"year."
+msgstr ""
+"<b>Световой год (юлианский)</b>\n"
+"1 св. год = юлианский год × c = 9 460 730 472 580 800 м. Световой месяц = "
+"1/12 светового года."
+
+#: src/data.py:175
+msgid ""
+"<b>US survey foot (deprecated)</b>\n"
+"1 ft (US survey) = 1200/3937 m (exact). Retired by NIST on January 1, 2023; "
+"differs from the international foot by ≈ 2 ppm."
+msgstr ""
+"<b>Геодезический фут США (устарел)</b>\n"
+"1 фут (US survey) = 1200/3937 м (точно). Выведен NIST из употребления 1 "
+"января 2023; отличается от международного фута ≈ на 2 ppm."
+
+#: src/data.py:183
+msgid ""
+"<b>Ton of refrigeration</b>\n"
+"1 TR = 12 000 Btu (it) per hour ≈ 3.5 kW of cooling capacity"
+msgstr ""
+"<b>Тонна холодильной мощности</b>\n"
+"1 TR = 12 000 Btu (it) в час ≈ 3,5 кВт холодопроизводительности"
+
+#: src/data.py:187
+msgid ""
+"<b>Horsepower (metric)</b>\n"
+"1 hp = 75 kgf·m/s = 735.49875 W (exact)"
+msgstr ""
+"<b>Лошадиная сила (метрическая)</b>\n"
+"1 л.с. = 75 кгс·м/с = 735,49875 Вт (точно)"
+
+#: src/data.py:191
+msgid ""
+"<b>Horsepower (imperial)</b>\n"
+"1 hp = 550 ft·lbf/s = 745.69987158227022 W (exact)"
+msgstr ""
+"<b>Лошадиная сила (имперская)</b>\n"
+"1 hp = 550 фут·фунт-сила/с = 745,69987158227022 Вт (точно)"
+
+#: src/data.py:195
+msgid ""
+"<b>Horsepower (electric)</b>\n"
+"1 hp = 746 W (exact convention)"
+msgstr ""
+"<b>Лошадиная сила (электрическая)</b>\n"
+"1 hp = 746 Вт (точно по конвенции)"
+
+#: src/data.py:199
+msgid ""
+"<b>Horsepower (boiler)</b>\n"
+"1 hp ≈ 9809.5 W ≈ 33 475 Btu per hour (steam evaporation convention)"
+msgstr ""
+"<b>Котловая лошадиная сила</b>\n"
+"1 hp ≈ 9809,5 Вт ≈ 33 475 Btu в час (конвенция испарения пара)"
+
+#: src/data.py:206
+msgid ""
+"<b>Torr vs mmHg</b>\n"
+"1 Torr = 101 325/760 Pa (exact). Conventional mmHg = 133.322387415 Pa — "
+"differs from Torr in the 8th digit."
+msgstr ""
+"<b>Торр и мм рт. ст.</b>\n"
+"1 Торр = 101 325/760 Па (точно). Мм рт. ст. = 133,322387415 Па — отличается "
+"от Торра в 8-м знаке."
+
+#: src/data.py:214
+msgid ""
+"<b>Carat (metric)</b>\n"
+"1 ct = 200 mg (exact, since 1907). Not to be confused with the karat purity "
+"of gold."
+msgstr ""
+"<b>Карат (метрический)</b>\n"
+"1 ct = 200 мг (точно, с 1907). Не путать с пробой золота в каратах."
+
+#: src/data.py:221
+msgid ""
+"<b>1 RPM = 1 revolution per minute</b>\n"
+"Used to measure the rotational speed of mechanical parts, such as an engine "
+"crankshaft, a disk, or a fan."
+msgstr "<b>1 RPM = 1 оборот в минуту</b>\nИспользуется для измерения частоты вращения механических деталей, таких как коленчатый вал двигателя, диск или вентилятор."
+
+#: src/data.py:226
+msgid ""
+"<b>1 BPM = 1 beat per minute</b>\n"
+"Used to indicate musical tempo or heart rate in medicine."
+msgstr "<b>1 BPM = 1 удар в минуту</b>\nИспользуется для указания темпа в музыке или частоты сердечных сокращений (пульса) в медицине."
 
 #: src/gtk/help-overlay.ui:11
 msgctxt "shortcut window"
@@ -1900,7 +2117,7 @@ msgid "Source"
 msgstr "Исходный код"
 
 #: src/window.py:63
-msgid "Values ​​have been reset"
+msgid "Values have been reset"
 msgstr "Значения сброшены"
 
 #: src/window.py:64
@@ -1909,6 +2126,23 @@ msgstr "Значение скопировано"
 
 #~ msgid "Golodnikov Sergey"
 #~ msgstr "Голодников Сергей"
+
+#~ msgid "Data transfer rates"
+#~ msgstr "Скорости передачи данных"
+
+#~ msgid "Size of files and data"
+#~ msgstr "Размеры файлов и данных"
+
+#~ msgid "Ounce (US), oz"
+#~ msgstr "Унция (США), oz"
+
+#, fuzzy
+#~ msgid ""
+#~ "<b>CODATA 2022 recommended value</b>\n"
+#~ "1 eV = 1.602176634x10−19 J"
+#~ msgstr ""
+#~ "<b>2022 CODATA Value (СИ 2019)</b>\n"
+#~ "1 eV = 1.602176634x10−19 Дж"
 
 #~ msgid "Based on 1/12 of a Julian year (365.25 days)"
 #~ msgstr "На основе 1/12 юлианского года (365.25 дня)"

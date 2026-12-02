@@ -3,7 +3,7 @@
   <img src="./data/icons/hicolor/scalable/apps/tech.digiroad.Convertidor.svg" alt="Icon" width="128" height="128"/>
 </div>
 <h1 align="center">Convertidor</h1>
-<p align="center">Convertidor is a handy and high precision application for converting units of measurement.</p>
+<p align="center">A handy, high-precision unit converter.</p>
 <p align="center">
   <img src="data/screenshots/preview.png" alt="Convertidor"/>
 </p>
@@ -13,10 +13,10 @@
 ## Features
 
 - Conversion of 300+ units of measurement.
-- Instant and accurate (synchronous) unit conversion.
-- Control of calculation accuracy.
+- Real-time, bidirectional unit conversion as you type.
+- Customizable decimal precision.
 - Intuitive and user-friendly interface.
-- Tips for units and constants.
+- Built-in notes for units, standards, and constants.
 
 
 ## Installation

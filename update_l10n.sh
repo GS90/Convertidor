@@ -1,7 +1,25 @@
 #!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")"
 
-xgettext -o po/convertidor.pot --files-from=po/POTFILES.in
+POT_FILE="po/convertidor.pot"
+POT_TEMP="${POT_FILE}.tmp"
+trap 'rm -f "$POT_TEMP"' EXIT
 
-msgmerge --update --backup='off' po/ru.po po/convertidor.pot
+# ignore POT-Creation-Date so unchanged templates aren't rewritten
+xgettext --from-code=UTF-8 -o "$POT_TEMP" --files-from=po/POTFILES.in
+sed -i '/^"POT-Creation-Date:/d' "$POT_TEMP"
 
-exit 0
+if ! diff -q "$POT_FILE" "$POT_TEMP" > /dev/null 2>&1; then
+    mv "$POT_TEMP" "$POT_FILE"
+else
+    exit 0
+fi
+
+# merge only when the template has changed
+while IFS= read -r lang || [ -n "$lang" ]; do
+    lang="${lang%%#*}"
+    lang="${lang//[[:space:]]/}"
+    [ -z "$lang" ] && continue
+    msgmerge --update --backup='off' "po/${lang}.po" "$POT_FILE"
+done < po/LINGUAS

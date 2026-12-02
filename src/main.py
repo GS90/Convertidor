@@ -29,7 +29,7 @@ from .convertidor import quantities, conversion, convert_numbers
 from .window import ConvertidorWindow
 
 
-APP_VERSION = '1.4.2'
+APP_VERSION = '1.5.0'
 
 
 class ConvertidorApplication(Adw.Application):
@@ -65,7 +65,7 @@ class ConvertidorApplication(Adw.Application):
         else:
             self.update_theme(self.pref.get_int('theme'))
 
-        self.clipboard = Gdk.Display().get_default().get_clipboard()
+        self.clipboard = Gdk.Display.get_default().get_clipboard()
 
         self.css_provider = Gtk.CssProvider()
 
@@ -79,9 +79,11 @@ class ConvertidorApplication(Adw.Application):
         self.filling, self.entries, self.derived = [], [], []
 
         self.freeze = False
+        self.theme_block = False
         self.recent_quantity = (-1, '', [])  # index, key, pattern
 
         self.w.pref_theme.connect('notify::selected-item', self.theme_change)
+        self.w.pref_dialog.connect('closed', self.preferences_save)
         self.w.button_reset.connect('clicked', self.entries_reset_wrapper)
 
         if self.pref.get_int('theme') == 0:
@@ -172,7 +174,7 @@ class ConvertidorApplication(Adw.Application):
 
             entry = Gtk.Entry(
                 hexpand=True,
-                input_purpose='digits',
+                input_purpose='digits' if key != 'numbers' else 'none',
                 name=str(index),
                 # text='0',
             )
@@ -231,9 +233,9 @@ class ConvertidorApplication(Adw.Application):
             decimal = Decimal(text)
             exponent = decimal.as_tuple().exponent
             if type(exponent) is not int:
-                return None  # todo: think about it
-            if quantity != 'temperature':
-                decimal = max(decimal, Decimal('0'))
+                return None  # inf / nan
+            if quantity != 'temperature' and decimal < 0:
+                return None  # negative values are not allowed
             return decimal, exponent
         except (DecimalException, ValueError):
             return entry.get_text().strip(), None
@@ -246,6 +248,9 @@ class ConvertidorApplication(Adw.Application):
 
         value = self.entry_get(entry, quantity)
         if value is None:
+            sc = entry.get_style_context()
+            if not sc.has_class('css-error'):
+                entry.add_css_class('css-error')
             return
 
         result = conversion(quantity,
@@ -388,11 +393,12 @@ class ConvertidorApplication(Adw.Application):
         about.present(self.props.active_window)
 
     def preferences_action(self, widget, _):
+        self.theme_block = True
         self.w.pref_theme.set_selected(self.pref.get_int('theme'))
+        self.theme_block = False
         self.w.pref_precision.set_value(self.pref.get_int('precision'))
         self.w.pref_quantize.set_value(self.pref.get_int('quantize'))
         self.w.pref_scientific.set_value(self.pref.get_int('scientific'))
-        self.w.pref_dialog.connect('closed', self.preferences_save)
         self.w.pref_dialog.present(self.props.active_window)
 
     def preferences_save(self, dialog):
@@ -413,6 +419,8 @@ class ConvertidorApplication(Adw.Application):
             self.set_accels_for_action(f'app.{name}', shortcuts)
 
     def theme_change(self, widget, _):
+        if self.theme_block:
+            return
         self.pref.set_boolean('theme-user', True)
         self.update_theme(widget.get_selected())
 

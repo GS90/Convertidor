@@ -60,10 +60,9 @@ class ConvertidorWindow(Adw.ApplicationWindow):
 
     # strings to translate
     ts_src = _('Source')
-    ts_reset = _('Values ​​have been reset')
+    ts_reset = _('Values have been reset')
     ts_copy = _('Value copied')
-    ts_comment = _('Convertidor is a handy and high precision application '
-                   'for converting units of measurement.')
+    ts_comment = _('Convertidor is a handy, high-precision unit converter.')
 
     def __init__(self, **kwargs):
         super().__init__(**kwargs)
