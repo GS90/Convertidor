@@ -53,9 +53,12 @@ class ConvertidorWindow(Adw.ApplicationWindow):
 
     # other
     overlay = Gtk.Template.Child('overlay')
-    show_derived = Gtk.Template.Child('show-derived')
+    buttons_box = Gtk.Template.Child('buttons-box')
+    show_extended = Gtk.Template.Child('show-extended')
     show_imperial = Gtk.Template.Child('show-imperial')
     show_legacy = Gtk.Template.Child('show-legacy')
+    search_entry = Gtk.Template.Child('search')
+    button_search = Gtk.Template.Child('button-search')
     button_reset = Gtk.Template.Child('button-reset')
 
     # strings to translate

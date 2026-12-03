@@ -46,10 +46,10 @@
 			<summary>Quantity</summary>
 			<description>Last choice of quantity</description>
 		</key>
-		<key name="derived" type="b">
+		<key name="extended" type="b">
 			<default>true</default>
-			<summary>Derived</summary>
-			<description>Show insignificant derived units</description>
+			<summary>Extended</summary>
+			<description>Show extended units</description>
 		</key>
 		<key name="imperial" type="b">
 			<default>true</default>

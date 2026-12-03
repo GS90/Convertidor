@@ -21,5 +21,9 @@ while IFS= read -r lang || [ -n "$lang" ]; do
     lang="${lang%%#*}"
     lang="${lang//[[:space:]]/}"
     [ -z "$lang" ] && continue
-    msgmerge --update --backup='off' "po/${lang}.po" "$POT_FILE"
+    PO_FILE="po/${lang}.po"
+    if [ -f "$PO_FILE" ]; then
+        msgmerge --update --backup=off "$PO_FILE" "$POT_FILE"
+        msgattrib --no-obsolete -o "$PO_FILE" "$PO_FILE"
+    fi
 done < po/LINGUAS

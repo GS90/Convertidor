@@ -53,6 +53,8 @@ class ConvertidorApplication(Adw.Application):
                                 self.pref.get_int('height'))
         self.w.present()
 
+        self.w.buttons_box.set_visible(True)
+        self.w.search_entry.set_visible(False)
         if self.pref.get_boolean('maximized'):
             self.w.maximize()
 
@@ -75,7 +77,7 @@ class ConvertidorApplication(Adw.Application):
             (self.w.label_tres, self.w.units_tres, []),
         )
 
-        self.filling, self.entries, self.derived = [], [], []
+        self.filling, self.entries, self.extended = [], [], []
 
         self.freeze = False
         self.theme_block = False
@@ -83,6 +85,9 @@ class ConvertidorApplication(Adw.Application):
 
         self.w.pref_theme.connect('notify::selected-item', self.theme_change)
         self.w.pref_dialog.connect('closed', self.preferences_save)
+
+        self.w.search_entry.connect('stop-search', self.search_stopped)
+        self.w.button_search.connect('toggled', self.search_toggled)
         self.w.button_reset.connect('clicked', self.entries_reset_wrapper)
 
         if self.pref.get_int('theme') == 0:
@@ -99,10 +104,10 @@ class ConvertidorApplication(Adw.Application):
         )
         self.set_css(css)
 
-        # displaying derived units of measurement
-        self.show_derived = self.pref.get_boolean('derived')
-        self.w.show_derived.set_active(self.show_derived)
-        self.w.show_derived.connect('toggled', self.state_derived)
+        # displaying extended units of measurement
+        self.show_extended = self.pref.get_boolean('extended')
+        self.w.show_extended.set_active(self.show_extended)
+        self.w.show_extended.connect('toggled', self.state_extended)
         # displaying imperial units of measurement
         self.show_imperial = self.pref.get_boolean('imperial')
         self.w.show_imperial.set_active(self.show_imperial)
@@ -145,7 +150,7 @@ class ConvertidorApplication(Adw.Application):
 
         self.filling.clear()
         self.entries.clear()
-        self.derived.clear()
+        self.extended.clear()
 
         # fill
         for index, unit in enumerate(quantities[key]['units']):
@@ -178,7 +183,7 @@ class ConvertidorApplication(Adw.Application):
                 name=str(index),
                 # text='0',
             )
-            entry.set_size_request(190, -1)
+            entry.set_size_request(180, -1)
 
             increment = Gtk.Button(icon_name='plus-symbolic')
             decrement = Gtk.Button(icon_name='minus-symbolic')
@@ -196,11 +201,11 @@ class ConvertidorApplication(Adw.Application):
 
             cell.append(wrapper)
 
-            derived = False
-            if len(unit) > 3:  # optional parameter, derived
-                derived = unit[3]
+            extended = False
+            if len(unit) > 3:  # optional parameter, extended
+                extended = unit[3]
 
-            self.filling.append((unit[2], cell, wrapper, derived))
+            self.filling.append((unit[2], cell, wrapper, extended))
             self.entries.append(entry)
 
         self.fill()
@@ -328,8 +333,8 @@ class ConvertidorApplication(Adw.Application):
             element[2].clear()
         # fill
         for i in self.filling:
-            pattern, cell, wrapper, derived = i
-            if derived and not self.show_derived:
+            pattern, cell, wrapper, extended = i
+            if extended and not self.show_extended:
                 continue
             self.structure[pattern][1].insert(cell, -1)
             self.structure[pattern][2].append((cell, wrapper))
@@ -355,10 +360,10 @@ class ConvertidorApplication(Adw.Application):
                 self.structure[i][0].set_visible(False)
                 self.structure[i][1].set_visible(False)
 
-    def state_derived(self, toggle_button):
+    def state_extended(self, toggle_button):
         state = toggle_button.get_active()
-        self.show_derived = state
-        self.pref.set_boolean('derived', state)
+        self.show_extended = state
+        self.pref.set_boolean('extended', state)
         self.fill()
 
     def state_imperial(self, toggle_button):
@@ -372,6 +377,19 @@ class ConvertidorApplication(Adw.Application):
         self.show_legacy = state
         self.pref.set_boolean('legacy', state)
         self.visibility()
+
+    def search_toggled(self, button):
+        if button.get_active():
+            self.w.buttons_box.set_visible(False)
+            self.w.search_entry.set_visible(True)
+            self.w.search_entry.grab_focus()
+        else:
+            self.w.buttons_box.set_visible(True)
+            self.w.search_entry.set_visible(False)
+            self.w.search_entry.set_text('')
+
+    def search_stopped(self, entry):
+        self.w.button_search.set_active(False)
 
     def about_action(self, *args):
         about = Adw.AboutDialog(

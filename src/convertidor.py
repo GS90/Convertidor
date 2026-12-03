@@ -27,6 +27,9 @@ from gettext import gettext as _
 from .data import data
 
 
+# todo: (terminology) unify "Legacy" vs "Obsolete"
+
+
 # angle
 # area
 # digital
@@ -44,7 +47,7 @@ from .data import data
 # volume
 # wave
 
-# units: (title, decimal, pattern, ![minor]derived, ![minor]constant)
+# units: (title, decimal, pattern, ![minor]extended, ![minor]constant)
 
 
 PI = Decimal(

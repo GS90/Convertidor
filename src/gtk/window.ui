@@ -14,15 +14,21 @@
               <object class="AdwToolbarView">
                 <child type="top">
                   <object class="AdwHeaderBar">
-                    <property name="show-title">False</property>
+                    <property name="title-widget">
+                      <object class="GtkSearchEntry" id="search">
+                        <property name="placeholder-text"> Search ...</property>
+                        <property name="vexpand">True</property>
+                        <property name="width-request">300</property>
+                      </object>
+                    </property>
                     <child type="start">
-                      <object class="GtkBox">
+                      <object class="GtkBox" id="buttons-box">
                         <property name="margin-start">10</property>
                         <property name="spacing">10</property>
                         <child>
-                          <object class="GtkCheckButton" id="show-derived">
-                            <property name="label" translatable="yes">Minor derived</property>
-                            <property name="tooltip-text" translatable="yes">Display minor derived units of measurement</property>
+                          <object class="GtkCheckButton" id="show-extended">
+                            <property name="label" translatable="yes">Extended</property>
+                            <property name="tooltip-text" translatable="yes">Display extended units of measurement</property>
                           </object>
                         </child>
                         <child>
@@ -54,6 +60,12 @@
                         <property name="tooltip-text" translatable="yes">Reset all units of measurement</property>
                       </object>
                     </child>
+                    <child type="end">
+                      <object class="GtkToggleButton" id="button-search">
+                        <property name="icon-name">system-search-symbolic</property>
+                        <signal name="toggled" handler="search_toggled"/>
+                      </object>
+                    </child>
                   </object>
                 </child>
                 <child>
@@ -78,12 +90,12 @@
                             <child>
                               <object class="GtkFlowBox" id="units-cero">
                                 <property name="column-spacing">16</property>
+                                <property name="homogeneous">true</property>
                                 <property name="margin-bottom">16</property>
                                 <property name="max-children-per-line">6</property>
                                 <property name="min-children-per-line">1</property>
                                 <property name="overflow">hidden</property>
                                 <property name="row-spacing">2</property>
-                                <property name="homogeneous">true</property>
                               </object>
                             </child>
                             <child>
@@ -97,12 +109,12 @@
                             <child>
                               <object class="GtkFlowBox" id="units-uno">
                                 <property name="column-spacing">16</property>
+                                <property name="homogeneous">true</property>
                                 <property name="margin-bottom">16</property>
                                 <property name="max-children-per-line">6</property>
                                 <property name="min-children-per-line">1</property>
                                 <property name="overflow">hidden</property>
                                 <property name="row-spacing">2</property>
-                                <property name="homogeneous">true</property>
                               </object>
                             </child>
                             <child>
@@ -116,12 +128,12 @@
                             <child>
                               <object class="GtkFlowBox" id="units-dos">
                                 <property name="column-spacing">16</property>
+                                <property name="homogeneous">true</property>
                                 <property name="margin-bottom">16</property>
                                 <property name="max-children-per-line">6</property>
                                 <property name="min-children-per-line">1</property>
                                 <property name="overflow">hidden</property>
                                 <property name="row-spacing">2</property>
-                                <property name="homogeneous">true</property>
                               </object>
                             </child>
                             <child>
@@ -135,12 +147,12 @@
                             <child>
                               <object class="GtkFlowBox" id="units-tres">
                                 <property name="column-spacing">16</property>
+                                <property name="homogeneous">true</property>
                                 <property name="margin-bottom">16</property>
                                 <property name="max-children-per-line">6</property>
                                 <property name="min-children-per-line">1</property>
                                 <property name="overflow">hidden</property>
                                 <property name="row-spacing">2</property>
-                                <property name="homogeneous">true</property>
                               </object>
                             </child>
                           </object>
@@ -181,7 +193,7 @@
       </object>
     </property>
     <property name="default-height">600</property>
-    <property name="default-width">800</property>
+    <property name="default-width">1200</property>
     <property name="title" translatable="yes">Convertidor</property>
   </template>
   <menu id="primary_menu">
