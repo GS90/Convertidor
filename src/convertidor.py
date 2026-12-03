@@ -27,9 +27,6 @@ from gettext import gettext as _
 from .data import data
 
 
-# todo: (terminology) unify "Legacy" vs "Obsolete"
-
-
 # angle
 # area
 # digital

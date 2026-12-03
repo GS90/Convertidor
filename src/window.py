@@ -22,7 +22,7 @@ from gettext import gettext as _
 import gi
 gi.require_version('Gtk', '4.0')
 gi.require_version('Adw', '1')
-from gi.repository import Adw, Gtk
+from gi.repository import Adw, Gdk, Gtk
 
 from .convertidor import quantities
 
@@ -69,9 +69,43 @@ class ConvertidorWindow(Adw.ApplicationWindow):
 
     def __init__(self, **kwargs):
         super().__init__(**kwargs)
+        # search on unmodified letter keypress
+        controller = Gtk.EventControllerKey()
+        controller.set_propagation_phase(Gtk.PropagationPhase.CAPTURE)
+        controller.connect('key-pressed', self.on_key_pressed)
+        self.add_controller(controller)
         # quantities
+        self.quantity_rows = {}
         for q in quantities:
             ar = Adw.ActionRow(name=q, title=quantities[q]['title'])
             icon_name = 'q-' + q + '-symbolic'
             ar.add_prefix(Gtk.Image.new_from_icon_name(icon_name))
             self.quantities_list.append(ar)
+            self.quantity_rows[q] = ar
+
+    def on_key_pressed(self, controller, keyval, keycode, state):
+        # 'Escape' always closes search
+        if keyval == Gdk.KEY_Escape and self.button_search.get_active():
+            self.button_search.set_active(False)  # emits toggled -> close
+            return True
+        # ignore keys with modifiers
+        blocked = Gdk.ModifierType.CONTROL_MASK
+        blocked |= Gdk.ModifierType.ALT_MASK
+        blocked |= Gdk.ModifierType.SUPER_MASK
+        blocked |= Gdk.ModifierType.HYPER_MASK
+        blocked |= Gdk.ModifierType.META_MASK
+        if state & blocked:
+            return False
+        # ignore typing in editable fields
+        if isinstance(self.get_focus(), Gtk.Editable):
+            return False
+        char = chr(Gdk.keyval_to_unicode(keyval))
+        if not char.isalpha():
+            return False
+        if not self.button_search.get_active():
+            self.button_search.set_active(True)  # shows entry, grabs focus
+        else:
+            self.search_entry.grab_focus()
+        self.search_entry.set_text(char)
+        self.search_entry.set_position(-1)
+        return True  # the key is consumed by the search

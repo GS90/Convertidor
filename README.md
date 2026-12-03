@@ -14,6 +14,7 @@
 
 - Conversion of 300+ units of measurement.
 - Real-time, bidirectional unit conversion as you type.
+- Quick unit search.
 - Customizable decimal precision.
 - Intuitive and user-friendly interface.
 - Built-in notes for units, standards, and constants.

@@ -16,11 +16,22 @@
     <ul>
       <li>Conversion of 300+ units of measurement.</li>
       <li>Real-time, bidirectional unit conversion as you type.</li>
+      <li>Quick unit search.</li>
       <li>Customizable decimal precision.</li>
       <li>Intuitive and user-friendly interface.</li>
       <li>Built-in notes for units, standards, and constants.</li>
     </ul>
   </description>
+
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+    <control>touch</control>
+  </supports>
+
+  <recommends>
+    <display_length compare="ge">800</display_length>
+  </recommends>
 
   <url type="homepage">https://github.com/GS90/Convertidor</url>
   <url type="vcs-browser">https://github.com/GS90/Convertidor</url>

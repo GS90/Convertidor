@@ -29,15 +29,13 @@ from .convertidor import quantities, conversion, convert_numbers
 from .window import ConvertidorWindow
 
 
-APP_VERSION = '1.5.1'
-
-
 class ConvertidorApplication(Adw.Application):
 
-    def __init__(self):
+    def __init__(self, version=''):
         super().__init__(application_id='tech.digiroad.Convertidor',
                          flags=Gio.ApplicationFlags.DEFAULT_FLAGS,
                          resource_base_path='/tech/digiroad/Convertidor')
+        self.version = version
         self.create_action('quit', lambda *_: self.quit(), ['<primary>q'])
         self.create_action('about', self.about_action, None)
         self.create_action('preferences', self.preferences_action,
@@ -81,11 +79,13 @@ class ConvertidorApplication(Adw.Application):
 
         self.freeze = False
         self.theme_block = False
+        self.english_map = None
         self.recent_quantity = (-1, '', [])  # index, key, pattern
 
         self.w.pref_theme.connect('notify::selected-item', self.theme_change)
         self.w.pref_dialog.connect('closed', self.preferences_save)
 
+        self.w.search_entry.connect('search-changed', self.search_changed)
         self.w.search_entry.connect('stop-search', self.search_stopped)
         self.w.button_search.connect('toggled', self.search_toggled)
         self.w.button_reset.connect('clicked', self.entries_reset_wrapper)
@@ -388,15 +388,89 @@ class ConvertidorApplication(Adw.Application):
             self.w.search_entry.set_visible(False)
             self.w.search_entry.set_text('')
 
-    def search_stopped(self, entry):
+    def search_stopped(self, _entry):
         self.w.button_search.set_active(False)
+
+    def search_changed(self, entry):
+        text = entry.get_text().strip().lower().replace('ё', 'е')
+        if not text:
+            return
+
+        # rank: 0 = starts with the query, 1 = contains the query, 2 = no match
+        # ties are broken by the shortest matched name, so exact short unit
+        # names win over longer ones; only displayed units are searchable
+
+        best, best_key = None, None
+        for key in quantities:
+            quantity = quantities[key]
+            options = [(self.rank(text, quantity['title']),
+                        len(quantity['title']))]
+            options += [(self.rank(text, unit[0]), len(unit[0]))
+                        for unit in quantity['units']
+                        if self.unit_visible(key, unit)]
+            option = min(options)
+            if best is None or option < best:
+                best, best_key = option, key
+
+        if best is not None and best[0] < 2:
+            row = self.w.quantity_rows[best_key]
+            if self.w.quantities_list.get_selected_row() is not row:
+                self.w.quantities_list.select_row(row)
+
+    def unit_visible(self, key: str, unit) -> bool:
+        # mirrors fill() and visibility() display rules
+        extended = unit[3] if len(unit) > 3 else False
+        if extended and not self.show_extended:
+            return False
+        flag = quantities[key]['pattern'][unit[2]][1]
+        if flag == 'imperial' and not self.show_imperial:
+            return False
+        if flag == 'legacy' and not self.show_legacy:
+            return False
+        return True
+
+    def rank(self, text: str, display: str) -> int:
+        if not text:
+            return 2
+        display = display.lower().replace('ё', 'е')
+        if display.startswith(text):
+            return 0
+        if text in display:
+            return 1
+        rank = 2
+        for original in self.english_originals(display):
+            original = original.lower().replace('ё', 'е')
+            if original.startswith(text):
+                return 0
+            if text in original:
+                rank = 1
+        return rank
+
+    def english_originals(self, display: str) -> list:
+        if self.english_map is None:
+            self.english_map = {}
+            try:
+                import gettext
+                localedir = gettext._localedirs.get('convertidor', '')
+                if not localedir:
+                    raise FileNotFoundError('localedir is not bound')
+                catalog = gettext.translation(
+                    'convertidor', localedir)._catalog
+                for msgid, msgstr in catalog.items():
+                    if not msgid or not isinstance(msgstr, str):
+                        continue
+                    key = msgstr.lower().replace('ё', 'е')
+                    self.english_map.setdefault(key, []).append(msgid)
+            except Exception:
+                self.english_map = {}
+        return self.english_map.get(display, ())
 
     def about_action(self, *args):
         about = Adw.AboutDialog(
             application_name='Convertidor',
             application_icon='tech.digiroad.Convertidor',
             developer_name='Golodnikov Sergey',
-            version=APP_VERSION,
+            version=self.version,
             comments=self.w.ts_comment,
             website='https://digiroad.tech',
             developers=['Golodnikov Sergey <nn19051990@gmail.com>'],
@@ -481,5 +555,5 @@ class ConvertidorApplication(Adw.Application):
 
 
 def main(version):
-    app = ConvertidorApplication()
+    app = ConvertidorApplication(version)
     return app.run(sys.argv)
