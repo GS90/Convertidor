@@ -24,6 +24,10 @@
 
 The built packages are available on the [releases](https://github.com/GS90/Convertidor/releases) page.
 
+### AppImage
+
+The AppImage is a lightweight build based on your system's GTK4 and `libadwaita` (>= 1.4) libraries.
+
 ### Flatpak
 
 The latest official release can be downloaded from Flathub.
