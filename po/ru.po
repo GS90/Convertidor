@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: 1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-02 21:34+0300\n"
-"PO-Revision-Date: 2026-12-04 12:48+0300\n"
+"PO-Revision-Date: 2026-12-04 22:15+0300\n"
 "Last-Translator: Golodnikov Sergey <nn19051990@gmail.com>\n"
 "Language-Team: Russian\n"
 "Language: ru\n"
@@ -171,6 +171,15 @@ msgid "Convertidor in dark mode"
 msgstr "Convertidor, тёмная тема"
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:68
+msgid "Added the ability to quickly search for units."
+msgstr "Добавлена возможность быстрого поиска единиц измерения."
+
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:69
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:139
+msgid "Various fixes and improvements."
+msgstr "Различные исправления и улучшения."
+
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:77
 msgid ""
 "Improved calculation accuracy and updated unit definitions and conversion "
 "factors to align with the SI and relevant IEC, NIST, and IAU references."
@@ -179,7 +188,7 @@ msgstr ""
 "преобразования в соответствии с СИ и соответствующими стандартами МЭК, NIST "
 "и IAU."
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:69
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:78
 msgid ""
 "Added and expanded reference notes covering unit definitions, standards, and "
 "physical constants."
@@ -187,75 +196,71 @@ msgstr ""
 "Добавлены и расширены справочные примечания об определениях единиц, "
 "стандартах и физических константах."
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:70
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:79
 msgid "Updated the Russian translation and fixed bugs."
 msgstr "Обновлён русский перевод и исправлены ошибки."
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:78
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:87
 msgid "Added unit conversion for Frequency and Wavelength."
 msgstr "Добавлено преобразование единиц «Частота» и «Длина волны»."
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:79
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:88
 msgid "Other improvements and additions."
 msgstr "Другие улучшения и дополнения."
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:87
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:116
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:96
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:125
 msgid "Energy unit calculation fixed and improved."
 msgstr "Исправлен и улучшен расчёт единиц энергии."
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:88
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:97
 msgid "Added hints (constants)."
 msgstr "Добавлены подсказки (константы)."
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:89
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:98
 msgid "Improved user interface."
 msgstr "Улучшен пользовательский интерфейс."
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:90
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:99
 msgid "Update runtime."
 msgstr "Обновление среды выполнения (runtime)."
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:97
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:106
 msgid "Detect system color theme."
 msgstr "Определение системной цветовой темы."
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:103
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:112
 msgid "Temperature calculation: corrected and improved."
 msgstr "Расчёт температуры: исправлен и улучшен."
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:109
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:118
 msgid "Fuel consumption: fixed and improved."
 msgstr "Расход топлива: исправлен и улучшен."
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:117
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:126
 msgid "Theme switching improvements."
 msgstr "Улучшения переключения темы."
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:124
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:133
 msgid "Added the ability to hide and display extended units of measurement."
 msgstr ""
 "Добавлена возможность скрывать и отображать расширенные единицы измерения."
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:130
-msgid "Various fixes and improvements."
-msgstr "Различные исправления и улучшения."
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:137
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:154
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:146
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:163
 msgid "Minor improvements."
 msgstr "Незначительные улучшения."
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:138
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:147
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:156
 msgid "Translation update (Russian)."
 msgstr "Обновлён русский перевод."
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:146
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:155
 msgid "Minor fixes."
 msgstr "Незначительные исправления."
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:160
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:169
 msgid ""
 "In the new version, a rounding (quantize) feature has been added, and the "
 "default settings have been improved."
@@ -263,7 +268,7 @@ msgstr ""
 "В новой версии добавлена функция округления (quantize) и улучшены настройки "
 "по умолчанию."
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:166
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:175
 msgid "Initial release."
 msgstr "Первый выпуск."
 
