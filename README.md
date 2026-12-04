@@ -26,7 +26,16 @@ The built packages are available on the [releases](https://github.com/GS90/Conve
 
 ### AppImage
 
-The AppImage is a lightweight build based on your system's GTK4 and `libadwaita` (>= 1.4) libraries.
+The AppImage is a lightweight build based on your system's GTK4 and `libadwaita` (>= 1.4) libraries, running on the system `python3-gi` runtime.
+
+On systems without a full GNOME desktop, you may need to install the
+GObject introspection packages manually — for example, on Ubuntu/Debian:
+
+```bash
+sudo apt install gir1.2-gtk-4.0 gir1.2-adw-1
+```
+
+On GNOME-based systems these packages are usually preinstalled.
 
 ### Flatpak
 
