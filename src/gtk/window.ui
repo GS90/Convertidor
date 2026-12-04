@@ -4,7 +4,7 @@
   <!-- interface-name window.ui -->
   <requires lib="gio" version="2.0"/>
   <requires lib="gtk" version="4.0"/>
-  <requires lib="libadwaita" version="1.7"/>
+  <requires lib="libadwaita" version="1.4"/>
   <template class="Convertidor" parent="AdwApplicationWindow">
     <property name="content">
       <object class="AdwNavigationSplitView">

@@ -33,7 +33,7 @@ class ConvertidorApplication(Adw.Application):
 
     def __init__(self, version=''):
         super().__init__(application_id='tech.digiroad.Convertidor',
-                         flags=Gio.ApplicationFlags.DEFAULT_FLAGS,
+                         flags=Gio.ApplicationFlags.FLAGS_NONE,
                          resource_base_path='/tech/digiroad/Convertidor')
         self.version = version
         self.create_action('quit', lambda *_: self.quit(), ['<primary>q'])

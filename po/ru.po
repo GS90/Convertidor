@@ -21,12 +21,12 @@ msgstr ""
 "X-DL-Branch: \n"
 "X-DL-Domain: \n"
 
-#: data/tech.digiroad.Convertidor.desktop.in:2
+#: data/tech.digiroad.Convertidor.desktop.in:3
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:5 src/gtk/window.ui:197
 msgid "Convertidor"
 msgstr "Convertidor"
 
-#: data/tech.digiroad.Convertidor.desktop.in:8
+#: data/tech.digiroad.Convertidor.desktop.in:9
 msgid "units;converter;measurement"
 msgstr "units;converter;measurement;единицы;конвертер;измерение"
 
@@ -129,10 +129,6 @@ msgstr "Отображать устаревшие единицы измерен�
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:8
 msgid "Unit converter"
 msgstr "Конвертер единиц измерения"
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:10
-msgid "Golodnikov Sergey"
-msgstr "Голодников Сергей"
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:14 src/window.py:68
 msgid "Convertidor is a handy, high-precision unit converter."

@@ -16,12 +16,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: data/tech.digiroad.Convertidor.desktop.in:2
+#: data/tech.digiroad.Convertidor.desktop.in:3
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:5 src/gtk/window.ui:197
 msgid "Convertidor"
 msgstr ""
 
-#: data/tech.digiroad.Convertidor.desktop.in:8
+#: data/tech.digiroad.Convertidor.desktop.in:9
 msgid "units;converter;measurement"
 msgstr ""
 
@@ -123,10 +123,6 @@ msgstr ""
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:8
 msgid "Unit converter"
-msgstr ""
-
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:10
-msgid "Golodnikov Sergey"
 msgstr ""
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:14 src/window.py:68
