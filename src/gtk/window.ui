@@ -63,7 +63,7 @@
                     <child type="end">
                       <object class="GtkToggleButton" id="button-search">
                         <property name="icon-name">system-search-symbolic</property>
-                        <signal name="toggled" handler="search_toggled"/>
+                        <property name="tooltip-text" translatable="yes">Search units (or just start typing)</property>
                       </object>
                     </child>
                   </object>

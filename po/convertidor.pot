@@ -2039,6 +2039,10 @@ msgstr ""
 msgid "Reset all units of measurement"
 msgstr ""
 
+#: src/gtk/window.ui:66
+msgid "Search units (or just start typing)"
+msgstr ""
+
 #: src/gtk/window.ui:203
 msgid "_Preferences"
 msgstr ""

@@ -35,18 +35,26 @@ class ConvertidorApplication(Adw.Application):
         super().__init__(application_id='tech.digiroad.Convertidor',
                          flags=Gio.ApplicationFlags.FLAGS_NONE,
                          resource_base_path='/tech/digiroad/Convertidor')
-        self.version = version
+        self.version, self.initialized = version, False
         self.create_action('quit', lambda *_: self.quit(), ['<primary>q'])
         self.create_action('about', self.about_action, None)
         self.create_action('preferences', self.preferences_action,
                            ['<primary>p'])
 
     def do_activate(self):
-        self.pref = Gio.Settings.new('tech.digiroad.Convertidor')
+        Gio.Application.do_activate(self)
 
         self.w = self.props.active_window
         if not self.w:
             self.w = ConvertidorWindow(application=self)
+
+        if self.initialized:
+            self.w.present()
+            return
+        self.initialized = True
+
+        self.pref = Gio.Settings.new('tech.digiroad.Convertidor')
+
         self.w.set_default_size(self.pref.get_int('width'),
                                 self.pref.get_int('height'))
         self.w.present()
@@ -120,6 +128,10 @@ class ConvertidorApplication(Adw.Application):
         # initialization
         recent_index = self.pref.get_int('quantity')
         recent_ar = self.w.quantities_list.get_row_at_index(recent_index)
+        if recent_ar is None:
+            recent_index = 0
+            self.pref.set_int('quantity', recent_index)
+            recent_ar = self.w.quantities_list.get_row_at_index(recent_index)
         self.quantities_choice(None, recent_ar)
         self.w.quantities_list.select_row(recent_ar)
         self.w.quantities_list.connect('row-selected', self.quantities_choice)
@@ -140,12 +152,11 @@ class ConvertidorApplication(Adw.Application):
         self.recent_quantity = (index, key, quantities[key]['pattern'])
         self.pref.set_int('quantity', index)
 
-        # clear, todo: check
+        # clear
         for element in self.structure:
             for unit in element[2]:
                 unit[0].remove(unit[1])
                 element[1].remove(unit[0])
-            element[1].remove_all()
             element[2].clear()
 
         self.filling.clear()
@@ -329,7 +340,8 @@ class ConvertidorApplication(Adw.Application):
     def fill(self):
         # clear
         for element in self.structure:
-            element[1].remove_all()
+            for unit in element[2]:
+                element[1].remove(unit[0])
             element[2].clear()
         # fill
         for i in self.filling:
@@ -524,26 +536,12 @@ class ConvertidorApplication(Adw.Application):
             style_manager.set_color_scheme(Adw.ColorScheme.FORCE_DARK)
 
     def get_system_color_scheme(self) -> int:
-        bus = Gio.bus_get_sync(Gio.BusType.SESSION, None)
-        proxy = Gio.DBusProxy.new_sync(
-            bus,
-            Gio.DBusProxyFlags.NONE,
-            None,
-            'org.freedesktop.portal.Desktop',
-            '/org/freedesktop/portal/desktop',
-            'org.freedesktop.portal.Settings',
-            None,
-        )
-        try:
-            scheme = proxy.Read('(ss)',
-                                'org.freedesktop.appearance',
-                                'color-scheme')
-        except Exception:
-            scheme = 2
-        # note, scheme: 1 = Dark, 2 = Light
-        return 1 if scheme == 1 else 0
+        return 1 if Adw.StyleManager.get_default().get_dark() else 0
 
     def do_shutdown(self):
+        if self.w is None:
+            Gio.Application.do_shutdown(self)
+            return
         if self.w.is_maximized():
             self.pref.set_boolean('maximized', True)
         else:

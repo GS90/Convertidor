@@ -47,12 +47,12 @@
 			<description>Last choice of quantity</description>
 		</key>
 		<key name="extended" type="b">
-			<default>true</default>
+			<default>false</default>
 			<summary>Extended</summary>
 			<description>Show extended units</description>
 		</key>
 		<key name="imperial" type="b">
-			<default>true</default>
+			<default>false</default>
 			<summary>Imperial</summary>
 			<description>Show imperial units</description>
 		</key>

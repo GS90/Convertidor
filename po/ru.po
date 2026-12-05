@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: 1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-02 21:34+0300\n"
-"PO-Revision-Date: 2026-12-04 22:15+0300\n"
+"PO-Revision-Date: 2026-12-05 14:24+0300\n"
 "Last-Translator: Golodnikov Sergey <nn19051990@gmail.com>\n"
 "Language-Team: Russian\n"
 "Language: ru\n"
@@ -2160,6 +2160,10 @@ msgstr "Сбросить"
 #: src/gtk/window.ui:60
 msgid "Reset all units of measurement"
 msgstr "Сбросить все единицы измерения"
+
+#: src/gtk/window.ui:66
+msgid "Search units (or just start typing)"
+msgstr "Поиск единиц (или просто начните печатать)"
 
 #: src/gtk/window.ui:203
 msgid "_Preferences"
