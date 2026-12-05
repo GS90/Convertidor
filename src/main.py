@@ -84,6 +84,7 @@ class ConvertidorApplication(Adw.Application):
         )
 
         self.filling, self.entries, self.extended = [], [], []
+        self.cells = {}
 
         self.freeze = False
         self.theme_block = False
@@ -162,6 +163,8 @@ class ConvertidorApplication(Adw.Application):
         self.filling.clear()
         self.entries.clear()
         self.extended.clear()
+        self.cells.clear()
+        self.units_unselect_all()
 
         # fill
         for index, unit in enumerate(quantities[key]['units']):
@@ -218,6 +221,7 @@ class ConvertidorApplication(Adw.Application):
 
             self.filling.append((unit[2], cell, wrapper, extended))
             self.entries.append(entry)
+            self.cells[index] = cell
 
         self.fill()
         self.visibility()
@@ -399,35 +403,55 @@ class ConvertidorApplication(Adw.Application):
             self.w.buttons_box.set_visible(True)
             self.w.search_entry.set_visible(False)
             self.w.search_entry.set_text('')
+            self.units_unselect_all()
 
     def search_stopped(self, _entry):
         self.w.button_search.set_active(False)
 
+    def units_unselect_all(self):
+        for flowbox in (
+            self.w.units_cero,
+            self.w.units_uno,
+            self.w.units_dos,
+            self.w.units_tres,
+        ):
+            flowbox.unselect_all()
+
     def search_changed(self, entry):
         text = entry.get_text().strip().lower().replace('ё', 'е')
         if not text:
+            self.units_unselect_all()
             return
 
         # rank: 0 = starts with the query, 1 = contains the query, 2 = no match
         # ties are broken by the shortest matched name, so exact short unit
         # names win over longer ones; only displayed units are searchable
+        # the third element is the matched unit index (-1 for a quantity title)
 
-        best, best_key = None, None
+        best, best_key, best_unit = None, None, -1
         for key in quantities:
             quantity = quantities[key]
             options = [(self.rank(text, quantity['title']),
-                        len(quantity['title']))]
-            options += [(self.rank(text, unit[0]), len(unit[0]))
-                        for unit in quantity['units']
+                        len(quantity['title']), -1)]
+            options += [(self.rank(text, unit[0]), len(unit[0]), i)
+                        for i, unit in enumerate(quantity['units'])
                         if self.unit_visible(key, unit)]
             option = min(options)
             if best is None or option < best:
-                best, best_key = option, key
+                best, best_key, best_unit = option, key, option[2]
 
         if best is not None and best[0] < 2:
             row = self.w.quantity_rows[best_key]
             if self.w.quantities_list.get_selected_row() is not row:
                 self.w.quantities_list.select_row(row)
+
+            if best_unit >= 0:
+                # highlight the matched unit as selected
+                cell = self.cells.get(best_unit)
+                if cell is not None:
+                    child = cell.get_parent()
+                    if child is not None:
+                        child.get_parent().select_child(child)
 
     def unit_visible(self, key: str, unit) -> bool:
         # mirrors fill() and visibility() display rules

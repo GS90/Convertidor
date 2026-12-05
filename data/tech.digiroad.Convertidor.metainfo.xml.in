@@ -62,6 +62,15 @@
 
   <releases>
 
+    <release version="1.6.2" date="2026-12-05">
+      <description>
+        <ul>
+          <li>Improved search functionality.</li>
+          <li>Various fixes and improvements.</li>
+        </ul>
+      </description>
+    </release>
+
     <release version="1.6.0" date="2026-12-04">
       <description>
         <ul>

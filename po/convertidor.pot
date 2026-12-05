@@ -166,96 +166,101 @@ msgid "Convertidor in dark mode"
 msgstr ""
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:68
-msgid "Added the ability to quickly search for units."
+msgid "Improved search functionality."
 msgstr ""
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:69
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:139
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:78
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:148
 msgid "Various fixes and improvements."
 msgstr ""
 
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:77
+msgid "Added the ability to quickly search for units."
+msgstr ""
+
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:86
 msgid ""
 "Improved calculation accuracy and updated unit definitions and conversion "
 "factors to align with the SI and relevant IEC, NIST, and IAU references."
 msgstr ""
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:78
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:87
 msgid ""
 "Added and expanded reference notes covering unit definitions, standards, and "
 "physical constants."
 msgstr ""
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:79
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:88
 msgid "Updated the Russian translation and fixed bugs."
 msgstr ""
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:87
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:96
 msgid "Added unit conversion for Frequency and Wavelength."
 msgstr ""
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:88
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:97
 msgid "Other improvements and additions."
 msgstr ""
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:96
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:125
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:105
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:134
 msgid "Energy unit calculation fixed and improved."
 msgstr ""
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:97
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:106
 msgid "Added hints (constants)."
 msgstr ""
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:98
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:107
 msgid "Improved user interface."
 msgstr ""
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:99
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:108
 msgid "Update runtime."
 msgstr ""
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:106
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:115
 msgid "Detect system color theme."
 msgstr ""
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:112
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:121
 msgid "Temperature calculation: corrected and improved."
 msgstr ""
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:118
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:127
 msgid "Fuel consumption: fixed and improved."
 msgstr ""
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:126
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:135
 msgid "Theme switching improvements."
 msgstr ""
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:133
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:142
 msgid "Added the ability to hide and display extended units of measurement."
 msgstr ""
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:146
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:163
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:155
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:172
 msgid "Minor improvements."
 msgstr ""
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:147
 #: data/tech.digiroad.Convertidor.metainfo.xml.in:156
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:165
 msgid "Translation update (Russian)."
 msgstr ""
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:155
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:164
 msgid "Minor fixes."
 msgstr ""
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:169
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:178
 msgid ""
 "In the new version, a rounding (quantize) feature has been added, and the "
 "default settings have been improved."
 msgstr ""
 
-#: data/tech.digiroad.Convertidor.metainfo.xml.in:175
+#: data/tech.digiroad.Convertidor.metainfo.xml.in:184
 msgid "Initial release."
 msgstr ""
 
